@@ -1,5 +1,11 @@
 [
   {
+    "url": "https://www.billshieldsroofing.com/",
+    "title": "Roofing Experts – Tampa, FL – Bill Shields Roofing",
+    "reason": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.billshieldsroofing.com/\nCall log:\n  - navigating to \"https://www.billshieldsroofing.com/\", waiting until \"domcontentloaded\"\n",
+    "action": "Investigate if business is active"
+  },
+  {
     "url": "https://www.airmasters.net/",
     "title": "AC Services in Tampa | 24/7 HVAC Repairs | Air Masters of Tampa Bay",
     "reason": "Site Down (HTTP 403)",
