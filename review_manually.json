@@ -1,9 +1,15 @@
 [
   {
-    "url": "https://www.billshieldsroofing.com/",
-    "title": "Roofing Experts – Tampa, FL – Bill Shields Roofing",
-    "reason": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.billshieldsroofing.com/\nCall log:\n  - navigating to \"https://www.billshieldsroofing.com/\", waiting until \"domcontentloaded\"\n",
-    "action": "Investigate if business is active"
+    "url": "https://www.rescueroofingoftampa.com/",
+    "title": "Roofing Company in Tampa, FL | Trusted 24/7 | Rescue Roofing",
+    "reason": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "action": "Manual check needed"
+  },
+  {
+    "url": "https://westroofingfl.com/",
+    "title": "Professional Roofing Services in Tampa, FL | West Florida",
+    "reason": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "action": "Manual check needed"
   },
   {
     "url": "https://www.airmasters.net/",
@@ -18,9 +24,33 @@
     "action": "Investigate if business is active"
   },
   {
+    "url": "https://3hac.com/",
+    "title": "Honest & Reliable HVAC Services in Tampa Bay | 3H AC",
+    "reason": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "action": "Manual check needed"
+  },
+  {
+    "url": "https://www.delair.com/tampa/",
+    "title": "Tampa HVAC, Plumbing & Electrical | Del-Air",
+    "reason": "Site Down (HTTP 403)",
+    "action": "Investigate if business is active"
+  },
+  {
     "url": "https://www.ferguson.com/store/fl/tampa/hvac-2523",
     "title": "Tampa, FL 33610-9611 | Ferguson HVAC Supply Store",
     "reason": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferguson.com/store/fl/tampa/hvac-2523\", waiting until \"domcontentloaded\"\n",
+    "action": "Investigate if business is active"
+  },
+  {
+    "url": "https://www.tampadental.com/",
+    "title": "Dentist in Tampa, FL | Tampa Dental | Tampa General Dentistry",
+    "reason": "Site Down (HTTP 403)",
+    "action": "Investigate if business is active"
+  },
+  {
+    "url": "https://www.heightsdentaltampa.com/",
+    "title": "Tampa, FL Dentist",
+    "reason": "Site Down (HTTP 403)",
     "action": "Investigate if business is active"
   }
 ]

@@ -1,11 +1,11 @@
 [
   {
-    "url": "https://www.rescueroofingoftampa.com/",
-    "title": "Roofing Company in Tampa, FL | Trusted 24/7 | Rescue Roofing",
-    "priorityScore": 25,
+    "url": "https://www.billshieldsroofing.com/",
+    "title": "Roofing Experts – Tampa, FL – Bill Shields Roofing",
+    "priorityScore": 40,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796189518666_1ga3l",
+        "finding_id": "hash_10.1_1796291944794_ywtcg",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -23,7 +23,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189518666_a6k0l",
+        "finding_id": "hash_3.2_1796291944794_k5sf3",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -41,25 +41,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189518666_z31jd",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796189518666_9637h",
+        "finding_id": "hash_4.1_1796291944794_6skb5",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -85,142 +67,60 @@
       "dead_site": false
     },
     "brand_data": {
-      "primaryColor": "transparent",
-      "headingFont": "Archivo, sans-serif",
-      "bodyFont": "Inter, sans-serif",
-      "logoUrl": "https://www.rescueroofingoftampa.com/wp-content/uploads/2018/07/logo-1.png",
-      "phone": "(813) 661-7663",
-      "email": "admin@rescueroofingoftampa.com"
+      "primaryColor": "rgb(0, 126, 14)",
+      "headingFont": "Play, \"Play Fallback\"",
+      "bodyFont": "\"Source Sans Pro\"",
+      "logoUrl": null,
+      "phone": "(813) 839-7706",
+      "email": null
     },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 265,
+    "site_management_status": "abandoned",
+    "total_urls_found": 9,
     "existing_pages": [
-      "https://www.rescueroofingoftampa.com/rescue-roofing-tampa-blog/",
-      "https://www.rescueroofingoftampa.com/roof-repair-tampa/",
-      "https://www.rescueroofingoftampa.com/rescue-roofing-contractor/",
-      "https://www.rescueroofingoftampa.com/tampa-owens-corning-roofing-contractor/",
-      "https://www.rescueroofingoftampa.com/florida-shingle-roofing-materials/",
-      "https://www.rescueroofingoftampa.com/licensed-roofing-contractor-land-o-lakes-fl/",
-      "https://www.rescueroofingoftampa.com/metal-roofing-contractor-florida-durability-longevity-and-excellence-in-service/",
-      "https://www.rescueroofingoftampa.com/choosing-the-right-roofing-repair-company-using-reviews/",
-      "https://www.rescueroofingoftampa.com/roof-replacement-process-florida/",
-      "https://www.rescueroofingoftampa.com/introducing-flexible-financing-packages-from-rescue-roofing/",
-      "https://www.rescueroofingoftampa.com/quality-roof-work-in-tampa-ensuring-excellence-with-workmanship-warranties-and-shingle-services/",
-      "https://www.rescueroofingoftampa.com/roofing-material-options-tile-shingle-and-flat-modified-roofing/",
-      "https://www.rescueroofingoftampa.com/tapered-insulation-roofing-what-is-it-and-why-is-it-important/",
-      "https://www.rescueroofingoftampa.com/roof-wind-mitigation-tampa-and-certificate-of-completion/",
-      "https://www.rescueroofingoftampa.com/vents-and-skylight-removal-in-tampa-fl/",
-      "https://www.rescueroofingoftampa.com/what-does-a-roof-replacement-process-look-like-in-tampa/",
-      "https://www.rescueroofingoftampa.com/what-are-the-benefits-of-metal-roofs-over-shingle-roofs-in-florida/",
-      "https://www.rescueroofingoftampa.com/flat-roofing-in-florida-a-modern-solution-for-homes-and-businesses/",
-      "https://www.rescueroofingoftampa.com/how-to-choose-the-best-roofing-contractor/",
-      "https://www.rescueroofingoftampa.com/roof-replacement-tampa/",
-      "https://www.rescueroofingoftampa.com/what-is-soffit-and-fascia/",
-      "https://www.rescueroofingoftampa.com/roofing-maintenance-tips/",
-      "https://www.rescueroofingoftampa.com/local-roofing-company-tampa-near-me/",
-      "https://www.rescueroofingoftampa.com/the-impact-of-sturdy-roofing-in-wesley-chapel/",
-      "https://www.rescueroofingoftampa.com/roof-discounts-in-tampa-florida/",
-      "https://www.rescueroofingoftampa.com/the-importance-of-regular-roof-inspections-for-tampa-homeowners/",
-      "https://www.rescueroofingoftampa.com/what-is-the-best-roofing-material-for-florida-homes/",
-      "https://www.rescueroofingoftampa.com/what-are-the-most-eco-friendly-roofing-materials-available-in-florida/",
-      "https://www.rescueroofingoftampa.com/what-should-i-expect-during-my-roofing-project-in-tampa/",
-      "https://www.rescueroofingoftampa.com/can-roof-repairs-extend-the-lifespan-of-florida-roofs/",
-      "https://www.rescueroofingoftampa.com/how-often-should-you-schedule-roof-inspections-in-tampa/",
-      "https://www.rescueroofingoftampa.com/why-is-roof-maintenance-important-for-homes-in-tampa/",
-      "https://www.rescueroofingoftampa.com/what-are-the-latest-trends-in-roofing-technology/",
-      "https://www.rescueroofingoftampa.com/what-are-the-historical-roofing-styles-common-in-florida/",
-      "https://www.rescueroofingoftampa.com/what-safety-features-should-be-considered-when-installing-a-new-roof/",
-      "https://www.rescueroofingoftampa.com/how-can-i-improve-home-energy-efficiency-with-a-new-roof/",
-      "https://www.rescueroofingoftampa.com/why-does-my-roof-look-fine-but-my-insurance-company-says-it-isnt/",
-      "https://www.rescueroofingoftampa.com/can-a-roof-fail-without-warning-or-are-there-always-signs/",
-      "https://www.rescueroofingoftampa.com/how-bad-is-a-small-roof-leak-if-i-ignore-it-for-a-while/",
-      "https://www.rescueroofingoftampa.com/is-my-roof-leaking-or-is-this-just-condensation/",
-      "https://www.rescueroofingoftampa.com/metal-roofs-in-florida-strength-and-style-for-your-home/",
-      "https://www.rescueroofingoftampa.com/honoring-our-heroes-special-roof-discounts-for-first-responders-and-military-personnel/",
-      "https://www.rescueroofingoftampa.com/tile-roofs-in-florida-timeless-beauty-and-durability/",
-      "https://www.rescueroofingoftampa.com/gutter-systems-and-water-shedding-an-essential-guide/",
-      "https://www.rescueroofingoftampa.com/the-role-of-hip-and-ridge-shingles-in-roof-design-and-protection/",
-      "https://www.rescueroofingoftampa.com/emergency-tarps-protecting-your-florida-home-before-roof-repairs/",
-      "https://www.rescueroofingoftampa.com/the-ultimate-guide-to-basic-roof-maintenance-protect-your-home/",
-      "https://www.rescueroofingoftampa.com/how-to-finance-your-roof-project-today/",
-      "https://www.rescueroofingoftampa.com/comprehensive-guide-to-roofing-in-brandon-fl/",
-      "https://www.rescueroofingoftampa.com/best-roofing-material-for-florida/"
+      "https://www.billshieldsroofing.com/commercial-roofing-installation",
+      "https://www.billshieldsroofing.com/residential-roofing-installation",
+      "https://www.billshieldsroofing.com/past-roofing-projects",
+      "https://www.billshieldsroofing.com/about-our-roofing-company",
+      "https://www.billshieldsroofing.com/our-roofing-testimonials",
+      "https://www.billshieldsroofing.com",
+      "https://www.billshieldsroofing.com/contact-our-roofing-team",
+      "https://www.billshieldsroofing.com/custom-roof-material",
+      "https://www.billshieldsroofing.com/financing"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 14100,
-      "cls": 0.014085294045549809,
-      "fcp": 1796
+      "lcp": 19072,
+      "cls": 0.03508088261854173,
+      "fcp": 456
     },
     "redesign_blueprint": {
-      "url": "https://www.rescueroofingoftampa.com/",
-      "title": "Roofing Company in Tampa, FL | Trusted 24/7 | Rescue Roofing",
-      "priority_score": 25,
+      "url": "https://www.billshieldsroofing.com/",
+      "title": "Roofing Experts – Tampa, FL – Bill Shields Roofing",
+      "priority_score": 40,
       "brand_assets": {
-        "logo": "https://www.rescueroofingoftampa.com/wp-content/uploads/2018/07/logo-1.png",
+        "logo": "Extract from site",
         "fonts": [
-          "Archivo, sans-serif",
-          "Inter, sans-serif"
+          "Play, \"Play Fallback\"",
+          "\"Source Sans Pro\""
         ],
-        "primary_color": "transparent",
-        "phone": "(813) 661-7663",
-        "email": "admin@rescueroofingoftampa.com"
+        "primary_color": "rgb(0, 126, 14)",
+        "phone": "(813) 839-7706",
+        "email": "Add email"
       },
       "site_architecture": {
         "pages_to_keep": [
-          "https://www.rescueroofingoftampa.com/rescue-roofing-tampa-blog/",
-          "https://www.rescueroofingoftampa.com/roof-repair-tampa/",
-          "https://www.rescueroofingoftampa.com/rescue-roofing-contractor/",
-          "https://www.rescueroofingoftampa.com/tampa-owens-corning-roofing-contractor/",
-          "https://www.rescueroofingoftampa.com/florida-shingle-roofing-materials/",
-          "https://www.rescueroofingoftampa.com/licensed-roofing-contractor-land-o-lakes-fl/",
-          "https://www.rescueroofingoftampa.com/metal-roofing-contractor-florida-durability-longevity-and-excellence-in-service/",
-          "https://www.rescueroofingoftampa.com/choosing-the-right-roofing-repair-company-using-reviews/",
-          "https://www.rescueroofingoftampa.com/roof-replacement-process-florida/",
-          "https://www.rescueroofingoftampa.com/introducing-flexible-financing-packages-from-rescue-roofing/",
-          "https://www.rescueroofingoftampa.com/quality-roof-work-in-tampa-ensuring-excellence-with-workmanship-warranties-and-shingle-services/",
-          "https://www.rescueroofingoftampa.com/roofing-material-options-tile-shingle-and-flat-modified-roofing/",
-          "https://www.rescueroofingoftampa.com/tapered-insulation-roofing-what-is-it-and-why-is-it-important/",
-          "https://www.rescueroofingoftampa.com/roof-wind-mitigation-tampa-and-certificate-of-completion/",
-          "https://www.rescueroofingoftampa.com/vents-and-skylight-removal-in-tampa-fl/",
-          "https://www.rescueroofingoftampa.com/what-does-a-roof-replacement-process-look-like-in-tampa/",
-          "https://www.rescueroofingoftampa.com/what-are-the-benefits-of-metal-roofs-over-shingle-roofs-in-florida/",
-          "https://www.rescueroofingoftampa.com/flat-roofing-in-florida-a-modern-solution-for-homes-and-businesses/",
-          "https://www.rescueroofingoftampa.com/how-to-choose-the-best-roofing-contractor/",
-          "https://www.rescueroofingoftampa.com/roof-replacement-tampa/",
-          "https://www.rescueroofingoftampa.com/what-is-soffit-and-fascia/",
-          "https://www.rescueroofingoftampa.com/roofing-maintenance-tips/",
-          "https://www.rescueroofingoftampa.com/local-roofing-company-tampa-near-me/",
-          "https://www.rescueroofingoftampa.com/the-impact-of-sturdy-roofing-in-wesley-chapel/",
-          "https://www.rescueroofingoftampa.com/roof-discounts-in-tampa-florida/",
-          "https://www.rescueroofingoftampa.com/the-importance-of-regular-roof-inspections-for-tampa-homeowners/",
-          "https://www.rescueroofingoftampa.com/what-is-the-best-roofing-material-for-florida-homes/",
-          "https://www.rescueroofingoftampa.com/what-are-the-most-eco-friendly-roofing-materials-available-in-florida/",
-          "https://www.rescueroofingoftampa.com/what-should-i-expect-during-my-roofing-project-in-tampa/",
-          "https://www.rescueroofingoftampa.com/can-roof-repairs-extend-the-lifespan-of-florida-roofs/",
-          "https://www.rescueroofingoftampa.com/how-often-should-you-schedule-roof-inspections-in-tampa/",
-          "https://www.rescueroofingoftampa.com/why-is-roof-maintenance-important-for-homes-in-tampa/",
-          "https://www.rescueroofingoftampa.com/what-are-the-latest-trends-in-roofing-technology/",
-          "https://www.rescueroofingoftampa.com/what-are-the-historical-roofing-styles-common-in-florida/",
-          "https://www.rescueroofingoftampa.com/what-safety-features-should-be-considered-when-installing-a-new-roof/",
-          "https://www.rescueroofingoftampa.com/how-can-i-improve-home-energy-efficiency-with-a-new-roof/",
-          "https://www.rescueroofingoftampa.com/why-does-my-roof-look-fine-but-my-insurance-company-says-it-isnt/",
-          "https://www.rescueroofingoftampa.com/can-a-roof-fail-without-warning-or-are-there-always-signs/",
-          "https://www.rescueroofingoftampa.com/how-bad-is-a-small-roof-leak-if-i-ignore-it-for-a-while/",
-          "https://www.rescueroofingoftampa.com/is-my-roof-leaking-or-is-this-just-condensation/",
-          "https://www.rescueroofingoftampa.com/metal-roofs-in-florida-strength-and-style-for-your-home/",
-          "https://www.rescueroofingoftampa.com/honoring-our-heroes-special-roof-discounts-for-first-responders-and-military-personnel/",
-          "https://www.rescueroofingoftampa.com/tile-roofs-in-florida-timeless-beauty-and-durability/",
-          "https://www.rescueroofingoftampa.com/gutter-systems-and-water-shedding-an-essential-guide/",
-          "https://www.rescueroofingoftampa.com/the-role-of-hip-and-ridge-shingles-in-roof-design-and-protection/",
-          "https://www.rescueroofingoftampa.com/emergency-tarps-protecting-your-florida-home-before-roof-repairs/",
-          "https://www.rescueroofingoftampa.com/the-ultimate-guide-to-basic-roof-maintenance-protect-your-home/",
-          "https://www.rescueroofingoftampa.com/how-to-finance-your-roof-project-today/",
-          "https://www.rescueroofingoftampa.com/comprehensive-guide-to-roofing-in-brandon-fl/",
-          "https://www.rescueroofingoftampa.com/best-roofing-material-for-florida/"
+          "https://www.billshieldsroofing.com/commercial-roofing-installation",
+          "https://www.billshieldsroofing.com/residential-roofing-installation",
+          "https://www.billshieldsroofing.com/past-roofing-projects",
+          "https://www.billshieldsroofing.com/about-our-roofing-company",
+          "https://www.billshieldsroofing.com/our-roofing-testimonials",
+          "https://www.billshieldsroofing.com",
+          "https://www.billshieldsroofing.com/contact-our-roofing-team",
+          "https://www.billshieldsroofing.com/custom-roof-material",
+          "https://www.billshieldsroofing.com/financing"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -230,7 +130,6 @@
       "technical_fixes": [
         "Add form.",
         "Increase padding.",
-        "Increase to 16px.",
         "Optimize assets."
       ],
       "conversion_strategy": [
@@ -244,7 +143,7 @@
     "priorityScore": 85,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796189615925_p49a6",
+        "finding_id": "hash_3.2_1796292043602_2gvt9",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -278,7 +177,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 388,
+    "total_urls_found": 387,
     "existing_pages": [
       "https://www.lifetimequalityroofing.com/about/blog/",
       "https://www.lifetimequalityroofing.com/blog/comprehensive-guide-to-roofing-terms/",
@@ -336,9 +235,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 1364,
+      "lcp": 1412,
       "cls": 0.002971518934686685,
-      "fcp": 1300
+      "fcp": 1368
     }
   },
   {
@@ -347,7 +246,7 @@
     "priorityScore": 45,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796189681274_gxn0f",
+        "finding_id": "hash_3.2_1796292109029_uwdhs",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -365,7 +264,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189681274_cpbme",
+        "finding_id": "hash_3.2_1796292109029_biffi",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -383,7 +282,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796189681274_pghak",
+        "finding_id": "hash_4.1_1796292109029_c43h8",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -401,7 +300,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796189681274_r254r",
+        "finding_id": "hash_5.2_1796292109029_s8t2u",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -493,9 +392,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3632,
+      "lcp": 3876,
       "cls": 0.004912848765837383,
-      "fcp": 1180
+      "fcp": 1168
     },
     "redesign_blueprint": {
       "url": "https://www.eliteroofingservices.com/",
@@ -579,230 +478,12 @@
     }
   },
   {
-    "url": "https://westroofingfl.com/",
-    "title": "Professional Roofing Services in Tampa, FL | West Florida",
-    "priorityScore": 55,
-    "findings": [
-      {
-        "finding_id": "hash_2.2_1796189734345_o1twd",
-        "check_id": "2.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "High form friction",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users abandon form.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Reduce fields.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796189734345_lm0b8",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796189734345_033tk",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(230, 86, 68)",
-      "headingFont": "\"roboto slab\", sans-serif",
-      "bodyFont": "Roboto, sans-serif",
-      "logoUrl": "https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg",
-      "phone": "(813) 819-3712",
-      "email": "info@westroofingfl.com"
-    },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 492,
-    "existing_pages": [
-      "https://westroofingfl.com/new-roof-home-value-tampa-bay-roi-2026/",
-      "https://westroofingfl.com/gutter-guards-before-florida-dry-season-costs/",
-      "https://westroofingfl.com/how-often-should-you-inspect-your-roof-in-florida/",
-      "https://westroofingfl.com/rotted-roof-decking-florida/",
-      "https://westroofingfl.com/skylight-leaking-tampa-causes-fixes-repair-costs/",
-      "https://westroofingfl.com/how-to-pay-for-a-new-roof-florida/",
-      "https://westroofingfl.com/soffit-fascia-repair-cost-tampa/",
-      "https://westroofingfl.com/black-streaks-florida-roof/",
-      "https://westroofingfl.com/attic-insulation-roof-ventilation-florida/",
-      "https://westroofingfl.com/elevate-your-home-with-expert-roof-installation-port-richey/",
-      "https://westroofingfl.com/new-roof-installation-process-in-tampa/",
-      "https://westroofingfl.com/what-are-the-typical-costs-associated-with-roof-installation-in-tampa/",
-      "https://westroofingfl.com/best-roof-installation-port-richey-west-roofing-fl/",
-      "https://westroofingfl.com/roof-installation-tampa-ensuring-quality-and-longevity/",
-      "https://westroofingfl.com/elevate-your-shelter-expert-roof-installation-services/",
-      "https://westroofingfl.com/best-roof-installation-near-me-3/",
-      "https://westroofingfl.com/roof-installation-tampa-fl-expert-services-for-a-durable-and-secure-roof/",
-      "https://westroofingfl.com/top-roof-installation-florida-expert-services-by-west-roofing-fl/",
-      "https://westroofingfl.com/expert-roof-installation-near-me-west-roofing-fl/",
-      "https://westroofingfl.com/professional-roof-installation-tampa/",
-      "https://westroofingfl.com/expert-roof-repair-tampa/",
-      "https://westroofingfl.com/roof-repair-tampa-essential-guide-for-homeowners/",
-      "https://westroofingfl.com/expert-roof-installation-tampa/",
-      "https://westroofingfl.com/roof-installation-tampa-a-complete-guide-for-homeowners/",
-      "https://westroofingfl.com/roof-installation-florida-west-roofing-fl/",
-      "https://westroofingfl.com/roof-installation-a-complete-guide-to-a-secure-and-durable-roof/",
-      "https://westroofingfl.com/roof-installation-florida-your-guide-and-weather-resistant/",
-      "https://westroofingfl.com/roof-installation-florida-a-comprehensive-guide-4/",
-      "https://westroofingfl.com/expert-roof-installation-services-in-florida-west-roofing-fl/",
-      "https://westroofingfl.com/roof-installation-near-me-the-ultimate-guide-to-finding-the-best-roofing-services/",
-      "https://westroofingfl.com/comprehensive-guide-to-roof-installation-everything-you-need-to-know/",
-      "https://westroofingfl.com/expert-roof-installation-florida-west-roofing-fl/",
-      "https://westroofingfl.com/roof-repair-tampa-trusted-services-for-durable-results/",
-      "https://westroofingfl.com/roof-installation-tampa-a-comprehensive-guide-to-quality-roofing-solutions/",
-      "https://westroofingfl.com/expert-roof-installation-near-me-reliable-affordable-services/",
-      "https://westroofingfl.com/the-ultimate-guide-to-roof-installation-in-florida-by-west-florida-roofing/",
-      "https://westroofingfl.com/west-florida-roofing-your-trusted-roof-installation-in-florida/",
-      "https://westroofingfl.com/comprehensive-guide-to-roof-installation-services/",
-      "https://westroofingfl.com/west-florida-roofing-your-trusted-partner-in-florida/",
-      "https://westroofingfl.com/elevate-your-home-with-professional-roof-installation/",
-      "https://westroofingfl.com/west-florida-roofing-your-top-choice-for-tampa-roof-repair/",
-      "https://westroofingfl.com/the-roofing-company-in-tampa-residential-commercial-roofing/",
-      "https://westroofingfl.com/why-choose-west-florida-roofing-for-your-next-project/",
-      "https://westroofingfl.com/the-importance-of-professional-roof-installation-in-florida/",
-      "https://westroofingfl.com/florida-roof-installation-tips-weather-resistant/",
-      "https://westroofingfl.com/expert-roof-installation-in-florida-guide/",
-      "https://westroofingfl.com/roof-installation-in-tampa-home-value-new-roof/",
-      "https://westroofingfl.com/why-choose-professional-roof-installation-in-tampa/",
-      "https://westroofingfl.com/expert-roof-repair-services-in-tampa-your-ultimate-guide/",
-      "https://westroofingfl.com/metal-roof-repair-company-in-tampa/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 1440,
-      "cls": 0.004002955682574746,
-      "fcp": 664
-    },
-    "redesign_blueprint": {
-      "url": "https://westroofingfl.com/",
-      "title": "Professional Roofing Services in Tampa, FL | West Florida",
-      "priority_score": 55,
-      "brand_assets": {
-        "logo": "https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg",
-        "fonts": [
-          "\"roboto slab\", sans-serif",
-          "Roboto, sans-serif"
-        ],
-        "primary_color": "rgb(230, 86, 68)",
-        "phone": "(813) 819-3712",
-        "email": "info@westroofingfl.com"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://westroofingfl.com/new-roof-home-value-tampa-bay-roi-2026/",
-          "https://westroofingfl.com/gutter-guards-before-florida-dry-season-costs/",
-          "https://westroofingfl.com/how-often-should-you-inspect-your-roof-in-florida/",
-          "https://westroofingfl.com/rotted-roof-decking-florida/",
-          "https://westroofingfl.com/skylight-leaking-tampa-causes-fixes-repair-costs/",
-          "https://westroofingfl.com/how-to-pay-for-a-new-roof-florida/",
-          "https://westroofingfl.com/soffit-fascia-repair-cost-tampa/",
-          "https://westroofingfl.com/black-streaks-florida-roof/",
-          "https://westroofingfl.com/attic-insulation-roof-ventilation-florida/",
-          "https://westroofingfl.com/elevate-your-home-with-expert-roof-installation-port-richey/",
-          "https://westroofingfl.com/new-roof-installation-process-in-tampa/",
-          "https://westroofingfl.com/what-are-the-typical-costs-associated-with-roof-installation-in-tampa/",
-          "https://westroofingfl.com/best-roof-installation-port-richey-west-roofing-fl/",
-          "https://westroofingfl.com/roof-installation-tampa-ensuring-quality-and-longevity/",
-          "https://westroofingfl.com/elevate-your-shelter-expert-roof-installation-services/",
-          "https://westroofingfl.com/best-roof-installation-near-me-3/",
-          "https://westroofingfl.com/roof-installation-tampa-fl-expert-services-for-a-durable-and-secure-roof/",
-          "https://westroofingfl.com/top-roof-installation-florida-expert-services-by-west-roofing-fl/",
-          "https://westroofingfl.com/expert-roof-installation-near-me-west-roofing-fl/",
-          "https://westroofingfl.com/professional-roof-installation-tampa/",
-          "https://westroofingfl.com/expert-roof-repair-tampa/",
-          "https://westroofingfl.com/roof-repair-tampa-essential-guide-for-homeowners/",
-          "https://westroofingfl.com/expert-roof-installation-tampa/",
-          "https://westroofingfl.com/roof-installation-tampa-a-complete-guide-for-homeowners/",
-          "https://westroofingfl.com/roof-installation-florida-west-roofing-fl/",
-          "https://westroofingfl.com/roof-installation-a-complete-guide-to-a-secure-and-durable-roof/",
-          "https://westroofingfl.com/roof-installation-florida-your-guide-and-weather-resistant/",
-          "https://westroofingfl.com/roof-installation-florida-a-comprehensive-guide-4/",
-          "https://westroofingfl.com/expert-roof-installation-services-in-florida-west-roofing-fl/",
-          "https://westroofingfl.com/roof-installation-near-me-the-ultimate-guide-to-finding-the-best-roofing-services/",
-          "https://westroofingfl.com/comprehensive-guide-to-roof-installation-everything-you-need-to-know/",
-          "https://westroofingfl.com/expert-roof-installation-florida-west-roofing-fl/",
-          "https://westroofingfl.com/roof-repair-tampa-trusted-services-for-durable-results/",
-          "https://westroofingfl.com/roof-installation-tampa-a-comprehensive-guide-to-quality-roofing-solutions/",
-          "https://westroofingfl.com/expert-roof-installation-near-me-reliable-affordable-services/",
-          "https://westroofingfl.com/the-ultimate-guide-to-roof-installation-in-florida-by-west-florida-roofing/",
-          "https://westroofingfl.com/west-florida-roofing-your-trusted-roof-installation-in-florida/",
-          "https://westroofingfl.com/comprehensive-guide-to-roof-installation-services/",
-          "https://westroofingfl.com/west-florida-roofing-your-trusted-partner-in-florida/",
-          "https://westroofingfl.com/elevate-your-home-with-professional-roof-installation/",
-          "https://westroofingfl.com/west-florida-roofing-your-top-choice-for-tampa-roof-repair/",
-          "https://westroofingfl.com/the-roofing-company-in-tampa-residential-commercial-roofing/",
-          "https://westroofingfl.com/why-choose-west-florida-roofing-for-your-next-project/",
-          "https://westroofingfl.com/the-importance-of-professional-roof-installation-in-florida/",
-          "https://westroofingfl.com/florida-roof-installation-tips-weather-resistant/",
-          "https://westroofingfl.com/expert-roof-installation-in-florida-guide/",
-          "https://westroofingfl.com/roof-installation-in-tampa-home-value-new-roof/",
-          "https://westroofingfl.com/why-choose-professional-roof-installation-in-tampa/",
-          "https://westroofingfl.com/expert-roof-repair-services-in-tampa-your-ultimate-guide/",
-          "https://westroofingfl.com/metal-roof-repair-company-in-tampa/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Reduce fields.",
-        "Increase padding.",
-        "Increase to 16px."
-      ],
-      "conversion_strategy": []
-    }
-  },
-  {
     "url": "https://latite.com/tampa-roofer/",
     "title": "Roofing Contractor - Tampa, FL - Latite Roofing",
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796189779833_birf0",
+        "finding_id": "hash_10.8_1796292155563_dk7am",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -820,7 +501,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796189834533_udwqa",
+        "finding_id": "hash_1.2_1796292209607_kegef",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -838,7 +519,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796189834533_wc483",
+        "finding_id": "hash_2.2_1796292209607_kwz7q",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -856,7 +537,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189834533_aqgfz",
+        "finding_id": "hash_3.2_1796292209607_r2r0z",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -874,7 +555,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189834533_r9zlo",
+        "finding_id": "hash_3.2_1796292209607_6sxga",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -892,7 +573,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796189834533_f5s7y",
+        "finding_id": "hash_4.1_1796292209607_r7sqf",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -910,7 +591,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796189834533_u82l5",
+        "finding_id": "hash_5.2_1796292209607_5dh5k",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -928,7 +609,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796189834533_kjg7i",
+        "finding_id": "hash_6.1_1796292209607_uttpw",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -946,7 +627,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796189834533_8p80q",
+        "finding_id": "hash_10.6_1796292209607_p7hnd",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -1038,9 +719,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 17136,
-      "cls": 0.25812876712890886,
-      "fcp": 3820
+      "lcp": 16956,
+      "cls": 0.37291324775106127,
+      "fcp": 3784
     },
     "redesign_blueprint": {
       "url": "https://latite.com/tampa-roofer/",
@@ -1137,7 +818,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796189857645_87lq7",
+        "finding_id": "hash_10.1_1796292231482_h5z1x",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -1155,7 +836,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189857645_mqwi5",
+        "finding_id": "hash_3.2_1796292231482_mt7v2",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1173,7 +854,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189857645_emlej",
+        "finding_id": "hash_3.2_1796292231482_6mp6p",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1191,7 +872,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796189857645_dg8v5",
+        "finding_id": "hash_4.1_1796292231482_aayve",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -1209,7 +890,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796189857645_kun8k",
+        "finding_id": "hash_5.2_1796292231482_g6z86",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -1227,7 +908,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796189857645_9i0qu",
+        "finding_id": "hash_6.1_1796292231482_zhzit",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -1319,9 +1000,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2804,
+      "lcp": 2780,
       "cls": 0.08151403918289209,
-      "fcp": 532
+      "fcp": 512
     },
     "redesign_blueprint": {
       "url": "https://actionroofing.com/tampa-roofing/",
@@ -1414,7 +1095,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796189904403_90es4",
+        "finding_id": "hash_10.8_1796292277662_qc5ts",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -1432,7 +1113,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189926334_iqu1x",
+        "finding_id": "hash_3.2_1796292302029_rlqdv",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1450,7 +1131,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189926334_ztgua",
+        "finding_id": "hash_3.2_1796292302029_pzm2k",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1468,7 +1149,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796189926334_ynglc",
+        "finding_id": "hash_4.1_1796292302029_f91rk",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -1486,7 +1167,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796189926334_h97lj",
+        "finding_id": "hash_5.2_1796292302029_ul4k5",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -1504,7 +1185,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796189926334_ye9wb",
+        "finding_id": "hash_6.1_1796292302029_2fcom",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -1538,8 +1219,11 @@
       "email": "info@steadfastroofingfl.com"
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 664,
+    "total_urls_found": 775,
     "existing_pages": [
+      "https://steadfastroofingfl.com/blog/comparing-gaf-timberline-hdz-and-uhdz-shingles-what-you-need-to-know/",
+      "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
+      "https://steadfastroofingfl.com/blog/in-depth-review-gaf-shingles-for-homes-in-ruskin/",
       "https://steadfastroofingfl.com/blog/how-to-identify-and-repair-leaks-in-commercial-roofs/",
       "https://steadfastroofingfl.com/blog/top-5-best-rated-roofers-in-tampa-fl/",
       "https://steadfastroofingfl.com/blog/gambrel-roofs-explained-benefits-drawbacks-and-examples/",
@@ -1576,7 +1260,6 @@
       "https://steadfastroofingfl.com/blog/atlas-shingles-vs-owens-corning-shingles/",
       "https://steadfastroofingfl.com/blog/atlas-shingles/",
       "https://steadfastroofingfl.com/blog/iko-shingle-colors/",
-      "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
       "https://steadfastroofingfl.com/blog/5-benefits-of-iko-dynasty-shingles/",
       "https://steadfastroofingfl.com/blog/how-long-do-metal-roofs-last-in-florida/",
       "https://steadfastroofingfl.com/blog/the-hidden-dangers-of-trees-to-your-roof/",
@@ -1587,18 +1270,16 @@
       "https://steadfastroofingfl.com/blog/navigating-denied-roof-insurance-claims-effective-strategies-for-homeowners/",
       "https://steadfastroofingfl.com/blog/comprehensive-guide-to-preventing-roof-damage-caused-by-fireworks/",
       "https://steadfastroofingfl.com/blog/sustainable-roofing-solutions-for-contemporary-homes/",
-      "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/",
-      "https://steadfastroofingfl.com/blog/is-an-a-frame-roof-a-good-choice-for-my-flat-roof/",
-      "https://steadfastroofingfl.com/blog/is-a-flat-roof-the-best-choice-for-your-property/"
+      "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3244,
+      "lcp": 3232,
       "cls": 0.00036168379053618606,
-      "fcp": 1460
+      "fcp": 1432
     },
     "redesign_blueprint": {
       "url": "https://steadfastroofingfl.com/blog/top-5-best-rated-roofers-in-tampa-fl/",
@@ -1616,6 +1297,9 @@
       },
       "site_architecture": {
         "pages_to_keep": [
+          "https://steadfastroofingfl.com/blog/comparing-gaf-timberline-hdz-and-uhdz-shingles-what-you-need-to-know/",
+          "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
+          "https://steadfastroofingfl.com/blog/in-depth-review-gaf-shingles-for-homes-in-ruskin/",
           "https://steadfastroofingfl.com/blog/how-to-identify-and-repair-leaks-in-commercial-roofs/",
           "https://steadfastroofingfl.com/blog/top-5-best-rated-roofers-in-tampa-fl/",
           "https://steadfastroofingfl.com/blog/gambrel-roofs-explained-benefits-drawbacks-and-examples/",
@@ -1652,7 +1336,6 @@
           "https://steadfastroofingfl.com/blog/atlas-shingles-vs-owens-corning-shingles/",
           "https://steadfastroofingfl.com/blog/atlas-shingles/",
           "https://steadfastroofingfl.com/blog/iko-shingle-colors/",
-          "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
           "https://steadfastroofingfl.com/blog/5-benefits-of-iko-dynasty-shingles/",
           "https://steadfastroofingfl.com/blog/how-long-do-metal-roofs-last-in-florida/",
           "https://steadfastroofingfl.com/blog/the-hidden-dangers-of-trees-to-your-roof/",
@@ -1663,9 +1346,7 @@
           "https://steadfastroofingfl.com/blog/navigating-denied-roof-insurance-claims-effective-strategies-for-homeowners/",
           "https://steadfastroofingfl.com/blog/comprehensive-guide-to-preventing-roof-damage-caused-by-fireworks/",
           "https://steadfastroofingfl.com/blog/sustainable-roofing-solutions-for-contemporary-homes/",
-          "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/",
-          "https://steadfastroofingfl.com/blog/is-an-a-frame-roof-a-good-choice-for-my-flat-roof/",
-          "https://steadfastroofingfl.com/blog/is-a-flat-roof-the-best-choice-for-your-property/"
+          "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -1688,10 +1369,10 @@
   {
     "url": "https://roofxincfl.com/",
     "title": "Roofers Tampa FL | Roofing Company & Contractor | RoofX",
-    "priorityScore": 10,
+    "priorityScore": 25,
     "findings": [
       {
-        "finding_id": "hash_2.2_1796189996575_v31x0",
+        "finding_id": "hash_2.2_1796292376984_115g2",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -1709,7 +1390,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.1_1796189996575_pzl5w",
+        "finding_id": "hash_2.1_1796292376984_dot0u",
         "check_id": "2.1",
         "status": "fail",
         "scope": "page",
@@ -1727,7 +1408,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189996575_s6jlb",
+        "finding_id": "hash_3.2_1796292376984_ipi72",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1745,7 +1426,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796189996575_nk0fx",
+        "finding_id": "hash_3.2_1796292376984_0ukr2",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1759,24 +1440,6 @@
         "customer_impact": "Unreadable on phone.",
         "blocked_action": "User cannot convert",
         "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796189996575_uhlwq",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       }
@@ -1797,72 +1460,72 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 364,
+    "total_urls_found": 365,
     "existing_pages": [
-      "https://roofxincfl.com/blog/tampa-roofing-storm-season-2026/",
-      "https://roofxincfl.com/blog/how-to-file-roof-insurance-claim-florida/",
       "https://roofxincfl.com/blog/tampa-hurricane-roof-prep-checklist/",
-      "https://roofxincfl.com/blog/how-to-choose-tampa-roofer/",
       "https://roofxincfl.com/blog/signs-tampa-roof-needs-replacement/",
-      "https://roofxincfl.com/blog/roof-replacement-cost-tampa-2026/",
-      "https://roofxincfl.com/blog/asphalt-vs-metal-roofing-florida/",
       "https://roofxincfl.com/blog/roof-warranty-explained/",
       "https://roofxincfl.com/blog/florida-flat-roofs-tpo-modified-bitumen-epdm/",
-      "https://roofxincfl.com/blog/tile-roof-repair-tampa-lift-and-relay/",
       "https://roofxincfl.com/blog/tampa-roof-financing-guide/",
-      "https://roofxincfl.com/blog/storm-damage-documentation-tampa-photo-guide/",
       "https://roofxincfl.com/blog/flat-roof-pros-and-cons/",
       "https://roofxincfl.com/blog/explore-the-variety-of-roof-tile-options/",
-      "https://roofxincfl.com/blog/2023-roofing-trends/",
       "https://roofxincfl.com/blog/how-often-should-a-roof-inspection-happen/",
-      "https://roofxincfl.com/blog/common-reasons-why-a-house-wont-stay-cool/",
+      "https://roofxincfl.com/blog/2023-roofing-trends/",
       "https://roofxincfl.com/blog/the-most-common-florida-roof-problems/",
-      "https://roofxincfl.com/blog/reasons-to-hire-a-professional-roofer-for-skylight-installation/",
+      "https://roofxincfl.com/blog/common-reasons-why-a-house-wont-stay-cool/",
       "https://roofxincfl.com/blog/how-often-should-a-roof-be-replaced/",
-      "https://roofxincfl.com/blog/have-roof-damage-a-guide-to-filing-an-insurance-claim/",
       "https://roofxincfl.com/blog/all-about-metal-roofing/",
-      "https://roofxincfl.com/blog/telltale-signs-its-time-for-a-new-roof/",
-      "https://roofxincfl.com/blog/comparing-thermoset-and-thermoplastic-commercial-roofing/",
       "https://roofxincfl.com/blog/commercial-flat-roof-maintenance-guide/",
       "https://roofxincfl.com/blog/discussing-the-pros-and-cons-of-flat-roofs/",
       "https://roofxincfl.com/blog/a-simple-guide-to-different-types-of-skylights/",
       "https://roofxincfl.com/blog/how-to-maintain-tile-roofs/",
       "https://roofxincfl.com/blog/what-happens-during-a-roof-inspection/",
-      "https://roofxincfl.com/blog/a-simple-guide-to-roof-soffits/",
-      "https://roofxincfl.com/blog/shingles-vs-metal-roofing-which-is-the-right-roofing-option/",
-      "https://roofxincfl.com/blog/how-to-prepare-a-florida-home-for-a-hurricane/",
       "https://roofxincfl.com/blog/how-to-maintain-a-flat-roof/",
-      "https://roofxincfl.com/blog/warning-signs-a-roof-needs-immediate-repair/",
+      "https://roofxincfl.com/blog/how-to-prepare-a-florida-home-for-a-hurricane/",
       "https://roofxincfl.com/blog/common-causes-for-a-leaking-roof/",
       "https://roofxincfl.com/blog/how-long-does-roof-replacement-take-tampa/",
       "https://roofxincfl.com/blog/repair-or-replace-roof-orlando/",
-      "https://roofxincfl.com/blog/how-long-does-a-roof-last-orlando/",
       "https://roofxincfl.com/blog/do-i-need-a-permit-to-replace-my-roof-tampa/",
       "https://roofxincfl.com/blog/do-i-need-hoa-approval-for-a-new-roof-orlando/",
       "https://roofxincfl.com/blog/metal-or-tile-roof-orlando/",
+      "https://roofxincfl.com/blog/is-a-standing-seam-metal-roof-worth-it-tampa/",
+      "https://roofxincfl.com/blog/can-you-put-a-new-roof-over-an-old-roof-orlando/",
+      "https://roofxincfl.com/blog/what-to-do-when-your-roof-leaks-orlando/",
+      "https://roofxincfl.com/blog/how-to-choose-tampa-roofer/",
+      "https://roofxincfl.com/blog/roof-replacement-cost-tampa-2026/",
+      "https://roofxincfl.com/blog/asphalt-vs-metal-roofing-florida/",
+      "https://roofxincfl.com/blog/tile-roof-repair-tampa-lift-and-relay/",
+      "https://roofxincfl.com/blog/storm-damage-documentation-tampa-photo-guide/",
+      "https://roofxincfl.com/blog/reasons-to-hire-a-professional-roofer-for-skylight-installation/",
+      "https://roofxincfl.com/blog/have-roof-damage-a-guide-to-filing-an-insurance-claim/",
+      "https://roofxincfl.com/blog/comparing-thermoset-and-thermoplastic-commercial-roofing/",
+      "https://roofxincfl.com/blog/shingles-vs-metal-roofing-which-is-the-right-roofing-option/",
       "https://roofxincfl.com/blog/what-should-a-roof-replacement-quote-include-tampa/",
       "https://roofxincfl.com/blog/is-silicone-roof-coating-right-for-my-roof-tampa/",
-      "https://roofxincfl.com/blog/is-a-standing-seam-metal-roof-worth-it-tampa/",
-      "https://roofxincfl.com/blog/what-does-a-roof-wind-rating-mean-tampa/",
-      "https://roofxincfl.com/blog/can-you-put-a-new-roof-over-an-old-roof-orlando/",
       "https://roofxincfl.com/blog/how-often-should-a-roof-be-maintained-tampa/",
+      "https://roofxincfl.com/blog/tampa-roofing-storm-season-2026/",
+      "https://roofxincfl.com/blog/how-long-does-a-roof-last-orlando/",
+      "https://roofxincfl.com/blog/what-does-a-roof-wind-rating-mean-tampa/",
+      "https://roofxincfl.com/blog/telltale-signs-its-time-for-a-new-roof/",
+      "https://roofxincfl.com/blog/a-simple-guide-to-roof-soffits/",
+      "https://roofxincfl.com/blog/warning-signs-a-roof-needs-immediate-repair/",
+      "https://roofxincfl.com/blog/how-to-file-roof-insurance-claim-florida/",
       "https://roofxincfl.com/",
-      "https://roofxincfl.com/areas-we-serve/kissimmee/",
-      "https://roofxincfl.com/areas-we-serve/sanford/"
+      "https://roofxincfl.com/terms/"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 4632,
-      "cls": 0.014004911395889812,
-      "fcp": 368
+      "lcp": 1796,
+      "cls": 0.03147341579729877,
+      "fcp": 340
     },
     "redesign_blueprint": {
       "url": "https://roofxincfl.com/",
       "title": "Roofers Tampa FL | Roofing Company & Contractor | RoofX",
-      "priority_score": 10,
+      "priority_score": 25,
       "brand_assets": {
         "logo": "https://roofxincfl.com/wp-content/uploads/2026/10/roof-x-logo-tampa-roofing.png",
         "fonts": [
@@ -1875,56 +1538,56 @@
       },
       "site_architecture": {
         "pages_to_keep": [
-          "https://roofxincfl.com/blog/tampa-roofing-storm-season-2026/",
-          "https://roofxincfl.com/blog/how-to-file-roof-insurance-claim-florida/",
           "https://roofxincfl.com/blog/tampa-hurricane-roof-prep-checklist/",
-          "https://roofxincfl.com/blog/how-to-choose-tampa-roofer/",
           "https://roofxincfl.com/blog/signs-tampa-roof-needs-replacement/",
-          "https://roofxincfl.com/blog/roof-replacement-cost-tampa-2026/",
-          "https://roofxincfl.com/blog/asphalt-vs-metal-roofing-florida/",
           "https://roofxincfl.com/blog/roof-warranty-explained/",
           "https://roofxincfl.com/blog/florida-flat-roofs-tpo-modified-bitumen-epdm/",
-          "https://roofxincfl.com/blog/tile-roof-repair-tampa-lift-and-relay/",
           "https://roofxincfl.com/blog/tampa-roof-financing-guide/",
-          "https://roofxincfl.com/blog/storm-damage-documentation-tampa-photo-guide/",
           "https://roofxincfl.com/blog/flat-roof-pros-and-cons/",
           "https://roofxincfl.com/blog/explore-the-variety-of-roof-tile-options/",
-          "https://roofxincfl.com/blog/2023-roofing-trends/",
           "https://roofxincfl.com/blog/how-often-should-a-roof-inspection-happen/",
-          "https://roofxincfl.com/blog/common-reasons-why-a-house-wont-stay-cool/",
+          "https://roofxincfl.com/blog/2023-roofing-trends/",
           "https://roofxincfl.com/blog/the-most-common-florida-roof-problems/",
-          "https://roofxincfl.com/blog/reasons-to-hire-a-professional-roofer-for-skylight-installation/",
+          "https://roofxincfl.com/blog/common-reasons-why-a-house-wont-stay-cool/",
           "https://roofxincfl.com/blog/how-often-should-a-roof-be-replaced/",
-          "https://roofxincfl.com/blog/have-roof-damage-a-guide-to-filing-an-insurance-claim/",
           "https://roofxincfl.com/blog/all-about-metal-roofing/",
-          "https://roofxincfl.com/blog/telltale-signs-its-time-for-a-new-roof/",
-          "https://roofxincfl.com/blog/comparing-thermoset-and-thermoplastic-commercial-roofing/",
           "https://roofxincfl.com/blog/commercial-flat-roof-maintenance-guide/",
           "https://roofxincfl.com/blog/discussing-the-pros-and-cons-of-flat-roofs/",
           "https://roofxincfl.com/blog/a-simple-guide-to-different-types-of-skylights/",
           "https://roofxincfl.com/blog/how-to-maintain-tile-roofs/",
           "https://roofxincfl.com/blog/what-happens-during-a-roof-inspection/",
-          "https://roofxincfl.com/blog/a-simple-guide-to-roof-soffits/",
-          "https://roofxincfl.com/blog/shingles-vs-metal-roofing-which-is-the-right-roofing-option/",
-          "https://roofxincfl.com/blog/how-to-prepare-a-florida-home-for-a-hurricane/",
           "https://roofxincfl.com/blog/how-to-maintain-a-flat-roof/",
-          "https://roofxincfl.com/blog/warning-signs-a-roof-needs-immediate-repair/",
+          "https://roofxincfl.com/blog/how-to-prepare-a-florida-home-for-a-hurricane/",
           "https://roofxincfl.com/blog/common-causes-for-a-leaking-roof/",
           "https://roofxincfl.com/blog/how-long-does-roof-replacement-take-tampa/",
           "https://roofxincfl.com/blog/repair-or-replace-roof-orlando/",
-          "https://roofxincfl.com/blog/how-long-does-a-roof-last-orlando/",
           "https://roofxincfl.com/blog/do-i-need-a-permit-to-replace-my-roof-tampa/",
           "https://roofxincfl.com/blog/do-i-need-hoa-approval-for-a-new-roof-orlando/",
           "https://roofxincfl.com/blog/metal-or-tile-roof-orlando/",
+          "https://roofxincfl.com/blog/is-a-standing-seam-metal-roof-worth-it-tampa/",
+          "https://roofxincfl.com/blog/can-you-put-a-new-roof-over-an-old-roof-orlando/",
+          "https://roofxincfl.com/blog/what-to-do-when-your-roof-leaks-orlando/",
+          "https://roofxincfl.com/blog/how-to-choose-tampa-roofer/",
+          "https://roofxincfl.com/blog/roof-replacement-cost-tampa-2026/",
+          "https://roofxincfl.com/blog/asphalt-vs-metal-roofing-florida/",
+          "https://roofxincfl.com/blog/tile-roof-repair-tampa-lift-and-relay/",
+          "https://roofxincfl.com/blog/storm-damage-documentation-tampa-photo-guide/",
+          "https://roofxincfl.com/blog/reasons-to-hire-a-professional-roofer-for-skylight-installation/",
+          "https://roofxincfl.com/blog/have-roof-damage-a-guide-to-filing-an-insurance-claim/",
+          "https://roofxincfl.com/blog/comparing-thermoset-and-thermoplastic-commercial-roofing/",
+          "https://roofxincfl.com/blog/shingles-vs-metal-roofing-which-is-the-right-roofing-option/",
           "https://roofxincfl.com/blog/what-should-a-roof-replacement-quote-include-tampa/",
           "https://roofxincfl.com/blog/is-silicone-roof-coating-right-for-my-roof-tampa/",
-          "https://roofxincfl.com/blog/is-a-standing-seam-metal-roof-worth-it-tampa/",
-          "https://roofxincfl.com/blog/what-does-a-roof-wind-rating-mean-tampa/",
-          "https://roofxincfl.com/blog/can-you-put-a-new-roof-over-an-old-roof-orlando/",
           "https://roofxincfl.com/blog/how-often-should-a-roof-be-maintained-tampa/",
+          "https://roofxincfl.com/blog/tampa-roofing-storm-season-2026/",
+          "https://roofxincfl.com/blog/how-long-does-a-roof-last-orlando/",
+          "https://roofxincfl.com/blog/what-does-a-roof-wind-rating-mean-tampa/",
+          "https://roofxincfl.com/blog/telltale-signs-its-time-for-a-new-roof/",
+          "https://roofxincfl.com/blog/a-simple-guide-to-roof-soffits/",
+          "https://roofxincfl.com/blog/warning-signs-a-roof-needs-immediate-repair/",
+          "https://roofxincfl.com/blog/how-to-file-roof-insurance-claim-florida/",
           "https://roofxincfl.com/",
-          "https://roofxincfl.com/areas-we-serve/kissimmee/",
-          "https://roofxincfl.com/areas-we-serve/sanford/"
+          "https://roofxincfl.com/terms/"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -1935,8 +1598,7 @@
         "Reduce fields.",
         "Fix handler.",
         "Increase padding.",
-        "Increase to 16px.",
-        "Optimize assets."
+        "Increase to 16px."
       ],
       "conversion_strategy": []
     }
@@ -1947,7 +1609,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796190038012_0iu61",
+        "finding_id": "hash_10.4_1796292418609_9q697",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -1965,7 +1627,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.8_1796190041008_6nays",
+        "finding_id": "hash_10.8_1796292421708_5ja0d",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -1983,7 +1645,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190200698_5mdlm",
+        "finding_id": "hash_3.2_1796292581327_7s83h",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2001,7 +1663,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190200698_lt12e",
+        "finding_id": "hash_3.2_1796292581327_hd1yq",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2019,7 +1681,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190200698_dftue",
+        "finding_id": "hash_4.1_1796292581327_zfmzd",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -2037,7 +1699,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796190200698_1zhkg",
+        "finding_id": "hash_5.2_1796292581327_611el",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -2055,7 +1717,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796190200698_whkl5",
+        "finding_id": "hash_6.1_1796292581327_gi1vo",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -2073,7 +1735,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796190200698_o6wcv",
+        "finding_id": "hash_10.6_1796292581327_86ba3",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -2134,9 +1796,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 15176,
+      "lcp": 15188,
       "cls": 0.00723111505485887,
-      "fcp": 2796
+      "fcp": 2780
     },
     "redesign_blueprint": {
       "url": "https://jenkinsroofingtampa.com/",
@@ -2202,7 +1864,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796190235666_15ro3",
+        "finding_id": "hash_1.2_1796292617087_8jsne",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -2220,7 +1882,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796190235666_gq6ad",
+        "finding_id": "hash_2.2_1796292617087_o0kuw",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -2238,7 +1900,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.1_1796190235666_c44hq",
+        "finding_id": "hash_2.1_1796292617087_rqnqf",
         "check_id": "2.1",
         "status": "fail",
         "scope": "page",
@@ -2256,7 +1918,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190235666_tmkf7",
+        "finding_id": "hash_3.2_1796292617087_2gv06",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2274,7 +1936,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190235666_r89gb",
+        "finding_id": "hash_3.2_1796292617087_j09xh",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2292,25 +1954,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190235666_vu2rn",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796190235666_agm46",
+        "finding_id": "hash_5.2_1796292617087_a12xk",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -2402,9 +2046,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2600,
+      "lcp": 2332,
       "cls": 0.0006265597044847461,
-      "fcp": 728
+      "fcp": 760
     },
     "redesign_blueprint": {
       "url": "https://handymanroofing.com/areas-served/tampa/",
@@ -2484,7 +2128,6 @@
         "Fix handler.",
         "Increase padding.",
         "Increase to 16px.",
-        "Optimize assets.",
         "Add JSON-LD."
       ],
       "conversion_strategy": []
@@ -2496,7 +2139,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796190280235_4h31l",
+        "finding_id": "hash_10.8_1796292661016_emmbi",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -2514,7 +2157,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796190350588_rtdxn",
+        "finding_id": "hash_1.2_1796292731267_knubf",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -2532,7 +2175,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190350588_s1wtq",
+        "finding_id": "hash_3.2_1796292731267_lexxd",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2550,7 +2193,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190350588_0jvs9",
+        "finding_id": "hash_3.2_1796292731267_rh5cm",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2568,7 +2211,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190350588_40dxt",
+        "finding_id": "hash_4.1_1796292731267_l11fy",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -2586,7 +2229,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796190350588_pg6fq",
+        "finding_id": "hash_5.2_1796292731267_vi322",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -2678,9 +2321,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 11288,
+      "lcp": 11304,
       "cls": 0.010504571740561497,
-      "fcp": 4268
+      "fcp": 4312
     },
     "redesign_blueprint": {
       "url": "https://flsroof.com/residential-roofing/tampa-fl/",
@@ -2773,7 +2416,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796190360693_92bkz",
+        "finding_id": "hash_10.4_1796292741728_mjyyg",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -2791,7 +2434,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.3_1796190391126_zzx4a",
+        "finding_id": "hash_1.3_1796292772258_gtl50",
         "check_id": "1.3",
         "status": "fail",
         "scope": "page",
@@ -2809,7 +2452,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796190391126_v0s9p",
+        "finding_id": "hash_2.2_1796292772258_n54o4",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -2827,7 +2470,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.1_1796190391126_k39x6",
+        "finding_id": "hash_2.1_1796292772258_cmtf4",
         "check_id": "2.1",
         "status": "fail",
         "scope": "page",
@@ -2845,7 +2488,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190391126_p3xza",
+        "finding_id": "hash_3.2_1796292772258_23g3o",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2863,7 +2506,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190391126_oprs4",
+        "finding_id": "hash_3.2_1796292772258_yhsqh",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2881,7 +2524,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190391126_7qcnp",
+        "finding_id": "hash_4.1_1796292772258_za1eg",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -2899,7 +2542,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796190391126_6ube6",
+        "finding_id": "hash_5.2_1796292772258_xvjn8",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -2940,9 +2583,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 4072,
+      "lcp": 4112,
       "cls": 0.0010346581371460256,
-      "fcp": 3996
+      "fcp": 4044
     },
     "redesign_blueprint": {
       "url": "https://www.guildquality.com/find/roofers/tampa-fl",
@@ -2986,7 +2629,7 @@
     "priorityScore": 25,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796190433654_selii",
+        "finding_id": "hash_10.8_1796292814784_2e9ib",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -3004,7 +2647,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190454979_unjki",
+        "finding_id": "hash_3.2_1796292838807_xdm88",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3022,7 +2665,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190454979_as8nz",
+        "finding_id": "hash_3.2_1796292838807_zi28d",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3040,7 +2683,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190454979_jkg3j",
+        "finding_id": "hash_4.1_1796292838807_css97",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -3058,7 +2701,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796190454979_rrs0e",
+        "finding_id": "hash_6.1_1796292838807_mn645",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -3092,8 +2735,11 @@
       "email": "info@steadfastroofingfl.com"
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 664,
+    "total_urls_found": 775,
     "existing_pages": [
+      "https://steadfastroofingfl.com/blog/comparing-gaf-timberline-hdz-and-uhdz-shingles-what-you-need-to-know/",
+      "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
+      "https://steadfastroofingfl.com/blog/in-depth-review-gaf-shingles-for-homes-in-ruskin/",
       "https://steadfastroofingfl.com/blog/how-to-identify-and-repair-leaks-in-commercial-roofs/",
       "https://steadfastroofingfl.com/blog/top-5-best-rated-roofers-in-tampa-fl/",
       "https://steadfastroofingfl.com/blog/gambrel-roofs-explained-benefits-drawbacks-and-examples/",
@@ -3130,7 +2776,6 @@
       "https://steadfastroofingfl.com/blog/atlas-shingles-vs-owens-corning-shingles/",
       "https://steadfastroofingfl.com/blog/atlas-shingles/",
       "https://steadfastroofingfl.com/blog/iko-shingle-colors/",
-      "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
       "https://steadfastroofingfl.com/blog/5-benefits-of-iko-dynasty-shingles/",
       "https://steadfastroofingfl.com/blog/how-long-do-metal-roofs-last-in-florida/",
       "https://steadfastroofingfl.com/blog/the-hidden-dangers-of-trees-to-your-roof/",
@@ -3141,18 +2786,16 @@
       "https://steadfastroofingfl.com/blog/navigating-denied-roof-insurance-claims-effective-strategies-for-homeowners/",
       "https://steadfastroofingfl.com/blog/comprehensive-guide-to-preventing-roof-damage-caused-by-fireworks/",
       "https://steadfastroofingfl.com/blog/sustainable-roofing-solutions-for-contemporary-homes/",
-      "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/",
-      "https://steadfastroofingfl.com/blog/is-an-a-frame-roof-a-good-choice-for-my-flat-roof/",
-      "https://steadfastroofingfl.com/blog/is-a-flat-roof-the-best-choice-for-your-property/"
+      "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3248,
-      "cls": 0.013625139096344047,
-      "fcp": 784
+      "lcp": 4244,
+      "cls": 0.017482242606341347,
+      "fcp": 1724
     },
     "redesign_blueprint": {
       "url": "https://steadfastroofingfl.com/roofing/tampa/",
@@ -3170,6 +2813,9 @@
       },
       "site_architecture": {
         "pages_to_keep": [
+          "https://steadfastroofingfl.com/blog/comparing-gaf-timberline-hdz-and-uhdz-shingles-what-you-need-to-know/",
+          "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
+          "https://steadfastroofingfl.com/blog/in-depth-review-gaf-shingles-for-homes-in-ruskin/",
           "https://steadfastroofingfl.com/blog/how-to-identify-and-repair-leaks-in-commercial-roofs/",
           "https://steadfastroofingfl.com/blog/top-5-best-rated-roofers-in-tampa-fl/",
           "https://steadfastroofingfl.com/blog/gambrel-roofs-explained-benefits-drawbacks-and-examples/",
@@ -3206,7 +2852,6 @@
           "https://steadfastroofingfl.com/blog/atlas-shingles-vs-owens-corning-shingles/",
           "https://steadfastroofingfl.com/blog/atlas-shingles/",
           "https://steadfastroofingfl.com/blog/iko-shingle-colors/",
-          "https://steadfastroofingfl.com/blog/owens-corning-vs-gaf/",
           "https://steadfastroofingfl.com/blog/5-benefits-of-iko-dynasty-shingles/",
           "https://steadfastroofingfl.com/blog/how-long-do-metal-roofs-last-in-florida/",
           "https://steadfastroofingfl.com/blog/the-hidden-dangers-of-trees-to-your-roof/",
@@ -3217,9 +2862,7 @@
           "https://steadfastroofingfl.com/blog/navigating-denied-roof-insurance-claims-effective-strategies-for-homeowners/",
           "https://steadfastroofingfl.com/blog/comprehensive-guide-to-preventing-roof-damage-caused-by-fireworks/",
           "https://steadfastroofingfl.com/blog/sustainable-roofing-solutions-for-contemporary-homes/",
-          "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/",
-          "https://steadfastroofingfl.com/blog/is-an-a-frame-roof-a-good-choice-for-my-flat-roof/",
-          "https://steadfastroofingfl.com/blog/is-a-flat-roof-the-best-choice-for-your-property/"
+          "https://steadfastroofingfl.com/blog/cost-effectiveness-of-tile-roofs-in-florida-a-detailed-analysis/"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -3244,7 +2887,7 @@
     "priorityScore": 40,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796190473210_2zt92",
+        "finding_id": "hash_1.2_1796292857056_alamo",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -3262,7 +2905,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796190473210_ykvl3",
+        "finding_id": "hash_10.1_1796292857056_7b2ii",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -3280,7 +2923,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190473210_qltij",
+        "finding_id": "hash_3.2_1796292857056_9qttv",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3372,9 +3015,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 352,
+      "lcp": 336,
       "cls": 0.04376459985175535,
-      "fcp": 308
+      "fcp": 296
     },
     "redesign_blueprint": {
       "url": "https://tacticalroofingcompany.com/",
@@ -3464,7 +3107,7 @@
     "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796190593645_rw5q4",
+        "finding_id": "hash_1.2_1796292983448_il5s4",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -3482,7 +3125,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.1_1796190593645_ml211",
+        "finding_id": "hash_3.1_1796292983448_vl75p",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -3500,7 +3143,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190593645_09dd6",
+        "finding_id": "hash_3.2_1796292983448_kyfkd",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3518,7 +3161,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190593645_85shk",
+        "finding_id": "hash_3.2_1796292983448_dbr9p",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3536,7 +3179,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190593645_lunbl",
+        "finding_id": "hash_4.1_1796292983448_d2tkj",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -3628,9 +3271,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 11776,
+      "lcp": 11724,
       "cls": 0.1180931902490268,
-      "fcp": 1676
+      "fcp": 1644
     },
     "redesign_blueprint": {
       "url": "https://janneyroofing.com/tampa/roofing-company/",
@@ -3720,7 +3363,7 @@
     "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796190637907_jlaoz",
+        "finding_id": "hash_10.8_1796293027632_ifhvy",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -3738,7 +3381,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796190721644_wvemt",
+        "finding_id": "hash_1.2_1796293103603_3r5ei",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -3756,7 +3399,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796190721644_okcvn",
+        "finding_id": "hash_2.2_1796293103603_8l5r1",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -3774,7 +3417,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190721644_k0ac0",
+        "finding_id": "hash_3.2_1796293103603_92mtx",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3792,7 +3435,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190721644_muf39",
+        "finding_id": "hash_3.2_1796293103603_c0v2k",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3810,7 +3453,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190721644_3fwiy",
+        "finding_id": "hash_4.1_1796293103603_wgpgb",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -3902,9 +3545,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 13152,
+      "lcp": 13364,
       "cls": 0.08270287085243265,
-      "fcp": 6452
+      "fcp": 6432
     },
     "redesign_blueprint": {
       "url": "https://rigroofing.com/service-area/hillsborough-county/tampa",
@@ -3997,7 +3640,7 @@
     "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796190758935_afkzd",
+        "finding_id": "hash_10.4_1796293141624_bsxki",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -4015,7 +3658,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796190842110_icfqq",
+        "finding_id": "hash_2.2_1796293225561_yfz95",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -4033,7 +3676,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190842110_5i2ui",
+        "finding_id": "hash_3.2_1796293225561_mkkwk",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4051,7 +3694,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190842110_7fk0t",
+        "finding_id": "hash_3.2_1796293225561_89ett",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4069,7 +3712,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190842110_711q4",
+        "finding_id": "hash_4.1_1796293225561_kslr9",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4087,7 +3730,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796190842110_7q040",
+        "finding_id": "hash_10.6_1796293225561_qxj90",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -4179,9 +3822,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3048,
-      "cls": 0.02284299428849192,
-      "fcp": 2980
+      "lcp": 3008,
+      "cls": 0.022832915495366923,
+      "fcp": 2920
     },
     "redesign_blueprint": {
       "url": "https://www.tcrfg.com/tampa",
@@ -4275,7 +3918,7 @@
     "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796190850885_lyyzp",
+        "finding_id": "hash_10.4_1796293234896_hxh0d",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -4293,7 +3936,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796190915685_6rb4r",
+        "finding_id": "hash_10.1_1796293300915_gck3n",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -4311,7 +3954,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190915685_l6c0r",
+        "finding_id": "hash_3.2_1796293300915_bk2jg",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4329,7 +3972,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190915685_48yhq",
+        "finding_id": "hash_3.2_1796293300915_sk7aq",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4347,7 +3990,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190915685_nzqjz",
+        "finding_id": "hash_4.1_1796293300915_bngfw",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4388,9 +4031,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2780,
+      "lcp": 2688,
       "cls": 0.08208035936944767,
-      "fcp": 2780
+      "fcp": 2688
     },
     "redesign_blueprint": {
       "url": "https://www.varsityzone.com/tampa-fl/",
@@ -4432,7 +4075,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796190957942_46f20",
+        "finding_id": "hash_10.8_1796293342885_vv4c2",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -4450,7 +4093,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796190973293_pedy6",
+        "finding_id": "hash_1.2_1796293357658_gcxu0",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -4468,7 +4111,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190973293_37y2m",
+        "finding_id": "hash_3.2_1796293357658_ne649",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4486,7 +4129,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796190973293_1ej80",
+        "finding_id": "hash_3.2_1796293357658_bnee5",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4504,7 +4147,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796190973293_radpq",
+        "finding_id": "hash_4.1_1796293357658_mlt61",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4522,7 +4165,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796190973293_1s5jj",
+        "finding_id": "hash_5.2_1796293357658_zvogh",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -4540,7 +4183,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.3_1796190973293_rccz2",
+        "finding_id": "hash_10.3_1796293357658_tlbzx",
         "check_id": "10.3",
         "status": "fail",
         "scope": "page",
@@ -4574,7 +4217,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 11397,
+    "total_urls_found": 11448,
     "existing_pages": [
       "https://www.consumeraffairs.com/awards/",
       "https://www.consumeraffairs.com/awards/extended-car-warranties/",
@@ -4632,9 +4275,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2940,
+      "lcp": 2736,
       "cls": 0,
-      "fcp": 2940
+      "fcp": 2736
     },
     "redesign_blueprint": {
       "url": "https://www.consumeraffairs.com/homeowners/hvac-companies-tampa.html",
@@ -4729,7 +4372,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796191019529_rr2qz",
+        "finding_id": "hash_10.8_1796293404018_6sami",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -4747,7 +4390,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796191047041_dg02c",
+        "finding_id": "hash_1.2_1796293431206_p9plm",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -4765,7 +4408,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191047041_tl4ze",
+        "finding_id": "hash_3.2_1796293431206_vej9l",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4783,7 +4426,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191047041_qijvx",
+        "finding_id": "hash_3.2_1796293431206_s18e5",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4801,7 +4444,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191047041_6a8nr",
+        "finding_id": "hash_4.1_1796293431206_0j6to",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4819,7 +4462,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191047041_f4xqy",
+        "finding_id": "hash_5.2_1796293431206_670lr",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -4911,9 +4554,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3400,
+      "lcp": 3700,
       "cls": 0.24120138255664716,
-      "fcp": 1180
+      "fcp": 1148
     },
     "redesign_blueprint": {
       "url": "https://mechanicalone.com/locations/tampa-fl/",
@@ -5006,7 +4649,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796191106276_8ydsj",
+        "finding_id": "hash_10.1_1796293491876_pxlte",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -5024,7 +4667,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.1_1796191106276_1263g",
+        "finding_id": "hash_3.1_1796293491876_i2sw4",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -5042,7 +4685,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191106276_8u2ry",
+        "finding_id": "hash_3.2_1796293491876_avi3y",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5060,7 +4703,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191106276_dzs8v",
+        "finding_id": "hash_3.2_1796293491876_2famk",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5078,7 +4721,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191106276_25fv9",
+        "finding_id": "hash_4.1_1796293491876_s4ezl",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -5096,7 +4739,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191106276_nul3z",
+        "finding_id": "hash_5.2_1796293491876_8tdc3",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5188,9 +4831,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 14004,
+      "lcp": 14052,
       "cls": 0.0073500318777828255,
-      "fcp": 2172
+      "fcp": 2368
     },
     "redesign_blueprint": {
       "url": "https://koolgatorhvac.com/blog/7-best-hvac-companies-in-tampa-fl/",
@@ -5283,7 +4926,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796191177785_ggivo",
+        "finding_id": "hash_10.1_1796293564029_c0meb",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -5301,7 +4944,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191177785_no3u8",
+        "finding_id": "hash_3.2_1796293564029_38npt",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5319,7 +4962,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191177785_zv7z3",
+        "finding_id": "hash_3.2_1796293564029_6rt49",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5337,7 +4980,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191177785_j2fj8",
+        "finding_id": "hash_4.1_1796293564029_fjg2t",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -5355,7 +4998,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191177785_xo2pn",
+        "finding_id": "hash_5.2_1796293564029_z04xw",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5447,9 +5090,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2876,
+      "lcp": 2916,
       "cls": 0,
-      "fcp": 1624
+      "fcp": 1608
     },
     "redesign_blueprint": {
       "url": "https://www.flairhvac.com/",
@@ -5541,7 +5184,7 @@
     "priorityScore": 55,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796191252593_2hvdv",
+        "finding_id": "hash_3.2_1796293641236_12ta8",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5559,7 +5202,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191252593_b3du4",
+        "finding_id": "hash_3.2_1796293641236_hmqrq",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5577,7 +5220,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191252593_74so1",
+        "finding_id": "hash_4.1_1796293641236_lv7rg",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -5669,9 +5312,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 7816,
+      "lcp": 8008,
       "cls": 0.18899955231260787,
-      "fcp": 1764
+      "fcp": 1816
     },
     "redesign_blueprint": {
       "url": "https://www.hawkinsserviceco.com/hvac/",
@@ -5759,7 +5402,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796191259961_gurxc",
+        "finding_id": "hash_10.4_1796293648809_e31kn",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -5777,7 +5420,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796191300255_r6o9u",
+        "finding_id": "hash_10.1_1796293688465_lnl1s",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -5795,7 +5438,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191300255_o94zp",
+        "finding_id": "hash_3.2_1796293688465_2xr8y",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5813,7 +5456,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191300255_tbxy1",
+        "finding_id": "hash_3.2_1796293688465_45sxa",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5831,7 +5474,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191300255_63m2o",
+        "finding_id": "hash_4.1_1796293688465_uryg3",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -5849,7 +5492,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191300255_rsqeu",
+        "finding_id": "hash_5.2_1796293688465_r8aoj",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5890,9 +5533,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 4308,
+      "lcp": 4344,
       "cls": 0.0001814807062743079,
-      "fcp": 1904
+      "fcp": 1884
     },
     "redesign_blueprint": {
       "url": "https://ackenny.com/",
@@ -5930,424 +5573,12 @@
     }
   },
   {
-    "url": "https://3hac.com/",
-    "title": "Honest & Reliable HVAC Services in Tampa Bay | 3H AC",
-    "priorityScore": 30,
-    "findings": [
-      {
-        "finding_id": "hash_2.2_1796191398930_b7pgf",
-        "check_id": "2.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "High form friction",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users abandon form.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Reduce fields.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796191398930_nv2g5",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796191398930_wly57",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796191398930_zcyt2",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796191398930_73s1p",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(11, 116, 193)",
-      "headingFont": "Urbanist, sans-serif",
-      "bodyFont": "Inter, sans-serif",
-      "logoUrl": "https://3hac.com/wp-content/uploads/2026/10/3hac-logo-new.webp",
-      "phone": "(813) 979-4208",
-      "email": "3hac@3hcontracting.com"
-    },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 171,
-    "existing_pages": [
-      "https://3hac.com/checklist-for-hiring-a-heating-and-cooling-specialist-in-tampa/",
-      "https://3hac.com/learn-how-your-air-conditioning-system-works/",
-      "https://3hac.com/why-your-ac-isnt-blowing-cold-air/",
-      "https://3hac.com/why-is-your-ac-leaking-water/",
-      "https://3hac.com/3-ways-to-save-money-on-your-air-conditioning-this-summer/",
-      "https://3hac.com/home-energy-saving-tips/",
-      "https://3hac.com/reducing-humidity-in-your-home/",
-      "https://3hac.com/tips-for-finding-an-ac-cooling-specialist/",
-      "https://3hac.com/should-i-install-my-own-hvac-or-use-a-pro/",
-      "https://3hac.com/hvac-furnace-seasonal-tune-ups/",
-      "https://3hac.com/diy-hvac-7-tips-to-save-you-money/",
-      "https://3hac.com/your-hvac-filters-are-the-unsung-heroes/",
-      "https://3hac.com/hvac-inspection-repair-by-the-season/",
-      "https://3hac.com/3-signs-of-ac-refrigerant-leak/",
-      "https://3hac.com/5-benefits-of-regular-commercial-hvac-maintenance/",
-      "https://3hac.com/5-benefits-of-smart-hvac-control-system/",
-      "https://3hac.com/5-common-air-conditioner-problems-tampa/",
-      "https://3hac.com/5-maintenance-tips-for-commercial-hvac/",
-      "https://3hac.com/5-air-conditioner-myths-tampa/",
-      "https://3hac.com/5-things-to-consider-before-installing-a-commercial-hvac-unit/",
-      "https://3hac.com/how-often-should-you-change-air-filter/",
-      "https://3hac.com/benefits-of-programmable-thermostats-commercial-hvac/",
-      "https://3hac.com/ideal-office-temperature/",
-      "https://3hac.com/how-to-hire-dependable-hvac-professionals-tampa/",
-      "https://3hac.com/4-signs-air-conditioner-is-going-out/",
-      "https://3hac.com/how-to-select-ac-installation-contractor/",
-      "https://3hac.com/how-to-choose-a-commercial-hvac-company-in-tampa/",
-      "https://3hac.com/most-common-commercial-hvac-issues-tampa/",
-      "https://3hac.com/ac-running-constantly-10-common-reasons-why/",
-      "https://3hac.com/tampa-hvac-system-design/",
-      "https://3hac.com/when-should-i-replace-my-ac-unit/",
-      "https://3hac.com/hvac-and-indoor-air-quality-services-in-lutz/",
-      "https://3hac.com/why-commercial-ac-maintenance-is-crucial-for-businesses-in-tampa-fl/",
-      "https://3hac.com/signs-its-time-to-replace-your-old-hvac-system/",
-      "https://3hac.com/the-role-of-thermostats-in-hvac-efficiency/",
-      "https://3hac.com/common-hvac-issues-in-brandon-fl-and-how-to-troubleshoot-them/",
-      "https://3hac.com/upgrading-to-smart-thermostats-for-lutz-fl-homes/",
-      "https://3hac.com/upgrade-old-ac-unit-r22/",
-      "https://3hac.com/hvac-tips-for-snowbirds-tampa/",
-      "https://3hac.com/preparing-hvac-system-for-winter/",
-      "https://3hac.com/can-covid-spread-through-hvac-systems/",
-      "https://3hac.com/home-heater-may-smell-like-something-burning/",
-      "https://3hac.com/what-are-the-advantages-of-an-hvac-zoning-system/",
-      "https://3hac.com/hvac-repair-or-replace-tampa/",
-      "https://3hac.com/the-difference-between-hvac-and-ac/",
-      "https://3hac.com/why-ac-hvac-system-running-nonstop/",
-      "https://3hac.com/importance-of-indoor-air-quality/",
-      "https://3hac.com/troubleshooting-common-pool-heater-issues/",
-      "https://3hac.com/commercial-hvac-installation-video/",
-      "https://3hac.com/algaecides-prevent-hvac-clogs/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 17592,
-      "cls": 0,
-      "fcp": 2252
-    },
-    "redesign_blueprint": {
-      "url": "https://3hac.com/",
-      "title": "Honest & Reliable HVAC Services in Tampa Bay | 3H AC",
-      "priority_score": 30,
-      "brand_assets": {
-        "logo": "https://3hac.com/wp-content/uploads/2026/10/3hac-logo-new.webp",
-        "fonts": [
-          "Urbanist, sans-serif",
-          "Inter, sans-serif"
-        ],
-        "primary_color": "rgb(11, 116, 193)",
-        "phone": "(813) 979-4208",
-        "email": "3hac@3hcontracting.com"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://3hac.com/checklist-for-hiring-a-heating-and-cooling-specialist-in-tampa/",
-          "https://3hac.com/learn-how-your-air-conditioning-system-works/",
-          "https://3hac.com/why-your-ac-isnt-blowing-cold-air/",
-          "https://3hac.com/why-is-your-ac-leaking-water/",
-          "https://3hac.com/3-ways-to-save-money-on-your-air-conditioning-this-summer/",
-          "https://3hac.com/home-energy-saving-tips/",
-          "https://3hac.com/reducing-humidity-in-your-home/",
-          "https://3hac.com/tips-for-finding-an-ac-cooling-specialist/",
-          "https://3hac.com/should-i-install-my-own-hvac-or-use-a-pro/",
-          "https://3hac.com/hvac-furnace-seasonal-tune-ups/",
-          "https://3hac.com/diy-hvac-7-tips-to-save-you-money/",
-          "https://3hac.com/your-hvac-filters-are-the-unsung-heroes/",
-          "https://3hac.com/hvac-inspection-repair-by-the-season/",
-          "https://3hac.com/3-signs-of-ac-refrigerant-leak/",
-          "https://3hac.com/5-benefits-of-regular-commercial-hvac-maintenance/",
-          "https://3hac.com/5-benefits-of-smart-hvac-control-system/",
-          "https://3hac.com/5-common-air-conditioner-problems-tampa/",
-          "https://3hac.com/5-maintenance-tips-for-commercial-hvac/",
-          "https://3hac.com/5-air-conditioner-myths-tampa/",
-          "https://3hac.com/5-things-to-consider-before-installing-a-commercial-hvac-unit/",
-          "https://3hac.com/how-often-should-you-change-air-filter/",
-          "https://3hac.com/benefits-of-programmable-thermostats-commercial-hvac/",
-          "https://3hac.com/ideal-office-temperature/",
-          "https://3hac.com/how-to-hire-dependable-hvac-professionals-tampa/",
-          "https://3hac.com/4-signs-air-conditioner-is-going-out/",
-          "https://3hac.com/how-to-select-ac-installation-contractor/",
-          "https://3hac.com/how-to-choose-a-commercial-hvac-company-in-tampa/",
-          "https://3hac.com/most-common-commercial-hvac-issues-tampa/",
-          "https://3hac.com/ac-running-constantly-10-common-reasons-why/",
-          "https://3hac.com/tampa-hvac-system-design/",
-          "https://3hac.com/when-should-i-replace-my-ac-unit/",
-          "https://3hac.com/hvac-and-indoor-air-quality-services-in-lutz/",
-          "https://3hac.com/why-commercial-ac-maintenance-is-crucial-for-businesses-in-tampa-fl/",
-          "https://3hac.com/signs-its-time-to-replace-your-old-hvac-system/",
-          "https://3hac.com/the-role-of-thermostats-in-hvac-efficiency/",
-          "https://3hac.com/common-hvac-issues-in-brandon-fl-and-how-to-troubleshoot-them/",
-          "https://3hac.com/upgrading-to-smart-thermostats-for-lutz-fl-homes/",
-          "https://3hac.com/upgrade-old-ac-unit-r22/",
-          "https://3hac.com/hvac-tips-for-snowbirds-tampa/",
-          "https://3hac.com/preparing-hvac-system-for-winter/",
-          "https://3hac.com/can-covid-spread-through-hvac-systems/",
-          "https://3hac.com/home-heater-may-smell-like-something-burning/",
-          "https://3hac.com/what-are-the-advantages-of-an-hvac-zoning-system/",
-          "https://3hac.com/hvac-repair-or-replace-tampa/",
-          "https://3hac.com/the-difference-between-hvac-and-ac/",
-          "https://3hac.com/why-ac-hvac-system-running-nonstop/",
-          "https://3hac.com/importance-of-indoor-air-quality/",
-          "https://3hac.com/troubleshooting-common-pool-heater-issues/",
-          "https://3hac.com/commercial-hvac-installation-video/",
-          "https://3hac.com/algaecides-prevent-hvac-clogs/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Reduce fields.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Optimize assets.",
-        "Add JSON-LD."
-      ],
-      "conversion_strategy": []
-    }
-  },
-  {
-    "url": "https://www.delair.com/tampa/",
-    "title": "Tampa HVAC, Plumbing & Electrical | Del-Air",
-    "priorityScore": 10,
-    "findings": [
-      {
-        "finding_id": "hash_10.4_1796191409250_z6zsf",
-        "check_id": "10.4",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No cost page",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave to find pricing.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add a pricing page.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_2.2_1796191419745_rjwyx",
-        "check_id": "2.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "High form friction",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users abandon form.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Reduce fields.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.1_1796191419745_n1tsp",
-        "check_id": "3.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Mobile layout broken",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Requires horizontal scroll.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Fix CSS.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796191419745_9czv8",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796191419745_rc31a",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(95, 199, 245)",
-      "headingFont": "Prompt, sans-serif",
-      "bodyFont": "\"Open Sans\", sans-serif",
-      "logoUrl": "https://www.delair.com/images/brand/logo-dark.2511061515446.png",
-      "phone": "(656) 218-4606",
-      "email": null
-    },
-    "site_management_status": "unknown",
-    "total_urls_found": 0,
-    "existing_pages": [],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 2056.3900000001304,
-      "cls": 0.0004887764719501427,
-      "fcp": 2056.3900000001304
-    },
-    "redesign_blueprint": {
-      "url": "https://www.delair.com/tampa/",
-      "title": "Tampa HVAC, Plumbing & Electrical | Del-Air",
-      "priority_score": 10,
-      "brand_assets": {
-        "logo": "https://www.delair.com/images/brand/logo-dark.2511061515446.png",
-        "fonts": [
-          "Prompt, sans-serif",
-          "\"Open Sans\", sans-serif"
-        ],
-        "primary_color": "rgb(95, 199, 245)",
-        "phone": "(656) 218-4606",
-        "email": "Add email"
-      },
-      "site_architecture": {
-        "pages_to_keep": [],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add a pricing page.",
-        "Reduce fields.",
-        "Fix CSS.",
-        "Increase padding.",
-        "Increase to 16px."
-      ],
-      "conversion_strategy": [
-        "Users leave to find pricing."
-      ]
-    }
-  },
-  {
     "url": "https://www.onehourheatandair.com/tampa/",
     "title": "HVAC Repair Near Me | AC Repair in Tampa, FL | One Hour® of Tampa",
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_3.1_1796191505814_uyih6",
+        "finding_id": "hash_3.1_1796293772284_e3g1u",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -6365,7 +5596,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191505814_m8a0w",
+        "finding_id": "hash_3.2_1796293772284_eomwv",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6383,7 +5614,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191505814_i61ls",
+        "finding_id": "hash_3.2_1796293772284_e5q9y",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6401,7 +5632,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191505814_ewbxv",
+        "finding_id": "hash_4.1_1796293772284_d6zdy",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -6419,7 +5650,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191505814_ld82a",
+        "finding_id": "hash_5.2_1796293772284_batgx",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -6453,7 +5684,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 6141,
+    "total_urls_found": 6167,
     "existing_pages": [
       "https://www.onehourheatandair.com/",
       "https://www.onehourheatandair.com/about-us/",
@@ -6484,6 +5715,7 @@
       "https://www.onehourheatandair.com/annapolis/about-us/blog/",
       "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/april/will-got-his-keys/",
       "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/august/whats-happening-in-annapolis-this-september/",
+      "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/december/annapolis-events-this-december/",
       "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/july/happenings-in-annapolis-this-august/",
       "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/june/july-happenings-in-annapolis/",
       "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/may/coming-home-to-what-matters/",
@@ -6503,17 +5735,16 @@
       "https://www.onehourheatandair.com/areas-we-serve/rosemount/",
       "https://www.onehourheatandair.com/areas-we-serve/shakopee-mn/",
       "https://www.onehourheatandair.com/areas-we-service-/old-bridge-nj/",
-      "https://www.onehourheatandair.com/areas-we-service-riverdale-ut/insulation-riverdale/",
-      "https://www.onehourheatandair.com/areas-we-service/-cherry-creek-co/"
+      "https://www.onehourheatandair.com/areas-we-service-riverdale-ut/insulation-riverdale/"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3908,
-      "cls": 0.10926817081090442,
-      "fcp": 1188
+      "lcp": 3932,
+      "cls": 0.13262267824876578,
+      "fcp": 1148
     },
     "redesign_blueprint": {
       "url": "https://www.onehourheatandair.com/tampa/",
@@ -6560,6 +5791,7 @@
           "https://www.onehourheatandair.com/annapolis/about-us/blog/",
           "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/april/will-got-his-keys/",
           "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/august/whats-happening-in-annapolis-this-september/",
+          "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/december/annapolis-events-this-december/",
           "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/july/happenings-in-annapolis-this-august/",
           "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/june/july-happenings-in-annapolis/",
           "https://www.onehourheatandair.com/annapolis/about-us/blog/2026/may/coming-home-to-what-matters/",
@@ -6579,8 +5811,7 @@
           "https://www.onehourheatandair.com/areas-we-serve/rosemount/",
           "https://www.onehourheatandair.com/areas-we-serve/shakopee-mn/",
           "https://www.onehourheatandair.com/areas-we-service-/old-bridge-nj/",
-          "https://www.onehourheatandair.com/areas-we-service-riverdale-ut/insulation-riverdale/",
-          "https://www.onehourheatandair.com/areas-we-service/-cherry-creek-co/"
+          "https://www.onehourheatandair.com/areas-we-service-riverdale-ut/insulation-riverdale/"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -6603,7 +5834,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796191608851_4x2um",
+        "finding_id": "hash_10.1_1796293867933_vx6i6",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -6621,7 +5852,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191608851_trhv4",
+        "finding_id": "hash_3.2_1796293867933_ikknp",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6639,7 +5870,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191608851_40hvl",
+        "finding_id": "hash_3.2_1796293867933_10wbt",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6657,7 +5888,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191608851_t7jev",
+        "finding_id": "hash_4.1_1796293867933_ujb55",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -6675,7 +5906,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191608851_ghjex",
+        "finding_id": "hash_5.2_1796293867933_8tmyh",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -6693,7 +5924,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796191608851_g2a2n",
+        "finding_id": "hash_6.1_1796293867933_i8nwj",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -6711,7 +5942,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796191608851_uxk2a",
+        "finding_id": "hash_10.6_1796293867933_br2he",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -6803,9 +6034,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5720,
+      "lcp": 5708,
       "cls": 0,
-      "fcp": 5632
+      "fcp": 5708
     },
     "redesign_blueprint": {
       "url": "https://www.marlinjames.com/tampa-fl/",
@@ -6900,7 +6131,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796191619586_h238e",
+        "finding_id": "hash_10.8_1796293879197_b2oup",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -6918,7 +6149,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796191629769_02lsj",
+        "finding_id": "hash_1.2_1796293889292_kkxnc",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -6936,7 +6167,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796191629769_fj2kf",
+        "finding_id": "hash_10.1_1796293889292_55s5k",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -6954,7 +6185,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191629769_o0sqg",
+        "finding_id": "hash_3.2_1796293889292_ro2k9",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6972,7 +6203,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191629769_y2eu4",
+        "finding_id": "hash_3.2_1796293889292_8yloj",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6990,7 +6221,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191629769_xnid8",
+        "finding_id": "hash_5.2_1796293889292_ha3e1",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7019,7 +6250,7 @@
       "primaryColor": "transparent",
       "headingFont": "Archivo, \"Archivo Fallback\", Arial, sans-serif",
       "bodyFont": "Inter, \"Inter Fallback\", system-ui, sans-serif",
-      "logoUrl": "https://www.flhvacteam.com/_next/image?url=%2Fimages%2Ffl-hvac-team-logo.webp&w=640&q=75&dpl=dpl_7TbJVnqJMTmGoHtLEBg3B7HaAAQa",
+      "logoUrl": "https://www.flhvacteam.com/_next/image?url=%2Fimages%2Ffl-hvac-team-logo.webp&w=640&q=75&dpl=dpl_8G87QAdrYvu9DsKaXVjAbojVXFNF",
       "phone": "(813) 603-6398",
       "email": null
     },
@@ -7082,16 +6313,16 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 1300,
+      "lcp": 1292,
       "cls": 0.015099222433708898,
-      "fcp": 1300
+      "fcp": 1292
     },
     "redesign_blueprint": {
       "url": "https://www.flhvacteam.com/",
       "title": "Heating & AC Company in Tampa, FL | FL HVAC Team",
       "priority_score": 0,
       "brand_assets": {
-        "logo": "https://www.flhvacteam.com/_next/image?url=%2Fimages%2Ffl-hvac-team-logo.webp&w=640&q=75&dpl=dpl_7TbJVnqJMTmGoHtLEBg3B7HaAAQa",
+        "logo": "https://www.flhvacteam.com/_next/image?url=%2Fimages%2Ffl-hvac-team-logo.webp&w=640&q=75&dpl=dpl_8G87QAdrYvu9DsKaXVjAbojVXFNF",
         "fonts": [
           "Archivo, \"Archivo Fallback\", Arial, sans-serif",
           "Inter, \"Inter Fallback\", system-ui, sans-serif"
@@ -7175,10 +6406,10 @@
   {
     "url": "https://www.trane.com/residential/en/find-a-dealer/florida/tampa/",
     "title": "Find an HVAC Dealer Near Me in Tampa, Florida | Trane®",
-    "priorityScore": 30,
+    "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796191667199_t8665",
+        "finding_id": "hash_10.4_1796293927115_v59li",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -7196,7 +6427,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191753921_7h0yg",
+        "finding_id": "hash_3.2_1796294012600_w4vhh",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7214,7 +6445,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191753921_bb1qb",
+        "finding_id": "hash_3.2_1796294012600_bik5u",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7232,7 +6463,25 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191753921_hznwq",
+        "finding_id": "hash_4.1_1796294012600_diqpg",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796294012600_k6p7z",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7250,7 +6499,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796191753921_dkx3b",
+        "finding_id": "hash_10.6_1796294012600_dp3w3",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -7291,14 +6540,14 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2436,
+      "lcp": 2584,
       "cls": 0.0768132230274218,
-      "fcp": 1996
+      "fcp": 2128
     },
     "redesign_blueprint": {
       "url": "https://www.trane.com/residential/en/find-a-dealer/florida/tampa/",
       "title": "Find an HVAC Dealer Near Me in Tampa, Florida | Trane®",
-      "priority_score": 30,
+      "priority_score": 15,
       "brand_assets": {
         "logo": "https://www.trane.com/_next/image/?url=%2Fimg%2Flogos%2FNate-Certification-logo.png&w=256&q=75",
         "fonts": [
@@ -7320,6 +6569,7 @@
         "Add a pricing page.",
         "Increase padding.",
         "Increase to 16px.",
+        "Optimize assets.",
         "Add JSON-LD.",
         "Put in header."
       ],
@@ -7335,7 +6585,7 @@
     "priorityScore": 30,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796191835259_8o0ri",
+        "finding_id": "hash_10.1_1796294096288_yxnc5",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -7353,7 +6603,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191835259_ez7bm",
+        "finding_id": "hash_3.2_1796294096288_ldrzl",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7371,7 +6621,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191835259_3xgsg",
+        "finding_id": "hash_4.1_1796294096288_mpa2l",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -7389,7 +6639,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191835259_eu0zm",
+        "finding_id": "hash_5.2_1796294096288_qnfb4",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7481,9 +6731,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 8304,
+      "lcp": 8240,
       "cls": 0.21489269626397856,
-      "fcp": 4164
+      "fcp": 4188
     },
     "redesign_blueprint": {
       "url": "https://www.nuccioac.com/",
@@ -7574,7 +6824,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796191882859_w2oyd",
+        "finding_id": "hash_1.2_1796294144144_j2rgz",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -7592,7 +6842,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796191882859_o1bp3",
+        "finding_id": "hash_10.1_1796294144144_vi3nb",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -7610,7 +6860,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.1_1796191882859_v5snv",
+        "finding_id": "hash_3.1_1796294144144_1xbk7",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -7628,7 +6878,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191882859_2pju2",
+        "finding_id": "hash_5.2_1796294144144_db8s2",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7722,7 +6972,7 @@
     "technical_metrics": {
       "lcp": 2040,
       "cls": 0.09101318651699371,
-      "fcp": 1172
+      "fcp": 1092
     },
     "redesign_blueprint": {
       "url": "https://www.ars.com/tampa-bay",
@@ -7813,7 +7063,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796191966722_c503a",
+        "finding_id": "hash_1.2_1796294227830_9ytz4",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -7831,7 +7081,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796191966722_47anf",
+        "finding_id": "hash_2.2_1796294227830_c1jqz",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -7849,7 +7099,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.1_1796191966722_rddto",
+        "finding_id": "hash_2.1_1796294227830_ofue1",
         "check_id": "2.1",
         "status": "fail",
         "scope": "page",
@@ -7867,7 +7117,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191966722_cd8wj",
+        "finding_id": "hash_3.2_1796294227830_17o9t",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7885,7 +7135,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796191966722_r382d",
+        "finding_id": "hash_3.2_1796294227830_uxbjg",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7903,7 +7153,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796191966722_rszif",
+        "finding_id": "hash_4.1_1796294227830_lsw2r",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -7921,7 +7171,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796191966722_ue4ha",
+        "finding_id": "hash_5.2_1796294227830_z8i45",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -8012,9 +7262,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3732,
+      "lcp": 3748,
       "cls": 0.0005809424231304847,
-      "fcp": 3628
+      "fcp": 3748
     },
     "redesign_blueprint": {
       "url": "https://airsupportnow.com/",
@@ -8100,427 +7350,12 @@
     }
   },
   {
-    "url": "https://www.tampadental.com/",
-    "title": "Dentist in Tampa, FL | Tampa Dental | Tampa General Dentistry",
-    "priorityScore": 15,
-    "findings": [
-      {
-        "finding_id": "hash_10.4_1796191972744_9bwww",
-        "check_id": "10.4",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No cost page",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave to find pricing.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add a pricing page.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_10.1_1796191977719_z6q2v",
-        "check_id": "10.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No contact form",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Lose after-hours leads.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add form.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796191977719_8vz4t",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796191977719_l57ic",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796191977719_2y78d",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(58, 111, 143)",
-      "headingFont": "Montserrat, serif",
-      "bodyFont": "Montserrat, serif",
-      "logoUrl": "https://www.tampadental.com/wp-content/uploads/sites/7291/2025/06/Tampa-Dental-Final-Logo-no-outline.png",
-      "phone": "(813) 888-9004",
-      "email": null
-    },
-    "site_management_status": "unknown",
-    "total_urls_found": 0,
-    "existing_pages": [],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 432,
-      "cls": 0,
-      "fcp": 432
-    },
-    "redesign_blueprint": {
-      "url": "https://www.tampadental.com/",
-      "title": "Dentist in Tampa, FL | Tampa Dental | Tampa General Dentistry",
-      "priority_score": 15,
-      "brand_assets": {
-        "logo": "https://www.tampadental.com/wp-content/uploads/sites/7291/2025/06/Tampa-Dental-Final-Logo-no-outline.png",
-        "fonts": [
-          "Montserrat, serif",
-          "Montserrat, serif"
-        ],
-        "primary_color": "rgb(58, 111, 143)",
-        "phone": "(813) 888-9004",
-        "email": "Add email"
-      },
-      "site_architecture": {
-        "pages_to_keep": [],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add a pricing page.",
-        "Add form.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Add JSON-LD."
-      ],
-      "conversion_strategy": [
-        "Users leave to find pricing.",
-        "Lose after-hours leads."
-      ]
-    }
-  },
-  {
-    "url": "https://www.heightsdentaltampa.com/",
-    "title": "Tampa, FL Dentist",
-    "priorityScore": 30,
-    "findings": [
-      {
-        "finding_id": "hash_10.8_1796192018208_d96oz",
-        "check_id": "10.8",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No trust on contact",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users hesitate.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add trust signals.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_1.2_1796192022067_nzuih",
-        "check_id": "1.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No primary CTA",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users do not know what to click.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add CTA.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796192022067_v9lsd",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796192022067_40vw2",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796192022067_zoblz",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "transparent",
-      "headingFont": "\"Saira Extra Condensed\", sans-serif",
-      "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
-      "logoUrl": "https://cdcssl.ibsrv.net/ibimg/smb/500x175_80/webmgr/1v/k/z/6650e0647ca18_whitealllogotext.png.webp?48b19c1b5c21716fd6aad745154c1728",
-      "phone": "(813) 578-7887",
-      "email": "office@heightsdentaltampa.com"
-    },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 79,
-    "existing_pages": [
-      "https://www.heightsdentaltampa.com/before-and-after",
-      "https://www.heightsdentaltampa.com/blog",
-      "https://www.heightsdentaltampa.com/tmj-neuromodulator-treatment",
-      "https://www.heightsdentaltampa.com/bridges",
-      "https://www.heightsdentaltampa.com/contact",
-      "https://www.heightsdentaltampa.com/crowns",
-      "https://www.heightsdentaltampa.com/dental-cleanings",
-      "https://www.heightsdentaltampa.com/dental-sedation",
-      "https://www.heightsdentaltampa.com/dental-treatment",
-      "https://www.heightsdentaltampa.com/faqs",
-      "https://www.heightsdentaltampa.com/fillings",
-      "https://www.heightsdentaltampa.com/forms-a-policies",
-      "https://www.heightsdentaltampa.com/gallery",
-      "https://www.heightsdentaltampa.com/heights-dental-premier-smile-plan",
-      "https://www.heightsdentaltampa.com",
-      "https://www.heightsdentaltampa.com/implants",
-      "https://www.heightsdentaltampa.com/in-office-whitening",
-      "https://www.heightsdentaltampa.com/invisalign",
-      "https://www.heightsdentaltampa.com/make-a-payment",
-      "https://www.heightsdentaltampa.com/meet-our-team",
-      "https://www.heightsdentaltampa.com/new-patients",
-      "https://www.heightsdentaltampa.com/night-guards/mouth-guards",
-      "https://www.heightsdentaltampa.com/notice-of-non-discrimination",
-      "https://www.heightsdentaltampa.com/office-tour",
-      "https://www.heightsdentaltampa.com/oral-surgery",
-      "https://www.heightsdentaltampa.com/our-locations",
-      "https://www.heightsdentaltampa.com/our-team",
-      "https://www.heightsdentaltampa.com/partial-and-full-dentures",
-      "https://www.heightsdentaltampa.com/patient-portal",
-      "https://www.heightsdentaltampa.com/preventative-care",
-      "https://www.heightsdentaltampa.com/privacy",
-      "https://www.heightsdentaltampa.com/products",
-      "https://www.heightsdentaltampa.com/reviews",
-      "https://www.heightsdentaltampa.com/root-canals",
-      "https://www.heightsdentaltampa.com/search",
-      "https://www.heightsdentaltampa.com/staff",
-      "https://www.heightsdentaltampa.com/testimonials",
-      "https://www.heightsdentaltampa.com/the-heights-dental-tampa-difference",
-      "https://www.heightsdentaltampa.com/to-apply-for-financing",
-      "https://www.heightsdentaltampa.com/your-first-visit-to-heights-dental-tampa",
-      "https://www.heightsdentaltampa.com/articles/general",
-      "https://www.heightsdentaltampa.com/articles/general/category/46914",
-      "https://www.heightsdentaltampa.com/articles/general/502447-water-picks",
-      "https://www.heightsdentaltampa.com/articles/general/502453-your-rights-and-responsibilities-as-a-patient",
-      "https://www.heightsdentaltampa.com/articles/general/502423-oral-piercing",
-      "https://www.heightsdentaltampa.com/articles/general/502414-medications",
-      "https://www.heightsdentaltampa.com/articles/general/502403-infection-control",
-      "https://www.heightsdentaltampa.com/articles/general/502413-medication-and-heart-disease",
-      "https://www.heightsdentaltampa.com/articles/general/502394-flossing",
-      "https://www.heightsdentaltampa.com/articles/general/502441-tobacco"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 216,
-      "cls": 0,
-      "fcp": 216
-    },
-    "redesign_blueprint": {
-      "url": "https://www.heightsdentaltampa.com/",
-      "title": "Tampa, FL Dentist",
-      "priority_score": 30,
-      "brand_assets": {
-        "logo": "https://cdcssl.ibsrv.net/ibimg/smb/500x175_80/webmgr/1v/k/z/6650e0647ca18_whitealllogotext.png.webp?48b19c1b5c21716fd6aad745154c1728",
-        "fonts": [
-          "\"Saira Extra Condensed\", sans-serif",
-          "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\""
-        ],
-        "primary_color": "transparent",
-        "phone": "(813) 578-7887",
-        "email": "office@heightsdentaltampa.com"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://www.heightsdentaltampa.com/before-and-after",
-          "https://www.heightsdentaltampa.com/blog",
-          "https://www.heightsdentaltampa.com/tmj-neuromodulator-treatment",
-          "https://www.heightsdentaltampa.com/bridges",
-          "https://www.heightsdentaltampa.com/contact",
-          "https://www.heightsdentaltampa.com/crowns",
-          "https://www.heightsdentaltampa.com/dental-cleanings",
-          "https://www.heightsdentaltampa.com/dental-sedation",
-          "https://www.heightsdentaltampa.com/dental-treatment",
-          "https://www.heightsdentaltampa.com/faqs",
-          "https://www.heightsdentaltampa.com/fillings",
-          "https://www.heightsdentaltampa.com/forms-a-policies",
-          "https://www.heightsdentaltampa.com/gallery",
-          "https://www.heightsdentaltampa.com/heights-dental-premier-smile-plan",
-          "https://www.heightsdentaltampa.com",
-          "https://www.heightsdentaltampa.com/implants",
-          "https://www.heightsdentaltampa.com/in-office-whitening",
-          "https://www.heightsdentaltampa.com/invisalign",
-          "https://www.heightsdentaltampa.com/make-a-payment",
-          "https://www.heightsdentaltampa.com/meet-our-team",
-          "https://www.heightsdentaltampa.com/new-patients",
-          "https://www.heightsdentaltampa.com/night-guards/mouth-guards",
-          "https://www.heightsdentaltampa.com/notice-of-non-discrimination",
-          "https://www.heightsdentaltampa.com/office-tour",
-          "https://www.heightsdentaltampa.com/oral-surgery",
-          "https://www.heightsdentaltampa.com/our-locations",
-          "https://www.heightsdentaltampa.com/our-team",
-          "https://www.heightsdentaltampa.com/partial-and-full-dentures",
-          "https://www.heightsdentaltampa.com/patient-portal",
-          "https://www.heightsdentaltampa.com/preventative-care",
-          "https://www.heightsdentaltampa.com/privacy",
-          "https://www.heightsdentaltampa.com/products",
-          "https://www.heightsdentaltampa.com/reviews",
-          "https://www.heightsdentaltampa.com/root-canals",
-          "https://www.heightsdentaltampa.com/search",
-          "https://www.heightsdentaltampa.com/staff",
-          "https://www.heightsdentaltampa.com/testimonials",
-          "https://www.heightsdentaltampa.com/the-heights-dental-tampa-difference",
-          "https://www.heightsdentaltampa.com/to-apply-for-financing",
-          "https://www.heightsdentaltampa.com/your-first-visit-to-heights-dental-tampa",
-          "https://www.heightsdentaltampa.com/articles/general",
-          "https://www.heightsdentaltampa.com/articles/general/category/46914",
-          "https://www.heightsdentaltampa.com/articles/general/502447-water-picks",
-          "https://www.heightsdentaltampa.com/articles/general/502453-your-rights-and-responsibilities-as-a-patient",
-          "https://www.heightsdentaltampa.com/articles/general/502423-oral-piercing",
-          "https://www.heightsdentaltampa.com/articles/general/502414-medications",
-          "https://www.heightsdentaltampa.com/articles/general/502403-infection-control",
-          "https://www.heightsdentaltampa.com/articles/general/502413-medication-and-heart-disease",
-          "https://www.heightsdentaltampa.com/articles/general/502394-flossing",
-          "https://www.heightsdentaltampa.com/articles/general/502441-tobacco"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add trust signals.",
-        "Add CTA.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Add JSON-LD."
-      ],
-      "conversion_strategy": [
-        "Users hesitate."
-      ]
-    }
-  },
-  {
     "url": "https://www.dentisttampa.com/",
     "title": "Dentist Tampa, FL | Dentist Near Me | Local Dentist | Dentist Office Near Me | Cost of Dental Care | Advanced Dental Associates of Tampa Palms",
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796192058430_m30ad",
+        "finding_id": "hash_10.4_1796294265161_2lpf2",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -8538,7 +7373,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.8_1796192060596_7vejb",
+        "finding_id": "hash_10.8_1796294267350_t5l28",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -8556,7 +7391,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796192138108_155vh",
+        "finding_id": "hash_1.2_1796294349453_j2voa",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -8574,7 +7409,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796192138108_8o6c4",
+        "finding_id": "hash_2.2_1796294349453_4caap",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -8592,7 +7427,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192138108_va3hm",
+        "finding_id": "hash_3.2_1796294349453_pb2ay",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -8610,7 +7445,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192138108_9xzt0",
+        "finding_id": "hash_3.2_1796294349453_dhnth",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -8628,7 +7463,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796192138108_31ol1",
+        "finding_id": "hash_4.1_1796294349453_rgrxc",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -8646,7 +7481,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192138108_ff2be",
+        "finding_id": "hash_5.2_1796294349453_suabr",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -8736,9 +7571,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 768,
-      "cls": 0.179390199224984,
-      "fcp": 768
+      "lcp": 836,
+      "cls": 0.17954647473692914,
+      "fcp": 836
     },
     "redesign_blueprint": {
       "url": "https://www.dentisttampa.com/",
@@ -8832,7 +7667,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796192144721_kgo1e",
+        "finding_id": "hash_10.4_1796294356206_ul9qx",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -8850,7 +7685,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796192173646_bcyki",
+        "finding_id": "hash_10.1_1796294384924_o66mb",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -8868,7 +7703,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192173646_q6001",
+        "finding_id": "hash_3.2_1796294384924_js0by",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -8886,7 +7721,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192173646_e2ev5",
+        "finding_id": "hash_3.2_1796294384924_7dsdi",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -8904,7 +7739,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796192173646_0ypsi",
+        "finding_id": "hash_4.1_1796294384924_ulzq3",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -8922,7 +7757,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192173646_t0tuz",
+        "finding_id": "hash_5.2_1796294384924_cja8s",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -9014,9 +7849,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5256,
+      "lcp": 5480,
       "cls": 0.0005428941916779118,
-      "fcp": 708
+      "fcp": 612
     },
     "redesign_blueprint": {
       "url": "https://jacksondentaltampa.com/",
@@ -9107,10 +7942,10 @@
   {
     "url": "https://southtampadentistry.com/",
     "title": "Dentist in Tampa, Florida | South Tampa Dentistry",
-    "priorityScore": 0,
+    "priorityScore": 30,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796192180349_smzgf",
+        "finding_id": "hash_10.4_1796294392078_ffphh",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -9128,7 +7963,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796192214311_uxybv",
+        "finding_id": "hash_10.1_1796294419104_ctde3",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -9146,7 +7981,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192214311_9j4sm",
+        "finding_id": "hash_3.2_1796294419104_rp4hp",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -9164,43 +7999,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192214311_asb0r",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796192214311_ch3bp",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796192214311_8fwt2",
+        "finding_id": "hash_5.2_1796294419104_5fcsw",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -9226,8 +8025,8 @@
       "dead_site": false
     },
     "brand_data": {
-      "primaryColor": "rgb(78, 97, 172)",
-      "headingFont": "\"Cormorant Garamond\", \"Times New Roman\", serif",
+      "primaryColor": "rgb(26, 178, 224)",
+      "headingFont": "CormorantGaramond",
       "bodyFont": "Merriweather, Arial, sans-serif",
       "logoUrl": "https://res.cloudinary.com/hdcdn/t_logo-400/f_auto,e_colorize,co_rgb:ffffff/_logos/2650_Logo_Rev_W_H",
       "phone": "(813) 835-0090",
@@ -9236,15 +8035,8 @@
     "site_management_status": "actively_managed",
     "total_urls_found": 52,
     "existing_pages": [
-      "https://southtampadentistry.com/",
-      "https://southtampadentistry.com/insurance",
       "https://southtampadentistry.com/make-appointment",
-      "https://southtampadentistry.com/offers",
-      "https://southtampadentistry.com/payment-options",
       "https://southtampadentistry.com/search",
-      "https://southtampadentistry.com/our-services",
-      "https://southtampadentistry.com/meet-our-team",
-      "https://southtampadentistry.com/what-to-expect",
       "https://southtampadentistry.com/our-services/mouth-guards",
       "https://southtampadentistry.com/our-services/smile-makeovers",
       "https://southtampadentistry.com/our-services/pain-dental-issues-1",
@@ -9284,6 +8076,13 @@
       "https://southtampadentistry.com/our-services/dental-implant-restoration",
       "https://southtampadentistry.com/our-services/abutment-and-placement",
       "https://southtampadentistry.com/orahh-care",
+      "https://southtampadentistry.com/",
+      "https://southtampadentistry.com/insurance",
+      "https://southtampadentistry.com/offers",
+      "https://southtampadentistry.com/payment-options",
+      "https://southtampadentistry.com/our-services",
+      "https://southtampadentistry.com/meet-our-team",
+      "https://southtampadentistry.com/what-to-expect",
       "https://southtampadentistry.com/topic/emergency-dentistry",
       "https://southtampadentistry.com/hipaa-notice-of-privacy-practices"
     ],
@@ -9292,35 +8091,28 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5520,
-      "cls": 0.008576889956389062,
-      "fcp": 716
+      "lcp": 1860,
+      "cls": 0.08942972690178187,
+      "fcp": 548
     },
     "redesign_blueprint": {
       "url": "https://southtampadentistry.com/",
       "title": "Dentist in Tampa, Florida | South Tampa Dentistry",
-      "priority_score": 0,
+      "priority_score": 30,
       "brand_assets": {
         "logo": "https://res.cloudinary.com/hdcdn/t_logo-400/f_auto,e_colorize,co_rgb:ffffff/_logos/2650_Logo_Rev_W_H",
         "fonts": [
-          "\"Cormorant Garamond\", \"Times New Roman\", serif",
+          "CormorantGaramond",
           "Merriweather, Arial, sans-serif"
         ],
-        "primary_color": "rgb(78, 97, 172)",
+        "primary_color": "rgb(26, 178, 224)",
         "phone": "(813) 835-0090",
         "email": "Add email"
       },
       "site_architecture": {
         "pages_to_keep": [
-          "https://southtampadentistry.com/",
-          "https://southtampadentistry.com/insurance",
           "https://southtampadentistry.com/make-appointment",
-          "https://southtampadentistry.com/offers",
-          "https://southtampadentistry.com/payment-options",
           "https://southtampadentistry.com/search",
-          "https://southtampadentistry.com/our-services",
-          "https://southtampadentistry.com/meet-our-team",
-          "https://southtampadentistry.com/what-to-expect",
           "https://southtampadentistry.com/our-services/mouth-guards",
           "https://southtampadentistry.com/our-services/smile-makeovers",
           "https://southtampadentistry.com/our-services/pain-dental-issues-1",
@@ -9360,6 +8152,13 @@
           "https://southtampadentistry.com/our-services/dental-implant-restoration",
           "https://southtampadentistry.com/our-services/abutment-and-placement",
           "https://southtampadentistry.com/orahh-care",
+          "https://southtampadentistry.com/",
+          "https://southtampadentistry.com/insurance",
+          "https://southtampadentistry.com/offers",
+          "https://southtampadentistry.com/payment-options",
+          "https://southtampadentistry.com/our-services",
+          "https://southtampadentistry.com/meet-our-team",
+          "https://southtampadentistry.com/what-to-expect",
           "https://southtampadentistry.com/topic/emergency-dentistry",
           "https://southtampadentistry.com/hipaa-notice-of-privacy-practices"
         ],
@@ -9372,8 +8171,6 @@
         "Add a pricing page.",
         "Add form.",
         "Increase padding.",
-        "Increase to 16px.",
-        "Optimize assets.",
         "Add JSON-LD."
       ],
       "conversion_strategy": [
@@ -9388,7 +8185,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796192234822_uzyws",
+        "finding_id": "hash_1.2_1796294434138_au3o5",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -9406,7 +8203,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.1_1796192234822_mcg4l",
+        "finding_id": "hash_2.1_1796294434138_znmir",
         "check_id": "2.1",
         "status": "fail",
         "scope": "page",
@@ -9424,7 +8221,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.1_1796192234822_s7reo",
+        "finding_id": "hash_3.1_1796294434138_vy7e0",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -9442,7 +8239,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192234822_unygs",
+        "finding_id": "hash_5.2_1796294434138_o0xf1",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -9460,7 +8257,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796192234822_bjltr",
+        "finding_id": "hash_6.1_1796294434138_xu65z",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -9478,7 +8275,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.3_1796192234822_13jnb",
+        "finding_id": "hash_10.3_1796294434138_gl8x1",
         "check_id": "10.3",
         "status": "fail",
         "scope": "page",
@@ -9557,9 +8354,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 592,
+      "lcp": 264,
       "cls": 0,
-      "fcp": 592
+      "fcp": 264
     },
     "redesign_blueprint": {
       "url": "https://northtampafamilydental.com/",
@@ -9639,7 +8436,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796192239941_8kz9b",
+        "finding_id": "hash_10.4_1796294439502_oaeul",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -9657,7 +8454,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796192332301_o7yph",
+        "finding_id": "hash_10.1_1796294531739_f6q5i",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -9675,7 +8472,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192332301_svxpk",
+        "finding_id": "hash_3.2_1796294531739_kgttp",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -9693,7 +8490,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192332301_298l8",
+        "finding_id": "hash_3.2_1796294531739_d6rjw",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -9711,7 +8508,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796192332301_3dvv4",
+        "finding_id": "hash_4.1_1796294531739_q0grj",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -9729,7 +8526,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192332301_cndba",
+        "finding_id": "hash_5.2_1796294531739_deayx",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -9770,9 +8567,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 19328,
+      "lcp": 19244,
       "cls": 0.0024936947137701943,
-      "fcp": 864
+      "fcp": 920
     },
     "redesign_blueprint": {
       "url": "https://www.ismiletampa.com/",
@@ -9815,7 +8612,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796192343308_kpkll",
+        "finding_id": "hash_10.8_1796294542830_zcdui",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -9833,7 +8630,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796192349719_ekvic",
+        "finding_id": "hash_10.1_1796294549252_ab9mo",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -9851,7 +8648,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192349719_0o24j",
+        "finding_id": "hash_3.2_1796294549252_sksai",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -9869,7 +8666,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192349719_ohjnx",
+        "finding_id": "hash_3.2_1796294549252_7757c",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -9887,7 +8684,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192349719_x15b2",
+        "finding_id": "hash_5.2_1796294549252_8nau6",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -10074,7 +8871,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796192422634_5a0ct",
+        "finding_id": "hash_1.2_1796294616481_0er06",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -10092,7 +8889,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796192422634_yvn0u",
+        "finding_id": "hash_10.1_1796294616481_ymgpj",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -10110,7 +8907,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192422634_mr0no",
+        "finding_id": "hash_3.2_1796294616481_6ryud",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10128,7 +8925,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192422634_bkpb4",
+        "finding_id": "hash_3.2_1796294616481_77sb4",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10146,7 +8943,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796192422634_s0nzf",
+        "finding_id": "hash_4.1_1796294616481_tp5x6",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -10164,7 +8961,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192422634_nxp1m",
+        "finding_id": "hash_5.2_1796294616481_854a1",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -10182,7 +8979,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796192422634_prqe9",
+        "finding_id": "hash_10.6_1796294616481_5cpsg",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -10274,9 +9071,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2592,
+      "lcp": 2548,
       "cls": 0.017444660181611213,
-      "fcp": 2516
+      "fcp": 2484
     },
     "redesign_blueprint": {
       "url": "https://www.coastdental.com/dentist-office/dentist-tampa",
@@ -10371,7 +9168,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796192437429_nt1gi",
+        "finding_id": "hash_10.1_1796294630858_beg91",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -10389,7 +9186,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192437429_sdpx1",
+        "finding_id": "hash_3.2_1796294630858_fht3s",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10407,7 +9204,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192437429_jz9x6",
+        "finding_id": "hash_3.2_1796294630858_bf2rk",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10425,7 +9222,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796192437430_dez3e",
+        "finding_id": "hash_4.1_1796294630858_0rsko",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -10443,7 +9240,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192437430_4sjfe",
+        "finding_id": "hash_5.2_1796294630858_8txa7",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -10461,7 +9258,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796192437430_zrkl6",
+        "finding_id": "hash_6.1_1796294630858_kwn0a",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -10479,7 +9276,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796192437430_rwlfn",
+        "finding_id": "hash_10.6_1796294630858_ge1nv",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -10665,10 +9462,10 @@
   {
     "url": "https://mytampadentistry.com/",
     "title": "Dentist in Tampa, Florida | Tampa Dentistry",
-    "priorityScore": 0,
+    "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796192444223_acjf1",
+        "finding_id": "hash_10.4_1796294637570_ynd0p",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -10686,7 +9483,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796192478246_rc5j8",
+        "finding_id": "hash_10.1_1796294664667_fu5js",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -10704,7 +9501,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192478246_28wwk",
+        "finding_id": "hash_3.2_1796294664667_xqeqf",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10722,25 +9519,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192478246_bc3u9",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796192478246_s05hd",
+        "finding_id": "hash_4.1_1796294664667_47erm",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -10758,7 +9537,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192478246_ntvbm",
+        "finding_id": "hash_5.2_1796294664667_4jxhd",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -10784,8 +9563,8 @@
       "dead_site": false
     },
     "brand_data": {
-      "primaryColor": "rgb(7, 101, 170)",
-      "headingFont": "\"Cormorant Garamond\", \"Times New Roman\", serif",
+      "primaryColor": "rgb(23, 155, 213)",
+      "headingFont": "CormorantGaramond",
       "bodyFont": "Merriweather, Arial, sans-serif",
       "logoUrl": "https://res.cloudinary.com/hdcdn/t_logo-400/f_auto,e_colorize,co_rgb:ffffff/_logos/2659_Logo_Rev_W_H",
       "phone": "(813) 333-0633",
@@ -10794,15 +9573,8 @@
     "site_management_status": "actively_managed",
     "total_urls_found": 53,
     "existing_pages": [
-      "https://mytampadentistry.com/",
-      "https://mytampadentistry.com/insurance",
       "https://mytampadentistry.com/make-appointment",
-      "https://mytampadentistry.com/offers",
-      "https://mytampadentistry.com/payment-options",
       "https://mytampadentistry.com/search",
-      "https://mytampadentistry.com/our-services",
-      "https://mytampadentistry.com/meet-our-team",
-      "https://mytampadentistry.com/what-to-expect",
       "https://mytampadentistry.com/our-services/mouth-guards",
       "https://mytampadentistry.com/our-services/smile-makeovers",
       "https://mytampadentistry.com/our-services/pain-dental-issues-1",
@@ -10843,6 +9615,13 @@
       "https://mytampadentistry.com/404.html",
       "https://mytampadentistry.com/our-services/oral-sedation",
       "https://mytampadentistry.com/orahh-care",
+      "https://mytampadentistry.com/",
+      "https://mytampadentistry.com/insurance",
+      "https://mytampadentistry.com/offers",
+      "https://mytampadentistry.com/payment-options",
+      "https://mytampadentistry.com/our-services",
+      "https://mytampadentistry.com/meet-our-team",
+      "https://mytampadentistry.com/what-to-expect",
       "https://mytampadentistry.com/topic/emergency-dentistry"
     ],
     "semantic_scores": {
@@ -10850,35 +9629,28 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5372,
-      "cls": 0.008576889956389062,
-      "fcp": 712
+      "lcp": 1932,
+      "cls": 0.10065815756458059,
+      "fcp": 552
     },
     "redesign_blueprint": {
       "url": "https://mytampadentistry.com/",
       "title": "Dentist in Tampa, Florida | Tampa Dentistry",
-      "priority_score": 0,
+      "priority_score": 15,
       "brand_assets": {
         "logo": "https://res.cloudinary.com/hdcdn/t_logo-400/f_auto,e_colorize,co_rgb:ffffff/_logos/2659_Logo_Rev_W_H",
         "fonts": [
-          "\"Cormorant Garamond\", \"Times New Roman\", serif",
+          "CormorantGaramond",
           "Merriweather, Arial, sans-serif"
         ],
-        "primary_color": "rgb(7, 101, 170)",
+        "primary_color": "rgb(23, 155, 213)",
         "phone": "(813) 333-0633",
         "email": "Add email"
       },
       "site_architecture": {
         "pages_to_keep": [
-          "https://mytampadentistry.com/",
-          "https://mytampadentistry.com/insurance",
           "https://mytampadentistry.com/make-appointment",
-          "https://mytampadentistry.com/offers",
-          "https://mytampadentistry.com/payment-options",
           "https://mytampadentistry.com/search",
-          "https://mytampadentistry.com/our-services",
-          "https://mytampadentistry.com/meet-our-team",
-          "https://mytampadentistry.com/what-to-expect",
           "https://mytampadentistry.com/our-services/mouth-guards",
           "https://mytampadentistry.com/our-services/smile-makeovers",
           "https://mytampadentistry.com/our-services/pain-dental-issues-1",
@@ -10919,6 +9691,13 @@
           "https://mytampadentistry.com/404.html",
           "https://mytampadentistry.com/our-services/oral-sedation",
           "https://mytampadentistry.com/orahh-care",
+          "https://mytampadentistry.com/",
+          "https://mytampadentistry.com/insurance",
+          "https://mytampadentistry.com/offers",
+          "https://mytampadentistry.com/payment-options",
+          "https://mytampadentistry.com/our-services",
+          "https://mytampadentistry.com/meet-our-team",
+          "https://mytampadentistry.com/what-to-expect",
           "https://mytampadentistry.com/topic/emergency-dentistry"
         ],
         "new_pages_to_add": [
@@ -10930,7 +9709,6 @@
         "Add a pricing page.",
         "Add form.",
         "Increase padding.",
-        "Increase to 16px.",
         "Optimize assets.",
         "Add JSON-LD."
       ],
@@ -10946,7 +9724,7 @@
     "priorityScore": 60,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796192542117_79526",
+        "finding_id": "hash_3.2_1796294727519_bimpd",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10964,7 +9742,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192542117_rhet1",
+        "finding_id": "hash_3.2_1796294727519_6q86j",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -10982,7 +9760,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192542117_em357",
+        "finding_id": "hash_5.2_1796294727519_tpde9",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -11011,7 +9789,7 @@
       "primaryColor": "transparent",
       "headingFont": "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
       "bodyFont": "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-      "logoUrl": "https://www.dentalofficeoftampa.com/images/2025/06/Artboard-2-960.webp",
+      "logoUrl": "https://www.skynettechnologies.com/sites/default/files/Skynet-Technologies-Logo-2.svg",
       "phone": "(813) 450-1212",
       "email": "info@dentalofficeoftampa.com"
     },
@@ -11072,16 +9850,16 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 1800,
+      "lcp": 1736,
       "cls": 0.009344596240667757,
-      "fcp": 1136
+      "fcp": 1060
     },
     "redesign_blueprint": {
       "url": "https://www.dentalofficeoftampa.com/",
       "title": "Dentist in Tampa, FL | Dental Office of Tampa",
       "priority_score": 60,
       "brand_assets": {
-        "logo": "https://www.dentalofficeoftampa.com/images/2025/06/Artboard-2-960.webp",
+        "logo": "https://www.skynettechnologies.com/sites/default/files/Skynet-Technologies-Logo-2.svg",
         "fonts": [
           "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
           "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
@@ -11160,7 +9938,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796192579603_fu2w9",
+        "finding_id": "hash_10.4_1796294764888_qrdo9",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -11178,7 +9956,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796192643534_v1bc6",
+        "finding_id": "hash_1.2_1796294832016_mwncr",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -11196,7 +9974,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192643534_u249n",
+        "finding_id": "hash_3.2_1796294832016_lntre",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -11214,7 +9992,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796192643534_btpky",
+        "finding_id": "hash_3.2_1796294832016_9o45c",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -11232,7 +10010,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796192643534_cug7q",
+        "finding_id": "hash_4.1_1796294832016_xie7g",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -11250,7 +10028,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796192643534_waoni",
+        "finding_id": "hash_5.2_1796294832016_2xm44",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -11268,7 +10046,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.3_1796192643534_fm0h2",
+        "finding_id": "hash_10.3_1796294832016_x1v3v",
         "check_id": "10.3",
         "status": "fail",
         "scope": "page",
@@ -11297,7 +10075,7 @@
       "primaryColor": "rgb(243, 241, 243)",
       "headingFont": "Circular",
       "bodyFont": "\"Open Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "logoUrl": "https://www.opencare.com/dist/images/brand/opencare-logo-cross-and-text-charcoal.346f4cd3.svg",
+      "logoUrl": "/dist/images/brand/opencare-logo-cross-and-text-charcoal.346f4cd3.svg",
       "phone": null,
       "email": null
     },
@@ -11309,16 +10087,16 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5784,
+      "lcp": 5836,
       "cls": 0.12022354666412827,
-      "fcp": 5720
+      "fcp": 5780
     },
     "redesign_blueprint": {
       "url": "https://www.opencare.com/dentists/tampa-fl/",
       "title": "20 Best Dentists Near Me in Tampa, FL | Opencare.com",
       "priority_score": 0,
       "brand_assets": {
-        "logo": "https://www.opencare.com/dist/images/brand/opencare-logo-cross-and-text-charcoal.346f4cd3.svg",
+        "logo": "/dist/images/brand/opencare-logo-cross-and-text-charcoal.346f4cd3.svg",
         "fonts": [
           "Circular",
           "\"Open Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
