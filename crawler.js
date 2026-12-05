@@ -375,7 +375,7 @@ async function runCrawler() {
       });
 
       let formTestResult = 'not_applicable';
-      if (pageData.domChecks.hasForm) {
+      if (false && pageData.domChecks.hasForm) {
         if (pageData.domChecks.formAction.startsWith('mailto:')) {
           findings.push(createFinding('10.5', 'fail', 'A', 'Form uses mailto', 'Fails on mobile.', 'Use a real handler.'));
         } else {
