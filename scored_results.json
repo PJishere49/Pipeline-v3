@@ -2,10 +2,10 @@
   {
     "url": "https://www.billshieldsroofing.com/",
     "title": "Roofing Experts – Tampa, FL – Bill Shields Roofing",
-    "priorityScore": 25,
+    "priorityScore": 40,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796858039591_2ac68",
+        "finding_id": "hash_10.1_1796951809225_9xavh",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -23,7 +23,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858039591_r3qkx",
+        "finding_id": "hash_3.2_1796951809225_zfmlv",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -41,25 +41,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858039591_v0b4c",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796858039591_cc7jd",
+        "finding_id": "hash_4.1_1796951809225_9we5c",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -110,14 +92,14 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 23560,
-      "cls": 0.07031461902125992,
-      "fcp": 336
+      "lcp": 23204,
+      "cls": 0.05575422680961491,
+      "fcp": 296
     },
     "redesign_blueprint": {
       "url": "https://www.billshieldsroofing.com/",
       "title": "Roofing Experts – Tampa, FL – Bill Shields Roofing",
-      "priority_score": 25,
+      "priority_score": 40,
       "brand_assets": {
         "logo": "Extract from site",
         "fonts": [
@@ -148,7 +130,6 @@
       "technical_fixes": [
         "Add form.",
         "Increase padding.",
-        "Increase to 16px.",
         "Optimize assets."
       ],
       "conversion_strategy": [
@@ -162,7 +143,7 @@
     "priorityScore": 30,
     "findings": [
       {
-        "finding_id": "hash_2.2_1796858106623_cbnlh",
+        "finding_id": "hash_2.2_1796951876210_q5fj4",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -180,7 +161,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858106623_x6o9h",
+        "finding_id": "hash_3.2_1796951876210_o6swx",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -198,7 +179,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858106623_qwgtu",
+        "finding_id": "hash_3.2_1796951876210_gpate",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -216,7 +197,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858106623_zderi",
+        "finding_id": "hash_4.1_1796951876210_i8asl",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -234,7 +215,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858106623_sf948",
+        "finding_id": "hash_5.2_1796951876210_jdfj5",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -268,7 +249,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 311,
+    "total_urls_found": 312,
     "existing_pages": [
       "https://www.lifetimequalityroofing.com/about/blog/",
       "https://www.lifetimequalityroofing.com/blog/comprehensive-guide-to-roofing-terms/",
@@ -326,9 +307,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 6832,
+      "lcp": 6884,
       "cls": 0.004680394282117082,
-      "fcp": 1612
+      "fcp": 1628
     },
     "redesign_blueprint": {
       "url": "https://www.lifetimequalityroofing.com/locations/tampa-florida/",
@@ -418,7 +399,7 @@
     "priorityScore": 45,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796858144873_0dv33",
+        "finding_id": "hash_3.2_1796951914553_27zhb",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -436,7 +417,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858144873_q734t",
+        "finding_id": "hash_3.2_1796951914553_bd5af",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -454,7 +435,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858144873_d4fnj",
+        "finding_id": "hash_4.1_1796951914553_gumd5",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -472,7 +453,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858144873_s961n",
+        "finding_id": "hash_5.2_1796951914553_2nn01",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -564,9 +545,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3604,
+      "lcp": 3608,
       "cls": 0.004912848765837383,
-      "fcp": 1184
+      "fcp": 1164
     },
     "redesign_blueprint": {
       "url": "https://www.eliteroofingservices.com/",
@@ -655,7 +636,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796858159239_4lma1",
+        "finding_id": "hash_10.8_1796951930273_ihf88",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -673,7 +654,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796858213270_yym9r",
+        "finding_id": "hash_1.2_1796951984681_lj9a8",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -691,7 +672,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796858213270_qpzg1",
+        "finding_id": "hash_2.2_1796951984681_md7co",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -709,7 +690,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858213270_no6du",
+        "finding_id": "hash_3.2_1796951984681_we3tp",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -727,7 +708,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858213270_kna4s",
+        "finding_id": "hash_3.2_1796951984681_53y55",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -745,7 +726,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858213270_uydxw",
+        "finding_id": "hash_4.1_1796951984681_19ik3",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -763,7 +744,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858213270_xig20",
+        "finding_id": "hash_5.2_1796951984681_u1m4f",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -781,7 +762,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796858213270_qmpyp",
+        "finding_id": "hash_6.1_1796951984681_ez4v0",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -799,7 +780,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796858213270_4qw9w",
+        "finding_id": "hash_10.6_1796951984681_1rli3",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -891,9 +872,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 16952,
+      "lcp": 17076,
       "cls": 0.21370852918588118,
-      "fcp": 3772
+      "fcp": 3888
     },
     "redesign_blueprint": {
       "url": "https://latite.com/tampa-roofer/",
@@ -990,7 +971,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796858236527_wv0jj",
+        "finding_id": "hash_10.1_1796952005749_su45r",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -1008,7 +989,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858236527_rwmha",
+        "finding_id": "hash_3.2_1796952005749_t5150",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1026,7 +1007,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858236527_2kila",
+        "finding_id": "hash_3.2_1796952005749_nioor",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1044,7 +1025,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858236527_is0q7",
+        "finding_id": "hash_4.1_1796952005749_jobcx",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -1062,7 +1043,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858236527_v1gy3",
+        "finding_id": "hash_5.2_1796952005749_awrrl",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -1080,7 +1061,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796858236527_su99y",
+        "finding_id": "hash_6.1_1796952005749_cep6v",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -1109,7 +1090,7 @@
       "primaryColor": "rgb(204, 20, 62)",
       "headingFont": "Outfit, sans-serif",
       "bodyFont": "Outfit, sans-serif",
-      "logoUrl": "https://actionroofing.com/wp-content/uploads/2024/05/action-roofing-logo-mobile.png",
+      "logoUrl": "https://actionroofing.com/wp-content/uploads/2024/05/action-roofing-logo.png",
       "phone": "(866) 506-4780",
       "email": null
     },
@@ -1172,16 +1153,16 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2788,
+      "lcp": 2808,
       "cls": 0.08151403918289209,
-      "fcp": 500
+      "fcp": 504
     },
     "redesign_blueprint": {
       "url": "https://actionroofing.com/tampa-roofing/",
       "title": "Tampa Roofing Services by Action Roofing | Builder Trusted, 40 Years in Florida",
       "priority_score": 0,
       "brand_assets": {
-        "logo": "https://actionroofing.com/wp-content/uploads/2024/05/action-roofing-logo-mobile.png",
+        "logo": "https://actionroofing.com/wp-content/uploads/2024/05/action-roofing-logo.png",
         "fonts": [
           "Outfit, sans-serif",
           "Outfit, sans-serif"
@@ -1264,10 +1245,10 @@
   {
     "url": "https://roofxincfl.com/",
     "title": "Roofers Tampa FL | Roofing Company & Contractor | RoofX",
-    "priorityScore": 55,
+    "priorityScore": 40,
     "findings": [
       {
-        "finding_id": "hash_2.2_1796858321259_iq01i",
+        "finding_id": "hash_2.2_1796952091231_5256o",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -1285,7 +1266,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858321259_rk1bz",
+        "finding_id": "hash_3.2_1796952091231_88ltt",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1303,7 +1284,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858321259_corsw",
+        "finding_id": "hash_3.2_1796952091231_hhy23",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -1317,6 +1298,24 @@
         "customer_impact": "Unreadable on phone.",
         "blocked_action": "User cannot convert",
         "recommended_fix": "Increase to 16px.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796952091231_53ohd",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       }
@@ -1337,7 +1336,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 367,
+    "total_urls_found": 371,
     "existing_pages": [
       "https://roofxincfl.com/blog/tampa-hurricane-roof-prep-checklist/",
       "https://roofxincfl.com/blog/signs-tampa-roof-needs-replacement/",
@@ -1388,21 +1387,21 @@
       "https://roofxincfl.com/blog/warning-signs-a-roof-needs-immediate-repair/",
       "https://roofxincfl.com/blog/how-to-file-roof-insurance-claim-florida/",
       "https://roofxincfl.com/blog/why-is-my-flat-roof-leaking-tampa/",
-      "https://roofxincfl.com/"
+      "https://roofxincfl.com/blog/florida-25-percent-roof-rule-tampa/"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 1888,
-      "cls": 0.03092812564252306,
-      "fcp": 288
+      "lcp": 5284,
+      "cls": 0.030892389121757003,
+      "fcp": 444
     },
     "redesign_blueprint": {
       "url": "https://roofxincfl.com/",
       "title": "Roofers Tampa FL | Roofing Company & Contractor | RoofX",
-      "priority_score": 55,
+      "priority_score": 40,
       "brand_assets": {
         "logo": "https://roofxincfl.com/wp-content/uploads/2026/10/roof-x-logo-tampa-roofing.png",
         "fonts": [
@@ -1464,7 +1463,7 @@
           "https://roofxincfl.com/blog/warning-signs-a-roof-needs-immediate-repair/",
           "https://roofxincfl.com/blog/how-to-file-roof-insurance-claim-florida/",
           "https://roofxincfl.com/blog/why-is-my-flat-roof-leaking-tampa/",
-          "https://roofxincfl.com/"
+          "https://roofxincfl.com/blog/florida-25-percent-roof-rule-tampa/"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -1474,7 +1473,8 @@
       "technical_fixes": [
         "Reduce fields.",
         "Increase padding.",
-        "Increase to 16px."
+        "Increase to 16px.",
+        "Optimize assets."
       ],
       "conversion_strategy": []
     }
@@ -1485,7 +1485,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796858331569_vm5vd",
+        "finding_id": "hash_10.4_1796952096314_d94mm",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -1503,244 +1503,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.8_1796858334562_z4su1",
-        "check_id": "10.8",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No trust on contact",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users hesitate.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add trust signals.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858494135_5prpt",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858494135_d7o37",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796858494135_qlte0",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796858494135_kwwq8",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_6.1_1796858494135_a6ymv",
-        "check_id": "6.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No analytics",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Flying blind.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Install GA4.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_10.6_1796858494135_83v70",
-        "check_id": "10.6",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Phone hidden",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to find in emergency.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Put in header.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(175, 55, 49)",
-      "headingFont": "\"Roboto Slab\", Georgia, \"Times New Roman\", serif",
-      "bodyFont": "\"Roboto Slab\", Georgia, \"Times New Roman\", serif",
-      "logoUrl": "https://jenkinsroofingtampa.com/wp-content/uploads/2023/11/64cbee510424feb2135e9f3d_JRTI-logo-p-500.png",
-      "phone": "(813) 321-3700",
-      "email": "info@jenkinsroofingtampa.com"
-    },
-    "site_management_status": "unknown",
-    "total_urls_found": 19,
-    "existing_pages": [
-      "https://jenkinsroofingtampa.com/uncategorized/hello-world/",
-      "https://jenkinsroofingtampa.com/",
-      "https://jenkinsroofingtampa.com/about-us/",
-      "https://jenkinsroofingtampa.com/services/",
-      "https://jenkinsroofingtampa.com/residential-roofing/",
-      "https://jenkinsroofingtampa.com/commercial-roofing/",
-      "https://jenkinsroofingtampa.com/roofing-inspections/",
-      "https://jenkinsroofingtampa.com/maintenance/",
-      "https://jenkinsroofingtampa.com/solar-roof/",
-      "https://jenkinsroofingtampa.com/contact-us/",
-      "https://jenkinsroofingtampa.com/shingle-roofing/",
-      "https://jenkinsroofingtampa.com/metal-roofing/",
-      "https://jenkinsroofingtampa.com/tile-roofing/",
-      "https://jenkinsroofingtampa.com/flat-roofs/",
-      "https://jenkinsroofingtampa.com/siding/",
-      "https://jenkinsroofingtampa.com/contact-pages-contact-v1/",
-      "https://jenkinsroofingtampa.com/about/",
-      "https://jenkinsroofingtampa.com/category/uncategorized/",
-      "https://jenkinsroofingtampa.com/author/admin/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 15172,
-      "cls": 0.00723111505485887,
-      "fcp": 2736
-    },
-    "redesign_blueprint": {
-      "url": "https://jenkinsroofingtampa.com/",
-      "title": "Jenkins Roofing Tampa | Florida's Premiere Roofing Company",
-      "priority_score": 0,
-      "brand_assets": {
-        "logo": "https://jenkinsroofingtampa.com/wp-content/uploads/2023/11/64cbee510424feb2135e9f3d_JRTI-logo-p-500.png",
-        "fonts": [
-          "\"Roboto Slab\", Georgia, \"Times New Roman\", serif",
-          "\"Roboto Slab\", Georgia, \"Times New Roman\", serif"
-        ],
-        "primary_color": "rgb(175, 55, 49)",
-        "phone": "(813) 321-3700",
-        "email": "info@jenkinsroofingtampa.com"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://jenkinsroofingtampa.com/uncategorized/hello-world/",
-          "https://jenkinsroofingtampa.com/",
-          "https://jenkinsroofingtampa.com/about-us/",
-          "https://jenkinsroofingtampa.com/services/",
-          "https://jenkinsroofingtampa.com/residential-roofing/",
-          "https://jenkinsroofingtampa.com/commercial-roofing/",
-          "https://jenkinsroofingtampa.com/roofing-inspections/",
-          "https://jenkinsroofingtampa.com/maintenance/",
-          "https://jenkinsroofingtampa.com/solar-roof/",
-          "https://jenkinsroofingtampa.com/contact-us/",
-          "https://jenkinsroofingtampa.com/shingle-roofing/",
-          "https://jenkinsroofingtampa.com/metal-roofing/",
-          "https://jenkinsroofingtampa.com/tile-roofing/",
-          "https://jenkinsroofingtampa.com/flat-roofs/",
-          "https://jenkinsroofingtampa.com/siding/",
-          "https://jenkinsroofingtampa.com/contact-pages-contact-v1/",
-          "https://jenkinsroofingtampa.com/about/",
-          "https://jenkinsroofingtampa.com/category/uncategorized/",
-          "https://jenkinsroofingtampa.com/author/admin/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add a pricing page.",
-        "Add trust signals.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Optimize assets.",
-        "Add JSON-LD.",
-        "Install GA4.",
-        "Put in header."
-      ],
-      "conversion_strategy": [
-        "Users leave to find pricing.",
-        "Users hesitate.",
-        "Hard to find in emergency."
-      ]
-    }
-  },
-  {
-    "url": "https://handymanroofing.com/areas-served/tampa/",
-    "title": "Trusted Roofers | Tampa, FL | Handyman Roofing",
-    "priorityScore": 15,
-    "findings": [
-      {
-        "finding_id": "hash_1.2_1796858524657_k7vbc",
+        "finding_id": "hash_1.2_1796952100375_lihq9",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -1758,354 +1521,25 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796858524657_r1k96",
-        "check_id": "2.2",
+        "finding_id": "hash_2.1_1796952100375_2yjla",
+        "check_id": "2.1",
         "status": "fail",
         "scope": "page",
         "url": "",
         "page_role": "homepage",
-        "observation": "High form friction",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users abandon form.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Reduce fields.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858524657_1xja3",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858524657_95ywu",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796858524657_vrkd4",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_6.1_1796858524657_u00hk",
-        "check_id": "6.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No analytics",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Flying blind.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Install GA4.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "transparent",
-      "headingFont": "\"Tilt Warp\", sans-serif",
-      "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
-      "logoUrl": "https://handymanroofing.com/wp-content/uploads/2025/03/logo.png",
-      "phone": "(866) 738-1287",
-      "email": null
-    },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 94,
-    "existing_pages": [
-      "https://handymanroofing.com/miscellaneous/some-artistic-roof-styles-to-consider/",
-      "https://handymanroofing.com/tips/5-common-metal-roofing-issues-how-you-can-prevent-them/",
-      "https://handymanroofing.com/miscellaneous/when-is-the-best-time-to-replace-your-roof/",
-      "https://handymanroofing.com/services/are-shingle-roofs-or-tile-roofs-best-for-your-home/",
-      "https://handymanroofing.com/miscellaneous/how-long-does-it-take-to-replace-your-flat-roof/",
-      "https://handymanroofing.com/miscellaneous/the-hidden-problem-roof-granule-loss-on-asphalt-shingles/",
-      "https://handymanroofing.com/seasonal/why-do-so-many-homeowners-install-new-roofs-in-the-fall/",
-      "https://handymanroofing.com/prevention-preparation/early-warning-signs-from-damaged-roof-tiles-that-signal-trouble/",
-      "https://handymanroofing.com/cost-savings/why-you-shouldnt-wait-to-make-early-roof-repairs/",
-      "https://handymanroofing.com/seasonal/dont-let-a-leaky-roof-ruin-your-holidays/",
-      "https://handymanroofing.com/tips/weighing-the-pros-and-cons-of-roof-replacement/",
-      "https://handymanroofing.com/miscellaneous/safely-access-and-inspect-your-tile-roof-heres-how/",
-      "https://handymanroofing.com/seasonal/when-to-consider-roofing-shingle-repairs-vs-a-full-replacement/",
-      "https://handymanroofing.com/seasonal/tips-for-taking-care-of-metal-roofs-in-the-winter/",
-      "https://handymanroofing.com/cost-savings/how-prompt-roof-repairs-save-money-on-interior-damage/",
-      "https://handymanroofing.com/tips/common-signs-its-time-to-replace-your-roof/",
-      "https://handymanroofing.com/services/why-you-should-never-ignore-a-missing-shingle/",
-      "https://handymanroofing.com/miscellaneous/the-impact-of-strong-winds-on-tile-roofs/",
-      "https://handymanroofing.com/seasonal/where-to-begin-spring-cleaning-your-metal-roof/",
-      "https://handymanroofing.com/safety/weather-and-roofing-leave-roof-work-to-the-professionals/",
-      "https://handymanroofing.com/miscellaneous/not-all-roofing-materials-are-created-equal/",
-      "https://handymanroofing.com/seasonal/flat-or-low-slope-roof-follow-these-tips-this-summer/",
-      "https://handymanroofing.com/miscellaneous/is-a-metal-roof-for-you-heres-what-to-consider/",
-      "https://handymanroofing.com/prevention-preparation/new-tile-roof-prevent-leaks-with-these-steps/",
-      "https://handymanroofing.com/miscellaneous/mosaic-shingles-why-you-should-turn-your-roof-into-a-work-of-art/",
-      "https://handymanroofing.com/tips/tips-for-roof-maintenance-to-minimize-expensive-repairs/",
-      "https://handymanroofing.com/miscellaneous/first-time-replacing-a-roof-as-a-homeowner-follow-these-tips/",
-      "https://handymanroofing.com/services/metal-roofing-services-that-make-a-difference/",
-      "https://handymanroofing.com/miscellaneous/fun-facts-about-flat-and-sloped-roofs/",
-      "https://handymanroofing.com/seasonal/roof-problems-florida-hurricane-season/",
-      "https://handymanroofing.com/tips/fall-roof-prep-tips-florida-gulf-coast/",
-      "https://handymanroofing.com/prevention-preparation/warning-signs-wind-damage-roof-florida/",
-      "https://handymanroofing.com/cost-savings/cost-savings-post-hurricane-season-roof-repairs-florida/",
-      "https://handymanroofing.com/seasonal/holidays-hang-lights-without-roof-damage-florida/",
-      "https://handymanroofing.com/tips/pros-cons-metal-vs-shingle-roofs-florida/",
-      "https://handymanroofing.com/prevention-preparation/maintenance-roof-after-storms-florida/",
-      "https://handymanroofing.com/",
-      "https://handymanroofing.com/service-name/",
-      "https://handymanroofing.com/services/",
-      "https://handymanroofing.com/services/partnerships/",
-      "https://handymanroofing.com/contact-us/",
-      "https://handymanroofing.com/services/roof-replacement/",
-      "https://handymanroofing.com/services/shingle-repair/",
-      "https://handymanroofing.com/services/tile-roofing/",
-      "https://handymanroofing.com/services/flat-roofing/",
-      "https://handymanroofing.com/services/roof-repair/",
-      "https://handymanroofing.com/enhancify/",
-      "https://handymanroofing.com/about-us/referral-program/",
-      "https://handymanroofing.com/event/",
-      "https://handymanroofing.com/holiday-give-back/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 1880,
-      "cls": 0.0006265597044847461,
-      "fcp": 796
-    },
-    "redesign_blueprint": {
-      "url": "https://handymanroofing.com/areas-served/tampa/",
-      "title": "Trusted Roofers | Tampa, FL | Handyman Roofing",
-      "priority_score": 15,
-      "brand_assets": {
-        "logo": "https://handymanroofing.com/wp-content/uploads/2025/03/logo.png",
-        "fonts": [
-          "\"Tilt Warp\", sans-serif",
-          "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
-        ],
-        "primary_color": "transparent",
-        "phone": "(866) 738-1287",
-        "email": "Add email"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://handymanroofing.com/miscellaneous/some-artistic-roof-styles-to-consider/",
-          "https://handymanroofing.com/tips/5-common-metal-roofing-issues-how-you-can-prevent-them/",
-          "https://handymanroofing.com/miscellaneous/when-is-the-best-time-to-replace-your-roof/",
-          "https://handymanroofing.com/services/are-shingle-roofs-or-tile-roofs-best-for-your-home/",
-          "https://handymanroofing.com/miscellaneous/how-long-does-it-take-to-replace-your-flat-roof/",
-          "https://handymanroofing.com/miscellaneous/the-hidden-problem-roof-granule-loss-on-asphalt-shingles/",
-          "https://handymanroofing.com/seasonal/why-do-so-many-homeowners-install-new-roofs-in-the-fall/",
-          "https://handymanroofing.com/prevention-preparation/early-warning-signs-from-damaged-roof-tiles-that-signal-trouble/",
-          "https://handymanroofing.com/cost-savings/why-you-shouldnt-wait-to-make-early-roof-repairs/",
-          "https://handymanroofing.com/seasonal/dont-let-a-leaky-roof-ruin-your-holidays/",
-          "https://handymanroofing.com/tips/weighing-the-pros-and-cons-of-roof-replacement/",
-          "https://handymanroofing.com/miscellaneous/safely-access-and-inspect-your-tile-roof-heres-how/",
-          "https://handymanroofing.com/seasonal/when-to-consider-roofing-shingle-repairs-vs-a-full-replacement/",
-          "https://handymanroofing.com/seasonal/tips-for-taking-care-of-metal-roofs-in-the-winter/",
-          "https://handymanroofing.com/cost-savings/how-prompt-roof-repairs-save-money-on-interior-damage/",
-          "https://handymanroofing.com/tips/common-signs-its-time-to-replace-your-roof/",
-          "https://handymanroofing.com/services/why-you-should-never-ignore-a-missing-shingle/",
-          "https://handymanroofing.com/miscellaneous/the-impact-of-strong-winds-on-tile-roofs/",
-          "https://handymanroofing.com/seasonal/where-to-begin-spring-cleaning-your-metal-roof/",
-          "https://handymanroofing.com/safety/weather-and-roofing-leave-roof-work-to-the-professionals/",
-          "https://handymanroofing.com/miscellaneous/not-all-roofing-materials-are-created-equal/",
-          "https://handymanroofing.com/seasonal/flat-or-low-slope-roof-follow-these-tips-this-summer/",
-          "https://handymanroofing.com/miscellaneous/is-a-metal-roof-for-you-heres-what-to-consider/",
-          "https://handymanroofing.com/prevention-preparation/new-tile-roof-prevent-leaks-with-these-steps/",
-          "https://handymanroofing.com/miscellaneous/mosaic-shingles-why-you-should-turn-your-roof-into-a-work-of-art/",
-          "https://handymanroofing.com/tips/tips-for-roof-maintenance-to-minimize-expensive-repairs/",
-          "https://handymanroofing.com/miscellaneous/first-time-replacing-a-roof-as-a-homeowner-follow-these-tips/",
-          "https://handymanroofing.com/services/metal-roofing-services-that-make-a-difference/",
-          "https://handymanroofing.com/miscellaneous/fun-facts-about-flat-and-sloped-roofs/",
-          "https://handymanroofing.com/seasonal/roof-problems-florida-hurricane-season/",
-          "https://handymanroofing.com/tips/fall-roof-prep-tips-florida-gulf-coast/",
-          "https://handymanroofing.com/prevention-preparation/warning-signs-wind-damage-roof-florida/",
-          "https://handymanroofing.com/cost-savings/cost-savings-post-hurricane-season-roof-repairs-florida/",
-          "https://handymanroofing.com/seasonal/holidays-hang-lights-without-roof-damage-florida/",
-          "https://handymanroofing.com/tips/pros-cons-metal-vs-shingle-roofs-florida/",
-          "https://handymanroofing.com/prevention-preparation/maintenance-roof-after-storms-florida/",
-          "https://handymanroofing.com/",
-          "https://handymanroofing.com/service-name/",
-          "https://handymanroofing.com/services/",
-          "https://handymanroofing.com/services/partnerships/",
-          "https://handymanroofing.com/contact-us/",
-          "https://handymanroofing.com/services/roof-replacement/",
-          "https://handymanroofing.com/services/shingle-repair/",
-          "https://handymanroofing.com/services/tile-roofing/",
-          "https://handymanroofing.com/services/flat-roofing/",
-          "https://handymanroofing.com/services/roof-repair/",
-          "https://handymanroofing.com/enhancify/",
-          "https://handymanroofing.com/about-us/referral-program/",
-          "https://handymanroofing.com/event/",
-          "https://handymanroofing.com/holiday-give-back/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add CTA.",
-        "Reduce fields.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Add JSON-LD.",
-        "Install GA4."
-      ],
-      "conversion_strategy": []
-    }
-  },
-  {
-    "url": "https://www.guildquality.com/find/roofers/tampa-fl",
-    "title": "Tampa's Best Roofers Contractors",
-    "priorityScore": 0,
-    "findings": [
-      {
-        "finding_id": "hash_10.4_1796858530908_f5ziy",
-        "check_id": "10.4",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No cost page",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave to find pricing.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add a pricing page.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_1.3_1796858565249_exdgn",
-        "check_id": "1.3",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Dead CTA link",
+        "observation": "No contact method",
         "test_method": "Playwright 390x844",
         "evidence_grade": "A",
         "fix_category": "maintenance",
         "effort_hours": 1,
-        "customer_impact": "Button does not work.",
+        "customer_impact": "No way to contact you.",
         "blocked_action": "User cannot convert",
-        "recommended_fix": "Fix href.",
+        "recommended_fix": "Add phone and form.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796858565249_jd44a",
-        "check_id": "2.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "High form friction",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users abandon form.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Reduce fields.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858565249_o73by",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858565249_mh7sl",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796858565249_rmuks",
+        "finding_id": "hash_4.1_1796952100375_qos41",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -2123,7 +1557,414 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858565249_ztbir",
+        "finding_id": "hash_5.2_1796952100375_el546",
+        "check_id": "5.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No schema",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "C",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Search engines struggle.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add JSON-LD.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_6.1_1796952100375_aq93b",
+        "check_id": "6.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No analytics",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Flying blind.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Install GA4.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.3_1796952100375_ztcdf",
+        "check_id": "10.3",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No click-to-call",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Cannot tap to call.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add tel: link.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      }
+    ],
+    "status": "scored",
+    "crawl_diagnostics": {
+      "http_status": 200,
+      "waf_blocked": false,
+      "ssl_error": false,
+      "dead_site": false
+    },
+    "brand_data": {
+      "primaryColor": "transparent",
+      "headingFont": "\"Times New Roman\"",
+      "bodyFont": "\"Times New Roman\"",
+      "logoUrl": null,
+      "phone": null,
+      "email": null
+    },
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
+    "semantic_scores": {
+      "clarity_score": null,
+      "trust_signals": null
+    },
+    "technical_metrics": {
+      "lcp": 284,
+      "cls": 0.11355254996345716,
+      "fcp": 260
+    },
+    "redesign_blueprint": {
+      "url": "https://jenkinsroofingtampa.com/",
+      "title": "Jenkins Roofing Tampa | Florida's Premiere Roofing Company",
+      "priority_score": 0,
+      "brand_assets": {
+        "logo": "Extract from site",
+        "fonts": [
+          "\"Times New Roman\"",
+          "\"Times New Roman\""
+        ],
+        "primary_color": "transparent",
+        "phone": "Add phone",
+        "email": "Add email"
+      },
+      "site_architecture": {
+        "pages_to_keep": [],
+        "new_pages_to_add": [
+          "Contact (Dedicated Page)",
+          "Services (Hub Page)"
+        ]
+      },
+      "technical_fixes": [
+        "Add a pricing page.",
+        "Add CTA.",
+        "Add phone and form.",
+        "Optimize assets.",
+        "Add JSON-LD.",
+        "Install GA4.",
+        "Add tel: link."
+      ],
+      "conversion_strategy": [
+        "Users leave to find pricing.",
+        "Cannot tap to call."
+      ]
+    }
+  },
+  {
+    "url": "https://handymanroofing.com/areas-served/tampa/",
+    "title": "Trusted Roofers | Tampa, FL | Handyman Roofing",
+    "priorityScore": 0,
+    "findings": [
+      {
+        "finding_id": "hash_10.4_1796952105043_sxz1k",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_1.2_1796952109242_36l34",
+        "check_id": "1.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No primary CTA",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users do not know what to click.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add CTA.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_2.1_1796952109242_9epgm",
+        "check_id": "2.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No contact method",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "No way to contact you.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add phone and form.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796952109242_k8i11",
+        "check_id": "5.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No schema",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "C",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Search engines struggle.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add JSON-LD.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_6.1_1796952109242_9s447",
+        "check_id": "6.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No analytics",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Flying blind.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Install GA4.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.3_1796952109242_a8u6f",
+        "check_id": "10.3",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No click-to-call",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Cannot tap to call.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add tel: link.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      }
+    ],
+    "status": "scored",
+    "crawl_diagnostics": {
+      "http_status": 200,
+      "waf_blocked": false,
+      "ssl_error": false,
+      "dead_site": false
+    },
+    "brand_data": {
+      "primaryColor": "transparent",
+      "headingFont": "\"Times New Roman\"",
+      "bodyFont": "\"Times New Roman\"",
+      "logoUrl": null,
+      "phone": null,
+      "email": null
+    },
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
+    "semantic_scores": {
+      "clarity_score": null,
+      "trust_signals": null
+    },
+    "technical_metrics": {
+      "lcp": 324,
+      "cls": 0,
+      "fcp": 324
+    },
+    "redesign_blueprint": {
+      "url": "https://handymanroofing.com/areas-served/tampa/",
+      "title": "Trusted Roofers | Tampa, FL | Handyman Roofing",
+      "priority_score": 0,
+      "brand_assets": {
+        "logo": "Extract from site",
+        "fonts": [
+          "\"Times New Roman\"",
+          "\"Times New Roman\""
+        ],
+        "primary_color": "transparent",
+        "phone": "Add phone",
+        "email": "Add email"
+      },
+      "site_architecture": {
+        "pages_to_keep": [],
+        "new_pages_to_add": [
+          "Contact (Dedicated Page)",
+          "Services (Hub Page)"
+        ]
+      },
+      "technical_fixes": [
+        "Add a pricing page.",
+        "Add CTA.",
+        "Add phone and form.",
+        "Add JSON-LD.",
+        "Install GA4.",
+        "Add tel: link."
+      ],
+      "conversion_strategy": [
+        "Users leave to find pricing.",
+        "Cannot tap to call."
+      ]
+    }
+  },
+  {
+    "url": "https://www.guildquality.com/find/roofers/tampa-fl",
+    "title": "Tampa's Best Roofers Contractors",
+    "priorityScore": 0,
+    "findings": [
+      {
+        "finding_id": "hash_10.4_1796952114615_7lyr3",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_1.3_1796952149060_df91l",
+        "check_id": "1.3",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Dead CTA link",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Button does not work.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Fix href.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_2.2_1796952149060_oqfix",
+        "check_id": "2.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "High form friction",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users abandon form.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Reduce fields.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952149060_j8gto",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small tap targets",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Hard to tap.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase padding.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952149060_s2r8t",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small fonts",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Unreadable on phone.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase to 16px.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796952149060_d6kpb",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796952149060_jtiid",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -2164,9 +2005,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3876,
+      "lcp": 3872,
       "cls": 0.0010346581371460256,
-      "fcp": 3808
+      "fcp": 3796
     },
     "redesign_blueprint": {
       "url": "https://www.guildquality.com/find/roofers/tampa-fl",
@@ -2209,7 +2050,7 @@
     "priorityScore": 40,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796858584272_vserz",
+        "finding_id": "hash_1.2_1796952166722_ka1hd",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -2227,7 +2068,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796858584272_ylt67",
+        "finding_id": "hash_10.1_1796952166722_b4r39",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -2245,7 +2086,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858584272_bw3o4",
+        "finding_id": "hash_3.2_1796952166722_af8uf",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2337,9 +2178,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 536,
-      "cls": 0.04376459985175535,
-      "fcp": 500
+      "lcp": 460,
+      "cls": 0.040569363262165536,
+      "fcp": 428
     },
     "redesign_blueprint": {
       "url": "https://tacticalroofingcompany.com/",
@@ -2429,7 +2270,7 @@
     "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796858595435_ekvv2",
+        "finding_id": "hash_10.8_1796952178044_3gmye",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -2447,7 +2288,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796858671080_k5b9r",
+        "finding_id": "hash_1.2_1796952253766_866hg",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -2465,7 +2306,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796858671080_bzs2h",
+        "finding_id": "hash_2.2_1796952253766_r3gn1",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -2483,7 +2324,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858671080_xtdrp",
+        "finding_id": "hash_3.2_1796952253766_28d9g",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2501,7 +2342,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858671080_0naa5",
+        "finding_id": "hash_3.2_1796952253766_dhfkv",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2519,7 +2360,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858671080_d8orb",
+        "finding_id": "hash_4.1_1796952253766_c2618",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -2613,7 +2454,7 @@
     "technical_metrics": {
       "lcp": 13160,
       "cls": 0.08270287085243265,
-      "fcp": 6176
+      "fcp": 6192
     },
     "redesign_blueprint": {
       "url": "https://rigroofing.com/service-area/hillsborough-county/tampa",
@@ -2706,7 +2547,7 @@
     "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796858676865_8j5t2",
+        "finding_id": "hash_10.4_1796952259756_xay0b",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -2724,7 +2565,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796858759176_d78gb",
+        "finding_id": "hash_2.2_1796952342013_ikcfl",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -2742,7 +2583,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858759176_h1lj4",
+        "finding_id": "hash_3.2_1796952342013_2emwq",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2760,7 +2601,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858759176_5cyfn",
+        "finding_id": "hash_3.2_1796952342013_zkihn",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -2778,7 +2619,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858759176_005xi",
+        "finding_id": "hash_4.1_1796952342013_f81yl",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -2796,7 +2637,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796858759176_19nmr",
+        "finding_id": "hash_10.6_1796952342013_tr0gk",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -2888,9 +2729,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2896,
-      "cls": 0.02278792088320176,
-      "fcp": 2840
+      "lcp": 2924,
+      "cls": 0.029367213052440246,
+      "fcp": 2816
     },
     "redesign_blueprint": {
       "url": "https://www.tcrfg.com/tampa",
@@ -2979,12 +2820,12 @@
     }
   },
   {
-    "url": "https://www.varsityzone.com/tampa-fl/",
-    "title": "Heating & Cooling Services in Tampa, FL | Varsity Zone HVAC of Tampa",
-    "priorityScore": 10,
+    "url": "https://www.airmasters.net/",
+    "title": "AC Services in Tampa | 24/7 HVAC Repairs | Air Masters of Tampa Bay",
+    "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796858766736_t5ftj",
+        "finding_id": "hash_10.4_1796952347711_ss4gm",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -3002,25 +2843,43 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796858828213_9oqnn",
-        "check_id": "10.1",
+        "finding_id": "hash_2.2_1796952357833_tvnio",
+        "check_id": "2.2",
         "status": "fail",
         "scope": "page",
         "url": "",
         "page_role": "homepage",
-        "observation": "No contact form",
+        "observation": "High form friction",
         "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
+        "evidence_grade": "B",
         "fix_category": "maintenance",
         "effort_hours": 1,
-        "customer_impact": "Lose after-hours leads.",
+        "customer_impact": "Users abandon form.",
         "blocked_action": "User cannot convert",
-        "recommended_fix": "Add form.",
+        "recommended_fix": "Reduce fields.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858828213_mfuwh",
+        "finding_id": "hash_3.1_1796952357833_3gt3m",
+        "check_id": "3.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Mobile layout broken",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Requires horizontal scroll.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Fix CSS.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952357833_o2yyr",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3038,7 +2897,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858828213_rytbw",
+        "finding_id": "hash_3.2_1796952357833_9pr2u",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3056,7 +2915,164 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858828213_of68w",
+        "finding_id": "hash_5.2_1796952357833_mjr3t",
+        "check_id": "5.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No schema",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "C",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Search engines struggle.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add JSON-LD.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      }
+    ],
+    "status": "scored",
+    "crawl_diagnostics": {
+      "http_status": 200,
+      "waf_blocked": false,
+      "ssl_error": false,
+      "dead_site": false
+    },
+    "brand_data": {
+      "primaryColor": "rgb(237, 28, 36)",
+      "headingFont": "Rubik, sans-serif",
+      "bodyFont": "Ubuntu, sans-serif",
+      "logoUrl": "https://www.airmasters.net/images/logos/logo-lg.png.2511040859582.webp",
+      "phone": "(813) 670-8860",
+      "email": null
+    },
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
+    "semantic_scores": {
+      "clarity_score": null,
+      "trust_signals": null
+    },
+    "technical_metrics": {
+      "lcp": 1991.4399999999441,
+      "cls": 0.0011353490487635049,
+      "fcp": 1991.4399999999441
+    },
+    "redesign_blueprint": {
+      "url": "https://www.airmasters.net/",
+      "title": "AC Services in Tampa | 24/7 HVAC Repairs | Air Masters of Tampa Bay",
+      "priority_score": 0,
+      "brand_assets": {
+        "logo": "https://www.airmasters.net/images/logos/logo-lg.png.2511040859582.webp",
+        "fonts": [
+          "Rubik, sans-serif",
+          "Ubuntu, sans-serif"
+        ],
+        "primary_color": "rgb(237, 28, 36)",
+        "phone": "(813) 670-8860",
+        "email": "Add email"
+      },
+      "site_architecture": {
+        "pages_to_keep": [],
+        "new_pages_to_add": [
+          "Contact (Dedicated Page)",
+          "Services (Hub Page)"
+        ]
+      },
+      "technical_fixes": [
+        "Add a pricing page.",
+        "Reduce fields.",
+        "Fix CSS.",
+        "Increase padding.",
+        "Increase to 16px.",
+        "Add JSON-LD."
+      ],
+      "conversion_strategy": [
+        "Users leave to find pricing."
+      ]
+    }
+  },
+  {
+    "url": "https://www.varsityzone.com/tampa-fl/",
+    "title": "Heating & Cooling Services in Tampa, FL | Varsity Zone HVAC of Tampa",
+    "priorityScore": 10,
+    "findings": [
+      {
+        "finding_id": "hash_10.4_1796952366017_qyzoz",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.1_1796952426276_knall",
+        "check_id": "10.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No contact form",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Lose after-hours leads.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add form.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952426276_joekm",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small tap targets",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Hard to tap.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase padding.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952426276_vi945",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small fonts",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Unreadable on phone.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase to 16px.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796952426276_fv1oc",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -3097,9 +3113,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2804,
+      "lcp": 2792,
       "cls": 0.08208035936944767,
-      "fcp": 2804
+      "fcp": 2792
     },
     "redesign_blueprint": {
       "url": "https://www.varsityzone.com/tampa-fl/",
@@ -3141,7 +3157,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796858839635_au69y",
+        "finding_id": "hash_10.8_1796952437685_dl2ko",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -3159,7 +3175,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796858853971_2uqaj",
+        "finding_id": "hash_1.2_1796952452214_u7gjq",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -3177,7 +3193,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858853971_x475t",
+        "finding_id": "hash_3.2_1796952452214_kexfa",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3195,7 +3211,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858853971_06fme",
+        "finding_id": "hash_3.2_1796952452214_w8ogq",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3213,7 +3229,25 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858853971_ab0hg",
+        "finding_id": "hash_4.1_1796952452214_e4pg0",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796952452214_kp4ld",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -3231,7 +3265,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.3_1796858853971_615ni",
+        "finding_id": "hash_10.3_1796952452214_rry7p",
         "check_id": "10.3",
         "status": "fail",
         "scope": "page",
@@ -3265,7 +3299,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 11524,
+    "total_urls_found": 11563,
     "existing_pages": [
       "https://www.consumeraffairs.com/awards/",
       "https://www.consumeraffairs.com/awards/extended-car-warranties/",
@@ -3323,9 +3357,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2480,
+      "lcp": 2524,
       "cls": 0,
-      "fcp": 2480
+      "fcp": 2524
     },
     "redesign_blueprint": {
       "url": "https://www.consumeraffairs.com/homeowners/hvac-companies-tampa.html",
@@ -3404,6 +3438,7 @@
         "Add CTA.",
         "Increase padding.",
         "Increase to 16px.",
+        "Optimize assets.",
         "Add JSON-LD.",
         "Add tel: link."
       ],
@@ -3419,7 +3454,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796858867664_4rz4f",
+        "finding_id": "hash_10.8_1796952466089_5el54",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -3437,7 +3472,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796858894714_fgsjr",
+        "finding_id": "hash_1.2_1796952489191_quumj",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -3455,7 +3490,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858894714_co33h",
+        "finding_id": "hash_3.2_1796952489191_jvy4q",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3473,7 +3508,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858894714_5y70p",
+        "finding_id": "hash_3.2_1796952489191_tco8c",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -3491,7 +3526,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858894714_potxe",
+        "finding_id": "hash_4.1_1796952489191_cxphj",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -3509,7 +3544,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858894714_67dk9",
+        "finding_id": "hash_5.2_1796952489191_o1sfz",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -3601,9 +3636,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3696,
+      "lcp": 3352,
       "cls": 0.24120138255664716,
-      "fcp": 1140
+      "fcp": 1200
     },
     "redesign_blueprint": {
       "url": "https://mechanicalone.com/locations/tampa-fl/",
@@ -3696,79 +3731,61 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796858953275_80oo3",
-        "check_id": "10.1",
+        "finding_id": "hash_10.4_1796952494278_6z7e5",
+        "check_id": "10.4",
         "status": "fail",
         "scope": "page",
         "url": "",
         "page_role": "homepage",
-        "observation": "No contact form",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Lose after-hours leads.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add form.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.1_1796858953275_npm3a",
-        "check_id": "3.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Mobile layout broken",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Requires horizontal scroll.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Fix CSS.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796858953275_4m3ai",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
+        "observation": "No cost page",
         "test_method": "Playwright 390x844",
         "evidence_grade": "B",
         "fix_category": "maintenance",
         "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
+        "customer_impact": "Users leave to find pricing.",
         "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
+        "recommended_fix": "Add a pricing page.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858953275_zs0zf",
-        "check_id": "3.2",
+        "finding_id": "hash_1.2_1796952498241_o7d8y",
+        "check_id": "1.2",
         "status": "fail",
         "scope": "page",
         "url": "",
         "page_role": "homepage",
-        "observation": "Small fonts",
+        "observation": "No primary CTA",
         "test_method": "Playwright 390x844",
         "evidence_grade": "B",
         "fix_category": "maintenance",
         "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
+        "customer_impact": "Users do not know what to click.",
         "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
+        "recommended_fix": "Add CTA.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858953275_hag2r",
+        "finding_id": "hash_2.1_1796952498241_52lq2",
+        "check_id": "2.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No contact method",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "No way to contact you.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add phone and form.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796952498241_paqc3",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -3786,7 +3803,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858953275_fblzh",
+        "finding_id": "hash_5.2_1796952498241_pl4rv",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -3802,6 +3819,42 @@
         "recommended_fix": "Add JSON-LD.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_6.1_1796952498241_50sah",
+        "check_id": "6.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No analytics",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Flying blind.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Install GA4.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.3_1796952498241_2avig",
+        "check_id": "10.3",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No click-to-call",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Cannot tap to call.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add tel: link.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
       }
     ],
     "status": "scored",
@@ -3812,158 +3865,58 @@
       "dead_site": false
     },
     "brand_data": {
-      "primaryColor": "rgb(242, 97, 39)",
-      "headingFont": "\"Google Sans\", sans-serif",
-      "bodyFont": "\"Google Sans\", sans-serif",
-      "logoUrl": "https://koolgatorhvac.com/wp-content/uploads/2026/04/koll_log_3-1.png",
-      "phone": "(833) 566-5911",
-      "email": "service@koolgatorhvac.com"
+      "primaryColor": "transparent",
+      "headingFont": "\"Times New Roman\"",
+      "bodyFont": "\"Times New Roman\"",
+      "logoUrl": null,
+      "phone": null,
+      "email": null
     },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 77,
-    "existing_pages": [
-      "https://koolgatorhvac.com/blog/",
-      "https://koolgatorhvac.com/blog/heat-pump-vs-air-conditioner-which-is-better-for-tampa-homes/",
-      "https://koolgatorhvac.com/blog/why-is-my-air-conditioner-leaking-water-what-tampa-homeowners-should-do-first/",
-      "https://koolgatorhvac.com/blog/what-size-air-conditioner-do-you-need-in-tampa-bay/",
-      "https://koolgatorhvac.com/blog/7-best-hvac-companies-in-tampa-fl/",
-      "https://koolgatorhvac.com/blog/why-is-my-ac-making-noise-what-different-air-conditioner-sounds-mean/",
-      "https://koolgatorhvac.com/blog/how-often-should-you-service-your-ac-in-tampa-fl/",
-      "https://koolgatorhvac.com/blog/10-best-ac-maintenance-companies-in-tampa-fl-2026/",
-      "https://koolgatorhvac.com/blog/ac-blowing-warm-air-heres-what-tampa-homeowners-should-check-first/",
-      "https://koolgatorhvac.com/blog/ac-short-cycling-why-your-air-conditioner-keeps-turning-on-and-off/",
-      "https://koolgatorhvac.com/blog/why-does-aux-heat-come-on-a-guide-for-tampa-homeowners/",
-      "https://koolgatorhvac.com/blog/indoor-air-quality-standards-in-tampa-fl/",
-      "https://koolgatorhvac.com/",
-      "https://koolgatorhvac.com/contact-us/",
-      "https://koolgatorhvac.com/reviews/",
-      "https://koolgatorhvac.com/faq/",
-      "https://koolgatorhvac.com/privacy-policy/",
-      "https://koolgatorhvac.com/about-us/",
-      "https://koolgatorhvac.com/financing/",
-      "https://koolgatorhvac.com/portfolio/",
-      "https://koolgatorhvac.com/portfolio/electrical-services/",
-      "https://koolgatorhvac.com/portfolio/plumbing-services/",
-      "https://koolgatorhvac.com/portfolio/hvac-services/",
-      "https://koolgatorhvac.com/services/hvac/furnaces/furnace-maintenance/",
-      "https://koolgatorhvac.com/services/hvac/furnaces/furnace-repair/",
-      "https://koolgatorhvac.com/services/hvac/ductwork/duct-repair/",
-      "https://koolgatorhvac.com/services/hvac/air-conditioning/",
-      "https://koolgatorhvac.com/services/hvac/air-conditioning/ac-repair/",
-      "https://koolgatorhvac.com/services/hvac/air-conditioning/ductless-mini-split-installation-repair/",
-      "https://koolgatorhvac.com/services/hvac/heat-pumps/heat-pump-installation/",
-      "https://koolgatorhvac.com/services/hvac/heat-pumps/heat-pump-maintenance/",
-      "https://koolgatorhvac.com/services/hvac/furnaces/",
-      "https://koolgatorhvac.com/services/hvac/furnaces/furnace-installation/",
-      "https://koolgatorhvac.com/services/hvac/furnaces/furnace-replacement/",
-      "https://koolgatorhvac.com/services/hvac/indoor-air-quality/",
-      "https://koolgatorhvac.com/services/hvac/indoor-air-quality/air-filtration-air-purifier-system-installation/",
-      "https://koolgatorhvac.com/services/hvac/indoor-air-quality/dehumidifier-installation/",
-      "https://koolgatorhvac.com/services/hvac/indoor-air-quality/iaq-testing-inspection/",
-      "https://koolgatorhvac.com/services/hvac/indoor-air-quality/air-duct-cleaning/",
-      "https://koolgatorhvac.com/services/plumbing/emergency-plumbing/",
-      "https://koolgatorhvac.com/services/plumbing/faucets/",
-      "https://koolgatorhvac.com/services/plumbing/",
-      "https://koolgatorhvac.com/services/hvac/",
-      "https://koolgatorhvac.com/services/electrical/",
-      "https://koolgatorhvac.com/services/electrical/wiring/",
-      "https://koolgatorhvac.com/services/electrical/electrical-panels/",
-      "https://koolgatorhvac.com/services/electrical/circuit-breakers/",
-      "https://koolgatorhvac.com/services/electrical/lighting/",
-      "https://koolgatorhvac.com/services/electrical/switches-outlets/",
-      "https://koolgatorhvac.com/services/electrical/smoke-detectors/"
-    ],
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 13928,
-      "cls": 0.0073500318777828255,
-      "fcp": 2172
+      "lcp": 252,
+      "cls": 0.11355254996345716,
+      "fcp": 228
     },
     "redesign_blueprint": {
       "url": "https://koolgatorhvac.com/blog/7-best-hvac-companies-in-tampa-fl/",
       "title": "7 Best HVAC Companies in Tampa, FL - KoolGator",
       "priority_score": 0,
       "brand_assets": {
-        "logo": "https://koolgatorhvac.com/wp-content/uploads/2026/04/koll_log_3-1.png",
+        "logo": "Extract from site",
         "fonts": [
-          "\"Google Sans\", sans-serif",
-          "\"Google Sans\", sans-serif"
+          "\"Times New Roman\"",
+          "\"Times New Roman\""
         ],
-        "primary_color": "rgb(242, 97, 39)",
-        "phone": "(833) 566-5911",
-        "email": "service@koolgatorhvac.com"
+        "primary_color": "transparent",
+        "phone": "Add phone",
+        "email": "Add email"
       },
       "site_architecture": {
-        "pages_to_keep": [
-          "https://koolgatorhvac.com/blog/",
-          "https://koolgatorhvac.com/blog/heat-pump-vs-air-conditioner-which-is-better-for-tampa-homes/",
-          "https://koolgatorhvac.com/blog/why-is-my-air-conditioner-leaking-water-what-tampa-homeowners-should-do-first/",
-          "https://koolgatorhvac.com/blog/what-size-air-conditioner-do-you-need-in-tampa-bay/",
-          "https://koolgatorhvac.com/blog/7-best-hvac-companies-in-tampa-fl/",
-          "https://koolgatorhvac.com/blog/why-is-my-ac-making-noise-what-different-air-conditioner-sounds-mean/",
-          "https://koolgatorhvac.com/blog/how-often-should-you-service-your-ac-in-tampa-fl/",
-          "https://koolgatorhvac.com/blog/10-best-ac-maintenance-companies-in-tampa-fl-2026/",
-          "https://koolgatorhvac.com/blog/ac-blowing-warm-air-heres-what-tampa-homeowners-should-check-first/",
-          "https://koolgatorhvac.com/blog/ac-short-cycling-why-your-air-conditioner-keeps-turning-on-and-off/",
-          "https://koolgatorhvac.com/blog/why-does-aux-heat-come-on-a-guide-for-tampa-homeowners/",
-          "https://koolgatorhvac.com/blog/indoor-air-quality-standards-in-tampa-fl/",
-          "https://koolgatorhvac.com/",
-          "https://koolgatorhvac.com/contact-us/",
-          "https://koolgatorhvac.com/reviews/",
-          "https://koolgatorhvac.com/faq/",
-          "https://koolgatorhvac.com/privacy-policy/",
-          "https://koolgatorhvac.com/about-us/",
-          "https://koolgatorhvac.com/financing/",
-          "https://koolgatorhvac.com/portfolio/",
-          "https://koolgatorhvac.com/portfolio/electrical-services/",
-          "https://koolgatorhvac.com/portfolio/plumbing-services/",
-          "https://koolgatorhvac.com/portfolio/hvac-services/",
-          "https://koolgatorhvac.com/services/hvac/furnaces/furnace-maintenance/",
-          "https://koolgatorhvac.com/services/hvac/furnaces/furnace-repair/",
-          "https://koolgatorhvac.com/services/hvac/ductwork/duct-repair/",
-          "https://koolgatorhvac.com/services/hvac/air-conditioning/",
-          "https://koolgatorhvac.com/services/hvac/air-conditioning/ac-repair/",
-          "https://koolgatorhvac.com/services/hvac/air-conditioning/ductless-mini-split-installation-repair/",
-          "https://koolgatorhvac.com/services/hvac/heat-pumps/heat-pump-installation/",
-          "https://koolgatorhvac.com/services/hvac/heat-pumps/heat-pump-maintenance/",
-          "https://koolgatorhvac.com/services/hvac/furnaces/",
-          "https://koolgatorhvac.com/services/hvac/furnaces/furnace-installation/",
-          "https://koolgatorhvac.com/services/hvac/furnaces/furnace-replacement/",
-          "https://koolgatorhvac.com/services/hvac/indoor-air-quality/",
-          "https://koolgatorhvac.com/services/hvac/indoor-air-quality/air-filtration-air-purifier-system-installation/",
-          "https://koolgatorhvac.com/services/hvac/indoor-air-quality/dehumidifier-installation/",
-          "https://koolgatorhvac.com/services/hvac/indoor-air-quality/iaq-testing-inspection/",
-          "https://koolgatorhvac.com/services/hvac/indoor-air-quality/air-duct-cleaning/",
-          "https://koolgatorhvac.com/services/plumbing/emergency-plumbing/",
-          "https://koolgatorhvac.com/services/plumbing/faucets/",
-          "https://koolgatorhvac.com/services/plumbing/",
-          "https://koolgatorhvac.com/services/hvac/",
-          "https://koolgatorhvac.com/services/electrical/",
-          "https://koolgatorhvac.com/services/electrical/wiring/",
-          "https://koolgatorhvac.com/services/electrical/electrical-panels/",
-          "https://koolgatorhvac.com/services/electrical/circuit-breakers/",
-          "https://koolgatorhvac.com/services/electrical/lighting/",
-          "https://koolgatorhvac.com/services/electrical/switches-outlets/",
-          "https://koolgatorhvac.com/services/electrical/smoke-detectors/"
-        ],
+        "pages_to_keep": [],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
           "Services (Hub Page)"
         ]
       },
       "technical_fixes": [
-        "Add form.",
-        "Fix CSS.",
-        "Increase padding.",
-        "Increase to 16px.",
+        "Add a pricing page.",
+        "Add CTA.",
+        "Add phone and form.",
         "Optimize assets.",
-        "Add JSON-LD."
+        "Add JSON-LD.",
+        "Install GA4.",
+        "Add tel: link."
       ],
       "conversion_strategy": [
-        "Lose after-hours leads."
+        "Users leave to find pricing.",
+        "Cannot tap to call."
       ]
     }
   },
@@ -3973,7 +3926,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796858997525_naxdt",
+        "finding_id": "hash_10.1_1796952541881_d2nmg",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -3991,7 +3944,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858997525_xbp9g",
+        "finding_id": "hash_3.2_1796952541881_vr21d",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4009,7 +3962,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796858997525_kiqxm",
+        "finding_id": "hash_3.2_1796952541881_dsz9t",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4027,7 +3980,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796858997525_bzfd2",
+        "finding_id": "hash_4.1_1796952541881_2i3m7",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4045,7 +3998,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796858997525_shy1v",
+        "finding_id": "hash_5.2_1796952541881_8svff",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -4137,9 +4090,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3104,
+      "lcp": 3108,
       "cls": 0,
-      "fcp": 1656
+      "fcp": 1680
     },
     "redesign_blueprint": {
       "url": "https://www.flairhvac.com/",
@@ -4231,7 +4184,7 @@
     "priorityScore": 55,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796859041560_uhahz",
+        "finding_id": "hash_3.2_1796952585298_zww3t",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4249,7 +4202,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859041560_9n276",
+        "finding_id": "hash_3.2_1796952585298_unwo1",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4267,7 +4220,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859041560_nx8uc",
+        "finding_id": "hash_4.1_1796952585298_zy1di",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4301,7 +4254,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 345,
+    "total_urls_found": 344,
     "existing_pages": [
       "https://www.hawkinsserviceco.com/tampa-water-heater-hard-water/",
       "https://www.hawkinsserviceco.com/water-bill-spike-hidden-leak-dunedin/",
@@ -4359,9 +4312,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 7848,
+      "lcp": 7844,
       "cls": 0.19735480882077258,
-      "fcp": 1720
+      "fcp": 1728
     },
     "redesign_blueprint": {
       "url": "https://www.hawkinsserviceco.com/hvac/",
@@ -4449,7 +4402,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859048872_u1ndi",
+        "finding_id": "hash_10.4_1796952592331_0z272",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -4467,7 +4420,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859090664_47hkw",
+        "finding_id": "hash_10.1_1796952633692_mm7xf",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -4485,7 +4438,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859090664_4j4b0",
+        "finding_id": "hash_3.2_1796952633692_ioo0o",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4503,7 +4456,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859090664_wjxft",
+        "finding_id": "hash_3.2_1796952633692_rjurl",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4521,7 +4474,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859090664_vg9oo",
+        "finding_id": "hash_4.1_1796952633692_fgwe9",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4539,7 +4492,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859090664_n5dph",
+        "finding_id": "hash_5.2_1796952633692_knorb",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -4580,9 +4533,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5024,
+      "lcp": 4808,
       "cls": 0.0001814807062743079,
-      "fcp": 2580
+      "fcp": 2456
     },
     "redesign_blueprint": {
       "url": "https://ackenny.com/",
@@ -4620,12 +4573,48 @@
     }
   },
   {
-    "url": "https://www.onehourheatandair.com/tampa/",
-    "title": "HVAC Repair Near Me | AC Repair in Tampa, FL | One Hour® of Tampa",
-    "priorityScore": 15,
+    "url": "https://www.delair.com/tampa/",
+    "title": "Tampa HVAC, Plumbing & Electrical | Del-Air",
+    "priorityScore": 10,
     "findings": [
       {
-        "finding_id": "hash_3.1_1796859142500_sz7m1",
+        "finding_id": "hash_10.4_1796952639927_py0bi",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_2.2_1796952650048_c6iup",
+        "check_id": "2.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "High form friction",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users abandon form.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Reduce fields.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.1_1796952650048_oknxe",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -4643,7 +4632,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859142500_jhok1",
+        "finding_id": "hash_3.2_1796952650048_vld6j",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4661,7 +4650,127 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859142500_eh57e",
+        "finding_id": "hash_3.2_1796952650048_kuw2d",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small fonts",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Unreadable on phone.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase to 16px.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      }
+    ],
+    "status": "scored",
+    "crawl_diagnostics": {
+      "http_status": 200,
+      "waf_blocked": false,
+      "ssl_error": false,
+      "dead_site": false
+    },
+    "brand_data": {
+      "primaryColor": "rgb(95, 199, 245)",
+      "headingFont": "Prompt, sans-serif",
+      "bodyFont": "\"Open Sans\", sans-serif",
+      "logoUrl": "https://www.delair.com/images/brand/logo-dark.2511061515446.png",
+      "phone": "(656) 218-4606",
+      "email": null
+    },
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
+    "semantic_scores": {
+      "clarity_score": null,
+      "trust_signals": null
+    },
+    "technical_metrics": {
+      "lcp": 1988.5900000000838,
+      "cls": 0.0004887764719501427,
+      "fcp": 1988.5900000000838
+    },
+    "redesign_blueprint": {
+      "url": "https://www.delair.com/tampa/",
+      "title": "Tampa HVAC, Plumbing & Electrical | Del-Air",
+      "priority_score": 10,
+      "brand_assets": {
+        "logo": "https://www.delair.com/images/brand/logo-dark.2511061515446.png",
+        "fonts": [
+          "Prompt, sans-serif",
+          "\"Open Sans\", sans-serif"
+        ],
+        "primary_color": "rgb(95, 199, 245)",
+        "phone": "(656) 218-4606",
+        "email": "Add email"
+      },
+      "site_architecture": {
+        "pages_to_keep": [],
+        "new_pages_to_add": [
+          "Contact (Dedicated Page)",
+          "Services (Hub Page)"
+        ]
+      },
+      "technical_fixes": [
+        "Add a pricing page.",
+        "Reduce fields.",
+        "Fix CSS.",
+        "Increase padding.",
+        "Increase to 16px."
+      ],
+      "conversion_strategy": [
+        "Users leave to find pricing."
+      ]
+    }
+  },
+  {
+    "url": "https://www.onehourheatandair.com/tampa/",
+    "title": "HVAC Repair Near Me | AC Repair in Tampa, FL | One Hour® of Tampa",
+    "priorityScore": 15,
+    "findings": [
+      {
+        "finding_id": "hash_3.1_1796952695524_d6bmy",
+        "check_id": "3.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Mobile layout broken",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Requires horizontal scroll.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Fix CSS.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952695524_28cl7",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small tap targets",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Hard to tap.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase padding.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796952695524_twked",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -4679,7 +4788,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859142500_3rbxe",
+        "finding_id": "hash_4.1_1796952695524_nm4z0",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -4697,7 +4806,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859142500_7ykrj",
+        "finding_id": "hash_5.2_1796952695524_o6zjx",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -4731,7 +4840,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 6201,
+    "total_urls_found": 6209,
     "existing_pages": [
       "https://www.onehourheatandair.com/",
       "https://www.onehourheatandair.com/about-us/",
@@ -4789,9 +4898,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 3936,
-      "cls": 0.10912077566058927,
-      "fcp": 1136
+      "lcp": 3944,
+      "cls": 0.07068749021592158,
+      "fcp": 1148
     },
     "redesign_blueprint": {
       "url": "https://www.onehourheatandair.com/tampa/",
@@ -4876,309 +4985,12 @@
     }
   },
   {
-    "url": "https://www.marlinjames.com/tampa-fl/",
-    "title": "Tampa, FL – Marlin James Air Conditioning & Heating",
-    "priorityScore": 0,
-    "findings": [
-      {
-        "finding_id": "hash_10.1_1796859221559_mcu1e",
-        "check_id": "10.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No contact form",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Lose after-hours leads.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add form.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796859221559_nld85",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796859221559_66lwl",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796859221559_yflrg",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796859221559_qxxy9",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_6.1_1796859221559_or2dh",
-        "check_id": "6.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No analytics",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Flying blind.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Install GA4.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_10.6_1796859221559_yquut",
-        "check_id": "10.6",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Phone hidden",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to find in emergency.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Put in header.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(29, 75, 153)",
-      "headingFont": "\"Trebuchet MS\", Helvetica, sans-serif",
-      "bodyFont": "\"MS Sans Serif\", Geneva, sans-serif",
-      "logoUrl": "https://www.marlinjames.com/wp-content/uploads/2019/07/Marlin-James-Logo-Header-Desktop.png",
-      "phone": "%20813-689-0817",
-      "email": null
-    },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 99,
-    "existing_pages": [
-      "https://www.marlinjames.com/covid-19-what-marlin-james-air-conditioning-heating-is-doing/",
-      "https://www.marlinjames.com/privacy-policy/",
-      "https://www.marlinjames.com/",
-      "https://www.marlinjames.com/blog-2/",
-      "https://www.marlinjames.com/about/",
-      "https://www.marlinjames.com/ac-installation-brandon-fl/",
-      "https://www.marlinjames.com/ac-maintenance-brandon-fl/",
-      "https://www.marlinjames.com/ac-repair-brandon-fl/",
-      "https://www.marlinjames.com/ac-replacement-brandon-fl/",
-      "https://www.marlinjames.com/ac-service-brandon-fl/",
-      "https://www.marlinjames.com/ac-tune-up-brandon-fl/",
-      "https://www.marlinjames.com/air-conditioning-services-brandon-fl/",
-      "https://www.marlinjames.com/financing-options/",
-      "https://www.marlinjames.com/blog/",
-      "https://www.marlinjames.com/central-hvac-services-brandon-fl/",
-      "https://www.marlinjames.com/contact-us/",
-      "https://www.marlinjames.com/ductless-hvac-services/",
-      "https://www.marlinjames.com/ductwork-services-brandon-fl/",
-      "https://www.marlinjames.com/energy-efficiency/",
-      "https://www.marlinjames.com/faq/",
-      "https://www.marlinjames.com/furnace-services-brandon-fl/",
-      "https://www.marlinjames.com/get-an-estimate/",
-      "https://www.marlinjames.com/heat-pump-services-brandon-fl/",
-      "https://www.marlinjames.com/heater-installation-brandon-fl/",
-      "https://www.marlinjames.com/heater-repair-brandon-fl/",
-      "https://www.marlinjames.com/heater-replacement-brandon-fl/",
-      "https://www.marlinjames.com/heater-services-brandon-fl/",
-      "https://www.marlinjames.com/heater-tune-up-brandon-fl/",
-      "https://www.marlinjames.com/hvac-contractors-services-brandon-fl/",
-      "https://www.marlinjames.com/hvac-services/",
-      "https://www.marlinjames.com/indoor-air-quality/",
-      "https://www.marlinjames.com/planning-and-design-services-brandon-fl/",
-      "https://www.marlinjames.com/request-service-form/",
-      "https://www.marlinjames.com/specials-and-rebates/",
-      "https://www.marlinjames.com/heater-service-brandon-fl/",
-      "https://www.marlinjames.com/heater-maintenance-brandon-fl/",
-      "https://www.marlinjames.com/hvac-terminology/",
-      "https://www.marlinjames.com/service-areas/",
-      "https://www.marlinjames.com/services/",
-      "https://www.marlinjames.com/brandon-fl/",
-      "https://www.marlinjames.com/riverview-fl/",
-      "https://www.marlinjames.com/lithia-fl/",
-      "https://www.marlinjames.com/apollo-beach-fl/",
-      "https://www.marlinjames.com/valrico-fl/",
-      "https://www.marlinjames.com/ruskin-fl/",
-      "https://www.marlinjames.com/seffner-fl/",
-      "https://www.marlinjames.com/dover-fl/",
-      "https://www.marlinjames.com/plant-city-fl/",
-      "https://www.marlinjames.com/tampa-fl/",
-      "https://www.marlinjames.com/zephyrhills/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 4544,
-      "cls": 0,
-      "fcp": 4484
-    },
-    "redesign_blueprint": {
-      "url": "https://www.marlinjames.com/tampa-fl/",
-      "title": "Tampa, FL – Marlin James Air Conditioning & Heating",
-      "priority_score": 0,
-      "brand_assets": {
-        "logo": "https://www.marlinjames.com/wp-content/uploads/2019/07/Marlin-James-Logo-Header-Desktop.png",
-        "fonts": [
-          "\"Trebuchet MS\", Helvetica, sans-serif",
-          "\"MS Sans Serif\", Geneva, sans-serif"
-        ],
-        "primary_color": "rgb(29, 75, 153)",
-        "phone": "%20813-689-0817",
-        "email": "Add email"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://www.marlinjames.com/covid-19-what-marlin-james-air-conditioning-heating-is-doing/",
-          "https://www.marlinjames.com/privacy-policy/",
-          "https://www.marlinjames.com/",
-          "https://www.marlinjames.com/blog-2/",
-          "https://www.marlinjames.com/about/",
-          "https://www.marlinjames.com/ac-installation-brandon-fl/",
-          "https://www.marlinjames.com/ac-maintenance-brandon-fl/",
-          "https://www.marlinjames.com/ac-repair-brandon-fl/",
-          "https://www.marlinjames.com/ac-replacement-brandon-fl/",
-          "https://www.marlinjames.com/ac-service-brandon-fl/",
-          "https://www.marlinjames.com/ac-tune-up-brandon-fl/",
-          "https://www.marlinjames.com/air-conditioning-services-brandon-fl/",
-          "https://www.marlinjames.com/financing-options/",
-          "https://www.marlinjames.com/blog/",
-          "https://www.marlinjames.com/central-hvac-services-brandon-fl/",
-          "https://www.marlinjames.com/contact-us/",
-          "https://www.marlinjames.com/ductless-hvac-services/",
-          "https://www.marlinjames.com/ductwork-services-brandon-fl/",
-          "https://www.marlinjames.com/energy-efficiency/",
-          "https://www.marlinjames.com/faq/",
-          "https://www.marlinjames.com/furnace-services-brandon-fl/",
-          "https://www.marlinjames.com/get-an-estimate/",
-          "https://www.marlinjames.com/heat-pump-services-brandon-fl/",
-          "https://www.marlinjames.com/heater-installation-brandon-fl/",
-          "https://www.marlinjames.com/heater-repair-brandon-fl/",
-          "https://www.marlinjames.com/heater-replacement-brandon-fl/",
-          "https://www.marlinjames.com/heater-services-brandon-fl/",
-          "https://www.marlinjames.com/heater-tune-up-brandon-fl/",
-          "https://www.marlinjames.com/hvac-contractors-services-brandon-fl/",
-          "https://www.marlinjames.com/hvac-services/",
-          "https://www.marlinjames.com/indoor-air-quality/",
-          "https://www.marlinjames.com/planning-and-design-services-brandon-fl/",
-          "https://www.marlinjames.com/request-service-form/",
-          "https://www.marlinjames.com/specials-and-rebates/",
-          "https://www.marlinjames.com/heater-service-brandon-fl/",
-          "https://www.marlinjames.com/heater-maintenance-brandon-fl/",
-          "https://www.marlinjames.com/hvac-terminology/",
-          "https://www.marlinjames.com/service-areas/",
-          "https://www.marlinjames.com/services/",
-          "https://www.marlinjames.com/brandon-fl/",
-          "https://www.marlinjames.com/riverview-fl/",
-          "https://www.marlinjames.com/lithia-fl/",
-          "https://www.marlinjames.com/apollo-beach-fl/",
-          "https://www.marlinjames.com/valrico-fl/",
-          "https://www.marlinjames.com/ruskin-fl/",
-          "https://www.marlinjames.com/seffner-fl/",
-          "https://www.marlinjames.com/dover-fl/",
-          "https://www.marlinjames.com/plant-city-fl/",
-          "https://www.marlinjames.com/tampa-fl/",
-          "https://www.marlinjames.com/zephyrhills/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add form.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Optimize assets.",
-        "Add JSON-LD.",
-        "Install GA4.",
-        "Put in header."
-      ],
-      "conversion_strategy": [
-        "Lose after-hours leads.",
-        "Hard to find in emergency."
-      ]
-    }
-  },
-  {
     "url": "https://www.flhvacteam.com/",
     "title": "Heating & AC Company in Tampa, FL | FL HVAC Team",
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796859241290_gvmr1",
+        "finding_id": "hash_1.2_1796952772137_7v0gj",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -5196,7 +5008,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859241290_60i77",
+        "finding_id": "hash_10.1_1796952772137_574eg",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -5214,7 +5026,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859241290_nsqgk",
+        "finding_id": "hash_3.2_1796952772137_qmclz",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5232,7 +5044,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859241290_paujv",
+        "finding_id": "hash_3.2_1796952772137_jw1g2",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5250,7 +5062,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859241290_tugtc",
+        "finding_id": "hash_5.2_1796952772137_hqu7v",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5342,9 +5154,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 1292,
+      "lcp": 1312,
       "cls": 0.009353608548997909,
-      "fcp": 1292
+      "fcp": 1312
     },
     "redesign_blueprint": {
       "url": "https://www.flhvacteam.com/",
@@ -5433,10 +5245,10 @@
   {
     "url": "https://www.trane.com/residential/en/find-a-dealer/florida/tampa/",
     "title": "Find an HVAC Dealer Near Me in Tampa, Florida | Trane®",
-    "priorityScore": 30,
+    "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859247553_4dujm",
+        "finding_id": "hash_10.4_1796952779563_wq9xj",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -5454,7 +5266,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859332522_irm3m",
+        "finding_id": "hash_3.2_1796952865190_tx6os",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5472,7 +5284,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859332522_8y1a9",
+        "finding_id": "hash_3.2_1796952865190_f6lmn",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5490,7 +5302,25 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859332522_xqw6b",
+        "finding_id": "hash_4.1_1796952865190_da73k",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796952865190_lply8",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5508,7 +5338,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.6_1796859332522_2wlm9",
+        "finding_id": "hash_10.6_1796952865190_dn4i7",
         "check_id": "10.6",
         "status": "fail",
         "scope": "page",
@@ -5549,14 +5379,14 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2468,
+      "lcp": 2524,
       "cls": 0.0768132230274218,
-      "fcp": 2020
+      "fcp": 2028
     },
     "redesign_blueprint": {
       "url": "https://www.trane.com/residential/en/find-a-dealer/florida/tampa/",
       "title": "Find an HVAC Dealer Near Me in Tampa, Florida | Trane®",
-      "priority_score": 30,
+      "priority_score": 15,
       "brand_assets": {
         "logo": "https://www.trane.com/_next/image/?url=%2Fimg%2Flogos%2FNate-Certification-logo.png&w=256&q=75",
         "fonts": [
@@ -5578,6 +5408,7 @@
         "Add a pricing page.",
         "Increase padding.",
         "Increase to 16px.",
+        "Optimize assets.",
         "Add JSON-LD.",
         "Put in header."
       ],
@@ -5593,7 +5424,7 @@
     "priorityScore": 30,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796859411655_qsawl",
+        "finding_id": "hash_10.1_1796952945196_uw7kr",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -5611,7 +5442,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859411655_emg32",
+        "finding_id": "hash_3.2_1796952945196_c5gi1",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -5629,7 +5460,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859411655_emufu",
+        "finding_id": "hash_4.1_1796952945196_iayj1",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -5647,7 +5478,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859411655_0sapy",
+        "finding_id": "hash_5.2_1796952945196_d3fal",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5740,7 +5571,7 @@
     },
     "technical_metrics": {
       "lcp": 4036,
-      "cls": 0.29577170668775443,
+      "cls": 0.8902945161484583,
       "fcp": 4036
     },
     "redesign_blueprint": {
@@ -5832,7 +5663,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796859457755_ohdch",
+        "finding_id": "hash_1.2_1796952988622_794so",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -5850,7 +5681,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859457755_wi3v8",
+        "finding_id": "hash_10.1_1796952988622_gg9kc",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -5868,7 +5699,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.1_1796859457755_k63p4",
+        "finding_id": "hash_3.1_1796952988622_peaam",
         "check_id": "3.1",
         "status": "fail",
         "scope": "page",
@@ -5886,7 +5717,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859457755_df5go",
+        "finding_id": "hash_5.2_1796952988622_yar4b",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -5978,9 +5809,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2020,
-      "cls": 0.09391587893699256,
-      "fcp": 1004
+      "lcp": 2028,
+      "cls": 0.09101318651699371,
+      "fcp": 1072
     },
     "redesign_blueprint": {
       "url": "https://www.ars.com/tampa-bay",
@@ -6071,7 +5902,7 @@
     "priorityScore": 60,
     "findings": [
       {
-        "finding_id": "hash_3.2_1796859478653_i2a3z",
+        "finding_id": "hash_3.2_1796953009523_2prqk",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6089,7 +5920,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859478653_1jtg5",
+        "finding_id": "hash_3.2_1796953009523_z6pje",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6107,7 +5938,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859478653_m782g",
+        "finding_id": "hash_5.2_1796953009523_l34qj",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -6141,8 +5972,14 @@
       "email": "office@airsupportnow.com"
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 105,
+    "total_urls_found": 113,
     "existing_pages": [
+      "https://airsupportnow.com/ac-repair-for-macfarlane-park-florida/",
+      "https://airsupportnow.com/ac-repair-for-westshore-florida/",
+      "https://airsupportnow.com/ac-repair-for-drew-park-florida/",
+      "https://airsupportnow.com/ac-repair-for-central-tampa-florida/",
+      "https://airsupportnow.com/ac-repair-for-channel-district-florida/",
+      "https://airsupportnow.com/ac-repair-for-downtown-tampa-florida/",
       "https://airsupportnow.com/privacy/",
       "https://airsupportnow.com/",
       "https://airsupportnow.com/ac-repair-for-westchase-florida/",
@@ -6186,22 +6023,16 @@
       "https://airsupportnow.com/ac-repair-for-tampa-heights-florida/",
       "https://airsupportnow.com/property-managers-tampa-fl/",
       "https://airsupportnow.com/ac-repair-for-west-tampa-florida/",
-      "https://airsupportnow.com/ac-repair-for-thonotosassa-florida/",
-      "https://airsupportnow.com/duct-replacement-tampa-fl/",
-      "https://airsupportnow.com/duct-repair-tampa-fl/",
-      "https://airsupportnow.com/hvac-installation-tampa-fl/",
-      "https://airsupportnow.com/ac-repair-tampa-fl/",
-      "https://airsupportnow.com/hvac-financing/",
-      "https://airsupportnow.com/ac-repair-cost-tampa/"
+      "https://airsupportnow.com/ac-repair-for-thonotosassa-florida/"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 676,
+      "lcp": 680,
       "cls": 0,
-      "fcp": 284
+      "fcp": 308
     },
     "redesign_blueprint": {
       "url": "https://airsupportnow.com/",
@@ -6219,6 +6050,12 @@
       },
       "site_architecture": {
         "pages_to_keep": [
+          "https://airsupportnow.com/ac-repair-for-macfarlane-park-florida/",
+          "https://airsupportnow.com/ac-repair-for-westshore-florida/",
+          "https://airsupportnow.com/ac-repair-for-drew-park-florida/",
+          "https://airsupportnow.com/ac-repair-for-central-tampa-florida/",
+          "https://airsupportnow.com/ac-repair-for-channel-district-florida/",
+          "https://airsupportnow.com/ac-repair-for-downtown-tampa-florida/",
           "https://airsupportnow.com/privacy/",
           "https://airsupportnow.com/",
           "https://airsupportnow.com/ac-repair-for-westchase-florida/",
@@ -6262,13 +6099,7 @@
           "https://airsupportnow.com/ac-repair-for-tampa-heights-florida/",
           "https://airsupportnow.com/property-managers-tampa-fl/",
           "https://airsupportnow.com/ac-repair-for-west-tampa-florida/",
-          "https://airsupportnow.com/ac-repair-for-thonotosassa-florida/",
-          "https://airsupportnow.com/duct-replacement-tampa-fl/",
-          "https://airsupportnow.com/duct-repair-tampa-fl/",
-          "https://airsupportnow.com/hvac-installation-tampa-fl/",
-          "https://airsupportnow.com/ac-repair-tampa-fl/",
-          "https://airsupportnow.com/hvac-financing/",
-          "https://airsupportnow.com/ac-repair-cost-tampa/"
+          "https://airsupportnow.com/ac-repair-for-thonotosassa-florida/"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -6289,7 +6120,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859484530_eitt7",
+        "finding_id": "hash_10.4_1796953015407_qh5v8",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -6307,7 +6138,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.8_1796859486647_328h4",
+        "finding_id": "hash_10.8_1796953017540_k0co3",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -6325,7 +6156,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796859562752_3p6m5",
+        "finding_id": "hash_1.2_1796953098438_pgbl4",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -6343,7 +6174,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.2_1796859562752_js1t4",
+        "finding_id": "hash_2.2_1796953098438_e5af4",
         "check_id": "2.2",
         "status": "fail",
         "scope": "page",
@@ -6361,7 +6192,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859562752_suutz",
+        "finding_id": "hash_3.2_1796953098438_3xl5i",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6379,7 +6210,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859562752_rok3e",
+        "finding_id": "hash_3.2_1796953098438_8jgbv",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6397,7 +6228,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859562752_fdumn",
+        "finding_id": "hash_4.1_1796953098438_ryp0o",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -6415,7 +6246,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859562752_1ukyg",
+        "finding_id": "hash_5.2_1796953098438_w6cv8",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -6506,7 +6337,7 @@
     },
     "technical_metrics": {
       "lcp": 640,
-      "cls": 0.179379199392148,
+      "cls": 0.17153381901687564,
       "fcp": 640
     },
     "redesign_blueprint": {
@@ -6601,7 +6432,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859568590_ji83u",
+        "finding_id": "hash_10.4_1796953104288_7618e",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -6619,7 +6450,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859597665_844yk",
+        "finding_id": "hash_10.1_1796953133639_e9aku",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -6637,7 +6468,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859597665_h1rs4",
+        "finding_id": "hash_3.2_1796953133639_a6i2y",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6655,7 +6486,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859597665_b576n",
+        "finding_id": "hash_3.2_1796953133639_u1rv1",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6673,7 +6504,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859597665_ds16j",
+        "finding_id": "hash_4.1_1796953133639_4gtp6",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -6691,7 +6522,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859597665_q458c",
+        "finding_id": "hash_5.2_1796953133639_i13m9",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -6774,18 +6605,18 @@
       "https://jacksondentaltampa.com/our-services/implants",
       "https://jacksondentaltampa.com/topic/periodontics",
       "https://jacksondentaltampa.com/topic/restorative-dentistry",
-      "https://jacksondentaltampa.com/topic/invisalign",
       "https://jacksondentaltampa.com/topic/dental-anxiety",
-      "https://jacksondentaltampa.com/our-services/cosmetic-contouring"
+      "https://jacksondentaltampa.com/our-services/cosmetic-contouring",
+      "https://jacksondentaltampa.com/our-services/fillings"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5188,
+      "lcp": 5160,
       "cls": 0.0003291985804451832,
-      "fcp": 796
+      "fcp": 808
     },
     "redesign_blueprint": {
       "url": "https://jacksondentaltampa.com/",
@@ -6850,9 +6681,9 @@
           "https://jacksondentaltampa.com/our-services/implants",
           "https://jacksondentaltampa.com/topic/periodontics",
           "https://jacksondentaltampa.com/topic/restorative-dentistry",
-          "https://jacksondentaltampa.com/topic/invisalign",
           "https://jacksondentaltampa.com/topic/dental-anxiety",
-          "https://jacksondentaltampa.com/our-services/cosmetic-contouring"
+          "https://jacksondentaltampa.com/our-services/cosmetic-contouring",
+          "https://jacksondentaltampa.com/our-services/fillings"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -6879,7 +6710,7 @@
     "priorityScore": 30,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859603246_nsvtt",
+        "finding_id": "hash_10.4_1796953139308_bvfqc",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -6897,7 +6728,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859630124_zm0tc",
+        "finding_id": "hash_10.1_1796953166296_6tcom",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -6915,7 +6746,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859630124_ekhhh",
+        "finding_id": "hash_3.2_1796953166296_1ldvk",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -6933,7 +6764,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859630124_wt5y1",
+        "finding_id": "hash_5.2_1796953166296_8jvtg",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7025,9 +6856,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 1956,
+      "lcp": 1984,
       "cls": 0.08942972690178187,
-      "fcp": 740
+      "fcp": 744
     },
     "redesign_blueprint": {
       "url": "https://southtampadentistry.com/",
@@ -7119,7 +6950,25 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_1.2_1796859645106_k9r2i",
+        "finding_id": "hash_10.4_1796953171851_lisoo",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_1.2_1796953176988_ne1yu",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -7137,7 +6986,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_2.1_1796859645106_gijlg",
+        "finding_id": "hash_2.1_1796953176988_8wiv4",
         "check_id": "2.1",
         "status": "fail",
         "scope": "page",
@@ -7155,25 +7004,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.1_1796859645106_sb3av",
-        "check_id": "3.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Mobile layout broken",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Requires horizontal scroll.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Fix CSS.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796859645106_2xikk",
+        "finding_id": "hash_5.2_1796953176988_k6iql",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7191,7 +7022,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_6.1_1796859645106_i5hz3",
+        "finding_id": "hash_6.1_1796953176988_oesb6",
         "check_id": "6.1",
         "status": "fail",
         "scope": "page",
@@ -7209,7 +7040,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.3_1796859645106_a0n2i",
+        "finding_id": "hash_10.3_1796953176988_7ip5i",
         "check_id": "10.3",
         "status": "fail",
         "scope": "page",
@@ -7243,54 +7074,16 @@
       "email": null
     },
     "site_management_status": "unknown",
-    "total_urls_found": 37,
-    "existing_pages": [
-      "https://northtampafamilydental.com/emergency-dental-care-tampa-fl-quick-relief-and-compassionate-treatment-when-you-need-it-most/",
-      "https://northtampafamilydental.com/emergency-dentist-tampa-fl-your-trusted-partner-for-quick-compassionate-care/",
-      "https://northtampafamilydental.com/emergency-dental-care-tampa-fl-fast-compassionate-treatment-and-preventive-guidance/",
-      "https://northtampafamilydental.com/family-dental-care-north-tampa-florida-gentle-expert-tips-for-your-whole-familys-smile/",
-      "https://northtampafamilydental.com/emergency-dental-services-north-tampa-how-to-get-fast-gentle-care-when-you-need-it-most/",
-      "https://northtampafamilydental.com/cosmetic-dentistry-made-simple-enhancing-your-smile-with-comfort-and-care/",
-      "https://northtampafamilydental.com/affordable-dental-care-north-tampa-fl-quality-compassionate-services-for-families/",
-      "https://northtampafamilydental.com/affordable-clear-aligners-tampa-fl-gentle-expert-options-for-a-confident-smile/",
-      "https://northtampafamilydental.com/wisdom-teeth-removal-in-tampa-fl-what-patients-should-know/",
-      "https://northtampafamilydental.com/affordable-dental-implants-in-tampa-fl-a-patient-friendly-guide/",
-      "https://northtampafamilydental.com/family-dentist-north-tampa-fl-gentle-modern-care-for-your-whole-family/",
-      "https://northtampafamilydental.com/general-dentistry-in-tampa-fl-services-and-choosing-care/",
-      "https://northtampafamilydental.com/",
-      "https://northtampafamilydental.com/careers/",
-      "https://northtampafamilydental.com/services/family-dentistry/",
-      "https://northtampafamilydental.com/services/root-canal-therapy/",
-      "https://northtampafamilydental.com/wisdom-teeth-removal/",
-      "https://northtampafamilydental.com/services/laughing-gas/",
-      "https://northtampafamilydental.com/services/teeth-whitening/",
-      "https://northtampafamilydental.com/services/dentures/",
-      "https://northtampafamilydental.com/services/orthofx-clear-aligners/",
-      "https://northtampafamilydental.com/services/veneers/",
-      "https://northtampafamilydental.com/savings-plan/",
-      "https://northtampafamilydental.com/privacy-policy/",
-      "https://northtampafamilydental.com/services/crowns-bridges/",
-      "https://northtampafamilydental.com/terms-conditions/",
-      "https://northtampafamilydental.com/specials/",
-      "https://northtampafamilydental.com/cherry-finance/",
-      "https://northtampafamilydental.com/sitemap/",
-      "https://northtampafamilydental.com/financing-insurance/",
-      "https://northtampafamilydental.com/blog/",
-      "https://northtampafamilydental.com/services/dental-implants/",
-      "https://northtampafamilydental.com/about-us/",
-      "https://northtampafamilydental.com/meet-our-team/",
-      "https://northtampafamilydental.com/new-patients/",
-      "https://northtampafamilydental.com/services/",
-      "https://northtampafamilydental.com/refer-a-friend/"
-    ],
+    "total_urls_found": 0,
+    "existing_pages": [],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 476,
+      "lcp": 448,
       "cls": 0,
-      "fcp": 476
+      "fcp": 448
     },
     "redesign_blueprint": {
       "url": "https://northtampafamilydental.com/",
@@ -7307,59 +7100,22 @@
         "email": "Add email"
       },
       "site_architecture": {
-        "pages_to_keep": [
-          "https://northtampafamilydental.com/emergency-dental-care-tampa-fl-quick-relief-and-compassionate-treatment-when-you-need-it-most/",
-          "https://northtampafamilydental.com/emergency-dentist-tampa-fl-your-trusted-partner-for-quick-compassionate-care/",
-          "https://northtampafamilydental.com/emergency-dental-care-tampa-fl-fast-compassionate-treatment-and-preventive-guidance/",
-          "https://northtampafamilydental.com/family-dental-care-north-tampa-florida-gentle-expert-tips-for-your-whole-familys-smile/",
-          "https://northtampafamilydental.com/emergency-dental-services-north-tampa-how-to-get-fast-gentle-care-when-you-need-it-most/",
-          "https://northtampafamilydental.com/cosmetic-dentistry-made-simple-enhancing-your-smile-with-comfort-and-care/",
-          "https://northtampafamilydental.com/affordable-dental-care-north-tampa-fl-quality-compassionate-services-for-families/",
-          "https://northtampafamilydental.com/affordable-clear-aligners-tampa-fl-gentle-expert-options-for-a-confident-smile/",
-          "https://northtampafamilydental.com/wisdom-teeth-removal-in-tampa-fl-what-patients-should-know/",
-          "https://northtampafamilydental.com/affordable-dental-implants-in-tampa-fl-a-patient-friendly-guide/",
-          "https://northtampafamilydental.com/family-dentist-north-tampa-fl-gentle-modern-care-for-your-whole-family/",
-          "https://northtampafamilydental.com/general-dentistry-in-tampa-fl-services-and-choosing-care/",
-          "https://northtampafamilydental.com/",
-          "https://northtampafamilydental.com/careers/",
-          "https://northtampafamilydental.com/services/family-dentistry/",
-          "https://northtampafamilydental.com/services/root-canal-therapy/",
-          "https://northtampafamilydental.com/wisdom-teeth-removal/",
-          "https://northtampafamilydental.com/services/laughing-gas/",
-          "https://northtampafamilydental.com/services/teeth-whitening/",
-          "https://northtampafamilydental.com/services/dentures/",
-          "https://northtampafamilydental.com/services/orthofx-clear-aligners/",
-          "https://northtampafamilydental.com/services/veneers/",
-          "https://northtampafamilydental.com/savings-plan/",
-          "https://northtampafamilydental.com/privacy-policy/",
-          "https://northtampafamilydental.com/services/crowns-bridges/",
-          "https://northtampafamilydental.com/terms-conditions/",
-          "https://northtampafamilydental.com/specials/",
-          "https://northtampafamilydental.com/cherry-finance/",
-          "https://northtampafamilydental.com/sitemap/",
-          "https://northtampafamilydental.com/financing-insurance/",
-          "https://northtampafamilydental.com/blog/",
-          "https://northtampafamilydental.com/services/dental-implants/",
-          "https://northtampafamilydental.com/about-us/",
-          "https://northtampafamilydental.com/meet-our-team/",
-          "https://northtampafamilydental.com/new-patients/",
-          "https://northtampafamilydental.com/services/",
-          "https://northtampafamilydental.com/refer-a-friend/"
-        ],
+        "pages_to_keep": [],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
           "Services (Hub Page)"
         ]
       },
       "technical_fixes": [
+        "Add a pricing page.",
         "Add CTA.",
         "Add phone and form.",
-        "Fix CSS.",
         "Add JSON-LD.",
         "Install GA4.",
         "Add tel: link."
       ],
       "conversion_strategy": [
+        "Users leave to find pricing.",
         "Cannot tap to call."
       ]
     }
@@ -7370,7 +7126,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859650312_n9w1n",
+        "finding_id": "hash_10.4_1796953182151_edfn5",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -7388,7 +7144,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859743709_uvz9g",
+        "finding_id": "hash_10.1_1796953275332_kj9ry",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -7406,7 +7162,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859743709_d6pp4",
+        "finding_id": "hash_3.2_1796953275332_6oq08",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7424,7 +7180,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859743709_7e1k8",
+        "finding_id": "hash_3.2_1796953275332_jch73",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7442,7 +7198,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859743709_22mtd",
+        "finding_id": "hash_4.1_1796953275332_kfufg",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -7460,7 +7216,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859743709_tdann",
+        "finding_id": "hash_5.2_1796953275332_kpq5y",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7501,9 +7257,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 19128,
+      "lcp": 19156,
       "cls": 0.0024936947137701943,
-      "fcp": 896
+      "fcp": 900
     },
     "redesign_blueprint": {
       "url": "https://www.ismiletampa.com/",
@@ -7546,7 +7302,7 @@
     "priorityScore": 15,
     "findings": [
       {
-        "finding_id": "hash_10.8_1796859753336_npqqt",
+        "finding_id": "hash_10.8_1796953285074_f4del",
         "check_id": "10.8",
         "status": "fail",
         "scope": "page",
@@ -7564,7 +7320,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859759738_1icpq",
+        "finding_id": "hash_10.1_1796953291519_znliv",
         "check_id": "10.1",
         "status": "fail",
         "scope": "page",
@@ -7582,7 +7338,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859759738_gdf4j",
+        "finding_id": "hash_3.2_1796953291519_70wgs",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7600,7 +7356,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859759738_l2ogd",
+        "finding_id": "hash_3.2_1796953291519_6fbi3",
         "check_id": "3.2",
         "status": "fail",
         "scope": "page",
@@ -7618,7 +7374,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859759738_zqxv6",
+        "finding_id": "hash_5.2_1796953291519_i6ig8",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -7710,9 +7466,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 824,
+      "lcp": 848,
       "cls": 0,
-      "fcp": 824
+      "fcp": 848
     },
     "redesign_blueprint": {
       "url": "https://www.adc-fl.com/dentist-office/tampa-fl-33614",
@@ -7805,304 +7561,7 @@
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.1_1796859771428_tqrwi",
-        "check_id": "10.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No contact form",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Lose after-hours leads.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add form.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796859771428_jj7tn",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796859771428_fyue3",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796859771428_4nz3i",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796859771428_rgrm8",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_6.1_1796859771428_m8sct",
-        "check_id": "6.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No analytics",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Flying blind.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Install GA4.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_10.6_1796859771428_eu6vh",
-        "check_id": "10.6",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Phone hidden",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to find in emergency.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Put in header.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "rgb(1, 1, 1)",
-      "headingFont": "Georgia, serif",
-      "bodyFont": "sans-serif",
-      "logoUrl": "https://www.gentledentistrytampa.com/wp-content/uploads/2026/05/logo-3.webp?v=1785228267",
-      "phone": "(813) 734-7102",
-      "email": null
-    },
-    "site_management_status": "actively_managed",
-    "total_urls_found": 225,
-    "existing_pages": [
-      "https://www.gentledentistrytampa.com/blog/",
-      "https://www.gentledentistrytampa.com/what-is-a-full-mouth-rehabilitation/",
-      "https://www.gentledentistrytampa.com/why-does-my-child-need-fluoride/",
-      "https://www.gentledentistrytampa.com/what-are-my-teeth-replacement-options/",
-      "https://www.gentledentistrytampa.com/are-dentures-right-for-me/",
-      "https://www.gentledentistrytampa.com/dentistry-services-near-me-carrollwood-fl/",
-      "https://www.gentledentistrytampa.com/looking-for-botox-in-tampa/",
-      "https://www.gentledentistrytampa.com/which-is-better-dentures-or-dental-implants-tampa-fl/",
-      "https://www.gentledentistrytampa.com/dental-savings-plan-florida/",
-      "https://www.gentledentistrytampa.com/are-implants-or-dentures-better/",
-      "https://www.gentledentistrytampa.com/dental-implants-versus-dentures-tampa-fl/",
-      "https://www.gentledentistrytampa.com/quality-dental-implants-tampa-fl/",
-      "https://www.gentledentistrytampa.com/how-do-most-new-patients-find-us/",
-      "https://www.gentledentistrytampa.com/why-is-flossing-just-as-important-as-brushing/",
-      "https://www.gentledentistrytampa.com/straight-teeth-without-braces/",
-      "https://www.gentledentistrytampa.com/tooth-replacement-what-is-my-best-option/",
-      "https://www.gentledentistrytampa.com/why-do-i-need-a-crown/",
-      "https://www.gentledentistrytampa.com/why-do-we-place-tooth-colored-fillings/",
-      "https://www.gentledentistrytampa.com/how-to-get-straighter-teeth-without-unsightly-braces/",
-      "https://www.gentledentistrytampa.com/what-should-you-do-about-a-cracked-tooth/",
-      "https://www.gentledentistrytampa.com/how-can-you-get-a-whiter-brighter-smile/",
-      "https://www.gentledentistrytampa.com/dentures-whats-right-for-you/",
-      "https://www.gentledentistrytampa.com/how-can-we-make-dentistry-affordable-for-our-patients-and-what-is-our-dental-avings-plan/",
-      "https://www.gentledentistrytampa.com/is-age-a-factor-for-dental-implants/",
-      "https://www.gentledentistrytampa.com/what-are-veneers-and-what-are-the-options/",
-      "https://www.gentledentistrytampa.com/why-is-prevention-so-important-in-oral-health/",
-      "https://www.gentledentistrytampa.com/what-types-of-facial-cosmetic-procedures-are-offered-at-gentle-dentistry/",
-      "https://www.gentledentistrytampa.com/how-to-clean-your-dentures/",
-      "https://www.gentledentistrytampa.com/3-types-of-dentistry-we-specialize-in/",
-      "https://www.gentledentistrytampa.com/how-to-speed-up-your-tooth-extraction-recovery/",
-      "https://www.gentledentistrytampa.com/how-to-tell-if-veneers-are-a-good-option-for-me/",
-      "https://www.gentledentistrytampa.com/3-healthy-snacks-that-are-easy-on-your-dentures/",
-      "https://www.gentledentistrytampa.com/who-is-a-good-candidate-for-dental-implants/",
-      "https://www.gentledentistrytampa.com/tooth-loss-from-a-cavity/",
-      "https://www.gentledentistrytampa.com/is-organic-toothpaste-better-for-you/",
-      "https://www.gentledentistrytampa.com/our-hygienist-alexis-gives-some-home-oral-health-care-tips/",
-      "https://www.gentledentistrytampa.com/what-is-included-in-a-comprehensive-dental-exam/",
-      "https://www.gentledentistrytampa.com/how-is-your-oral-health-linked-to-your-systemic-health/",
-      "https://www.gentledentistrytampa.com/why-do-we-call-ourselves-gentle-dentistry/",
-      "https://www.gentledentistrytampa.com/what-advanced-technologies-do-we-use-in-our-office-and-how-do-they-benefit-our-patients/",
-      "https://www.gentledentistrytampa.com/what-is-bonding-and-how-can-it-improve-your-teeth/",
-      "https://www.gentledentistrytampa.com/is-age-a-contraindication-for-dental-implants/",
-      "https://www.gentledentistrytampa.com/making-dentistry-affordableask-about-our-new-dental-savings-plan/",
-      "https://www.gentledentistrytampa.com/ever-wonder-what-your-denture-options-are/",
-      "https://www.gentledentistrytampa.com/want-a-whiter-brighter-smile/",
-      "https://www.gentledentistrytampa.com/why-dr-a-loves-what-she-does/",
-      "https://www.gentledentistrytampa.com/have-you-wondered-would-a-new-smile-make-a-difference/",
-      "https://www.gentledentistrytampa.com/straight-talk-about-crooked-teeth/",
-      "https://www.gentledentistrytampa.com/esthetic-services-in-the-dental-practice/",
-      "https://www.gentledentistrytampa.com/facts-about-tooth-colored-fillings/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 9999,
-      "cls": 0,
-      "fcp": 9999
-    },
-    "redesign_blueprint": {
-      "url": "https://www.gentledentistrytampa.com/",
-      "title": "Dentist Tampa FL - Whole-Health Dental Care | Gentle Dentistry",
-      "priority_score": 0,
-      "brand_assets": {
-        "logo": "https://www.gentledentistrytampa.com/wp-content/uploads/2026/05/logo-3.webp?v=1785228267",
-        "fonts": [
-          "Georgia, serif",
-          "sans-serif"
-        ],
-        "primary_color": "rgb(1, 1, 1)",
-        "phone": "(813) 734-7102",
-        "email": "Add email"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://www.gentledentistrytampa.com/blog/",
-          "https://www.gentledentistrytampa.com/what-is-a-full-mouth-rehabilitation/",
-          "https://www.gentledentistrytampa.com/why-does-my-child-need-fluoride/",
-          "https://www.gentledentistrytampa.com/what-are-my-teeth-replacement-options/",
-          "https://www.gentledentistrytampa.com/are-dentures-right-for-me/",
-          "https://www.gentledentistrytampa.com/dentistry-services-near-me-carrollwood-fl/",
-          "https://www.gentledentistrytampa.com/looking-for-botox-in-tampa/",
-          "https://www.gentledentistrytampa.com/which-is-better-dentures-or-dental-implants-tampa-fl/",
-          "https://www.gentledentistrytampa.com/dental-savings-plan-florida/",
-          "https://www.gentledentistrytampa.com/are-implants-or-dentures-better/",
-          "https://www.gentledentistrytampa.com/dental-implants-versus-dentures-tampa-fl/",
-          "https://www.gentledentistrytampa.com/quality-dental-implants-tampa-fl/",
-          "https://www.gentledentistrytampa.com/how-do-most-new-patients-find-us/",
-          "https://www.gentledentistrytampa.com/why-is-flossing-just-as-important-as-brushing/",
-          "https://www.gentledentistrytampa.com/straight-teeth-without-braces/",
-          "https://www.gentledentistrytampa.com/tooth-replacement-what-is-my-best-option/",
-          "https://www.gentledentistrytampa.com/why-do-i-need-a-crown/",
-          "https://www.gentledentistrytampa.com/why-do-we-place-tooth-colored-fillings/",
-          "https://www.gentledentistrytampa.com/how-to-get-straighter-teeth-without-unsightly-braces/",
-          "https://www.gentledentistrytampa.com/what-should-you-do-about-a-cracked-tooth/",
-          "https://www.gentledentistrytampa.com/how-can-you-get-a-whiter-brighter-smile/",
-          "https://www.gentledentistrytampa.com/dentures-whats-right-for-you/",
-          "https://www.gentledentistrytampa.com/how-can-we-make-dentistry-affordable-for-our-patients-and-what-is-our-dental-avings-plan/",
-          "https://www.gentledentistrytampa.com/is-age-a-factor-for-dental-implants/",
-          "https://www.gentledentistrytampa.com/what-are-veneers-and-what-are-the-options/",
-          "https://www.gentledentistrytampa.com/why-is-prevention-so-important-in-oral-health/",
-          "https://www.gentledentistrytampa.com/what-types-of-facial-cosmetic-procedures-are-offered-at-gentle-dentistry/",
-          "https://www.gentledentistrytampa.com/how-to-clean-your-dentures/",
-          "https://www.gentledentistrytampa.com/3-types-of-dentistry-we-specialize-in/",
-          "https://www.gentledentistrytampa.com/how-to-speed-up-your-tooth-extraction-recovery/",
-          "https://www.gentledentistrytampa.com/how-to-tell-if-veneers-are-a-good-option-for-me/",
-          "https://www.gentledentistrytampa.com/3-healthy-snacks-that-are-easy-on-your-dentures/",
-          "https://www.gentledentistrytampa.com/who-is-a-good-candidate-for-dental-implants/",
-          "https://www.gentledentistrytampa.com/tooth-loss-from-a-cavity/",
-          "https://www.gentledentistrytampa.com/is-organic-toothpaste-better-for-you/",
-          "https://www.gentledentistrytampa.com/our-hygienist-alexis-gives-some-home-oral-health-care-tips/",
-          "https://www.gentledentistrytampa.com/what-is-included-in-a-comprehensive-dental-exam/",
-          "https://www.gentledentistrytampa.com/how-is-your-oral-health-linked-to-your-systemic-health/",
-          "https://www.gentledentistrytampa.com/why-do-we-call-ourselves-gentle-dentistry/",
-          "https://www.gentledentistrytampa.com/what-advanced-technologies-do-we-use-in-our-office-and-how-do-they-benefit-our-patients/",
-          "https://www.gentledentistrytampa.com/what-is-bonding-and-how-can-it-improve-your-teeth/",
-          "https://www.gentledentistrytampa.com/is-age-a-contraindication-for-dental-implants/",
-          "https://www.gentledentistrytampa.com/making-dentistry-affordableask-about-our-new-dental-savings-plan/",
-          "https://www.gentledentistrytampa.com/ever-wonder-what-your-denture-options-are/",
-          "https://www.gentledentistrytampa.com/want-a-whiter-brighter-smile/",
-          "https://www.gentledentistrytampa.com/why-dr-a-loves-what-she-does/",
-          "https://www.gentledentistrytampa.com/have-you-wondered-would-a-new-smile-make-a-difference/",
-          "https://www.gentledentistrytampa.com/straight-talk-about-crooked-teeth/",
-          "https://www.gentledentistrytampa.com/esthetic-services-in-the-dental-practice/",
-          "https://www.gentledentistrytampa.com/facts-about-tooth-colored-fillings/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Add form.",
-        "Increase padding.",
-        "Increase to 16px.",
-        "Optimize assets.",
-        "Add JSON-LD.",
-        "Install GA4.",
-        "Put in header."
-      ],
-      "conversion_strategy": [
-        "Lose after-hours leads.",
-        "Hard to find in emergency."
-      ]
-    }
-  },
-  {
-    "url": "https://mytampadentistry.com/",
-    "title": "Dentist in Tampa, Florida | Tampa Dentistry",
-    "priorityScore": 15,
-    "findings": [
-      {
-        "finding_id": "hash_10.4_1796859777006_37vky",
+        "finding_id": "hash_10.4_1796953296880_whhuc",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -8120,43 +7579,43 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.1_1796859803927_pylah",
-        "check_id": "10.1",
+        "finding_id": "hash_1.2_1796953300916_v65dm",
+        "check_id": "1.2",
         "status": "fail",
         "scope": "page",
         "url": "",
         "page_role": "homepage",
-        "observation": "No contact form",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "A",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Lose after-hours leads.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add form.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796859803927_6e96h",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
+        "observation": "No primary CTA",
         "test_method": "Playwright 390x844",
         "evidence_grade": "B",
         "fix_category": "maintenance",
         "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
+        "customer_impact": "Users do not know what to click.",
         "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
+        "recommended_fix": "Add CTA.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_4.1_1796859803927_epgev",
+        "finding_id": "hash_2.1_1796953300916_3hobq",
+        "check_id": "2.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No contact method",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "No way to contact you.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add phone and form.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796953300916_3ps7b",
         "check_id": "4.1",
         "status": "fail",
         "scope": "page",
@@ -8174,7 +7633,202 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_5.2_1796859803927_a3u17",
+        "finding_id": "hash_5.2_1796953300916_c9aor",
+        "check_id": "5.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No schema",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "C",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Search engines struggle.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add JSON-LD.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_6.1_1796953300916_xm10i",
+        "check_id": "6.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No analytics",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Flying blind.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Install GA4.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.3_1796953300916_12l55",
+        "check_id": "10.3",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No click-to-call",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Cannot tap to call.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add tel: link.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      }
+    ],
+    "status": "scored",
+    "crawl_diagnostics": {
+      "http_status": 200,
+      "waf_blocked": false,
+      "ssl_error": false,
+      "dead_site": false
+    },
+    "brand_data": {
+      "primaryColor": "transparent",
+      "headingFont": "\"Times New Roman\"",
+      "bodyFont": "\"Times New Roman\"",
+      "logoUrl": null,
+      "phone": null,
+      "email": null
+    },
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
+    "semantic_scores": {
+      "clarity_score": null,
+      "trust_signals": null
+    },
+    "technical_metrics": {
+      "lcp": 276,
+      "cls": 0.11355254996345716,
+      "fcp": 252
+    },
+    "redesign_blueprint": {
+      "url": "https://www.gentledentistrytampa.com/",
+      "title": "Dentist Tampa FL - Whole-Health Dental Care | Gentle Dentistry",
+      "priority_score": 0,
+      "brand_assets": {
+        "logo": "Extract from site",
+        "fonts": [
+          "\"Times New Roman\"",
+          "\"Times New Roman\""
+        ],
+        "primary_color": "transparent",
+        "phone": "Add phone",
+        "email": "Add email"
+      },
+      "site_architecture": {
+        "pages_to_keep": [],
+        "new_pages_to_add": [
+          "Contact (Dedicated Page)",
+          "Services (Hub Page)"
+        ]
+      },
+      "technical_fixes": [
+        "Add a pricing page.",
+        "Add CTA.",
+        "Add phone and form.",
+        "Optimize assets.",
+        "Add JSON-LD.",
+        "Install GA4.",
+        "Add tel: link."
+      ],
+      "conversion_strategy": [
+        "Users leave to find pricing.",
+        "Cannot tap to call."
+      ]
+    }
+  },
+  {
+    "url": "https://mytampadentistry.com/",
+    "title": "Dentist in Tampa, Florida | Tampa Dentistry",
+    "priorityScore": 15,
+    "findings": [
+      {
+        "finding_id": "hash_10.4_1796953305882_br6tq",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.1_1796953332896_lrfl4",
+        "check_id": "10.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No contact form",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Lose after-hours leads.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add form.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796953332896_rgwsq",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small tap targets",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Hard to tap.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase padding.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796953332896_sj952",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796953332896_3ybq9",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -8208,7 +7862,7 @@
       "email": null
     },
     "site_management_status": "actively_managed",
-    "total_urls_found": 53,
+    "total_urls_found": 52,
     "existing_pages": [
       "https://mytampadentistry.com/make-appointment",
       "https://mytampadentistry.com/search",
@@ -8240,7 +7894,6 @@
       "https://mytampadentistry.com/our-services/crowns",
       "https://mytampadentistry.com/topic/periodontics",
       "https://mytampadentistry.com/topic/restorative-dentistry",
-      "https://mytampadentistry.com/topic/invisalign",
       "https://mytampadentistry.com/topic/dental-anxiety",
       "https://mytampadentistry.com/our-services/fillings",
       "https://mytampadentistry.com/our-services/teeth-whitening",
@@ -8259,16 +7912,17 @@
       "https://mytampadentistry.com/our-services",
       "https://mytampadentistry.com/meet-our-team",
       "https://mytampadentistry.com/what-to-expect",
-      "https://mytampadentistry.com/topic/emergency-dentistry"
+      "https://mytampadentistry.com/topic/emergency-dentistry",
+      "https://mytampadentistry.com/hipaa-notice-of-privacy-practices"
     ],
     "semantic_scores": {
       "clarity_score": null,
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 2068,
+      "lcp": 2092,
       "cls": 0.10065815756458059,
-      "fcp": 720
+      "fcp": 724
     },
     "redesign_blueprint": {
       "url": "https://mytampadentistry.com/",
@@ -8316,7 +7970,6 @@
           "https://mytampadentistry.com/our-services/crowns",
           "https://mytampadentistry.com/topic/periodontics",
           "https://mytampadentistry.com/topic/restorative-dentistry",
-          "https://mytampadentistry.com/topic/invisalign",
           "https://mytampadentistry.com/topic/dental-anxiety",
           "https://mytampadentistry.com/our-services/fillings",
           "https://mytampadentistry.com/our-services/teeth-whitening",
@@ -8335,7 +7988,8 @@
           "https://mytampadentistry.com/our-services",
           "https://mytampadentistry.com/meet-our-team",
           "https://mytampadentistry.com/what-to-expect",
-          "https://mytampadentistry.com/topic/emergency-dentistry"
+          "https://mytampadentistry.com/topic/emergency-dentistry",
+          "https://mytampadentistry.com/hipaa-notice-of-privacy-practices"
         ],
         "new_pages_to_add": [
           "Contact (Dedicated Page)",
@@ -8358,224 +8012,10 @@
   {
     "url": "https://www.dentalofficeoftampa.com/",
     "title": "Dentist in Tampa, FL | Dental Office of Tampa",
-    "priorityScore": 60,
-    "findings": [
-      {
-        "finding_id": "hash_3.2_1796859834189_ipu1w",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small tap targets",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_3.2_1796859834189_4so2r",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796859834189_bkk73",
-        "check_id": "5.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "No schema",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "C",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Search engines struggle.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Add JSON-LD.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      }
-    ],
-    "status": "scored",
-    "crawl_diagnostics": {
-      "http_status": 200,
-      "waf_blocked": false,
-      "ssl_error": false,
-      "dead_site": false
-    },
-    "brand_data": {
-      "primaryColor": "transparent",
-      "headingFont": "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-      "bodyFont": "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-      "logoUrl": "https://www.dentalofficeoftampa.com/images/2025/06/Artboard-2-960.webp",
-      "phone": "(813) 450-1212",
-      "email": "info@dentalofficeoftampa.com"
-    },
-    "site_management_status": "unknown",
-    "total_urls_found": 48,
-    "existing_pages": [
-      "https://www.dentalofficeoftampa.com/",
-      "https://www.dentalofficeoftampa.com/7-oral-hygiene-mistakes-youre-probably-making-and-how-to-fix-them/",
-      "https://www.dentalofficeoftampa.com/accessibility/",
-      "https://www.dentalofficeoftampa.com/achieving-a-brighter-smile-with-professional-teeth-whitening/",
-      "https://www.dentalofficeoftampa.com/appointment-form/",
-      "https://www.dentalofficeoftampa.com/cherry-payment-plans/",
-      "https://www.dentalofficeoftampa.com/clear-mouth-braces-tampa/",
-      "https://www.dentalofficeoftampa.com/dental-bridges-tampa/",
-      "https://www.dentalofficeoftampa.com/dental-cap-crown-tampa/",
-      "https://www.dentalofficeoftampa.com/dental-cleanings-how-often/",
-      "https://www.dentalofficeoftampa.com/dental-clinics-in-tampa-fl-root-canal/",
-      "https://www.dentalofficeoftampa.com/dental-crowns-restoring-function-and-aesthetics/",
-      "https://www.dentalofficeoftampa.com/dental-implant-tampa/",
-      "https://www.dentalofficeoftampa.com/dental-implants-in-tampa-costs-benefits/",
-      "https://www.dentalofficeoftampa.com/dental-technology-in-tampa-families/",
-      "https://www.dentalofficeoftampa.com/dental-tooth-sealant-tampa/",
-      "https://www.dentalofficeoftampa.com/dentist-dental-implants-in-florida/",
-      "https://www.dentalofficeoftampa.com/dentist-filling-tampa/",
-      "https://www.dentalofficeoftampa.com/dentist-near-me-accept-insurance/",
-      "https://www.dentalofficeoftampa.com/dentist-near-me-tampa-patients/",
-      "https://www.dentalofficeoftampa.com/family-dentist-in-florida-new-patients/",
-      "https://www.dentalofficeoftampa.com/faqs/",
-      "https://www.dentalofficeoftampa.com/first-visit-dentist-in-tampa-fl/",
-      "https://www.dentalofficeoftampa.com/first-visit-to-a-dental-office-in-tampa-what-you-need-to-know/",
-      "https://www.dentalofficeoftampa.com/first-visit/",
-      "https://www.dentalofficeoftampa.com/how-dental-sealants-protect-your-teeth/",
-      "https://www.dentalofficeoftampa.com/how-find-family-dentist-in-tampa/",
-      "https://www.dentalofficeoftampa.com/insurance-information/",
-      "https://www.dentalofficeoftampa.com/invisalign-in-tampa-cost-time-expect/",
-      "https://www.dentalofficeoftampa.com/invisalign-vs-braces-faster-tampa-patients/",
-      "https://www.dentalofficeoftampa.com/news/",
-      "https://www.dentalofficeoftampa.com/our-office/",
-      "https://www.dentalofficeoftampa.com/patient-forms/",
-      "https://www.dentalofficeoftampa.com/privacy-policy/",
-      "https://www.dentalofficeoftampa.com/refer-a-friend/",
-      "https://www.dentalofficeoftampa.com/tampa-dentist-nervous-patients/",
-      "https://www.dentalofficeoftampa.com/tampa-dentists-accepting-new-patients/",
-      "https://www.dentalofficeoftampa.com/tampa-fl/",
-      "https://www.dentalofficeoftampa.com/tampa-invisalign-everything-you-need/",
-      "https://www.dentalofficeoftampa.com/the-benefits-of-invisalign-for-adults-and-teens/",
-      "https://www.dentalofficeoftampa.com/the-importance-of-regular-dental-check-ups-in-tampa/",
-      "https://www.dentalofficeoftampa.com/understanding-dental-fillings-materials-and-procedures/",
-      "https://www.dentalofficeoftampa.com/understanding-dental-insurance-maximizing-your-benefits-at-dental-office-of-tampa/",
-      "https://www.dentalofficeoftampa.com/what-dentist-in-tampa-dental-implants/",
-      "https://www.dentalofficeoftampa.com/what-happens-during-a-routine-dental-checkup/",
-      "https://www.dentalofficeoftampa.com/what-happens-during-routine-dental-check-up/",
-      "https://www.dentalofficeoftampa.com/where-professional-teeth-whitening-near-me/",
-      "https://www.dentalofficeoftampa.com/which-tampa-dentists-invisalign/"
-    ],
-    "semantic_scores": {
-      "clarity_score": null,
-      "trust_signals": null
-    },
-    "technical_metrics": {
-      "lcp": 1620,
-      "cls": 0.009344596240667757,
-      "fcp": 916
-    },
-    "redesign_blueprint": {
-      "url": "https://www.dentalofficeoftampa.com/",
-      "title": "Dentist in Tampa, FL | Dental Office of Tampa",
-      "priority_score": 60,
-      "brand_assets": {
-        "logo": "https://www.dentalofficeoftampa.com/images/2025/06/Artboard-2-960.webp",
-        "fonts": [
-          "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-          "\"Open Sans Variable\", \"Open Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
-        ],
-        "primary_color": "transparent",
-        "phone": "(813) 450-1212",
-        "email": "info@dentalofficeoftampa.com"
-      },
-      "site_architecture": {
-        "pages_to_keep": [
-          "https://www.dentalofficeoftampa.com/",
-          "https://www.dentalofficeoftampa.com/7-oral-hygiene-mistakes-youre-probably-making-and-how-to-fix-them/",
-          "https://www.dentalofficeoftampa.com/accessibility/",
-          "https://www.dentalofficeoftampa.com/achieving-a-brighter-smile-with-professional-teeth-whitening/",
-          "https://www.dentalofficeoftampa.com/appointment-form/",
-          "https://www.dentalofficeoftampa.com/cherry-payment-plans/",
-          "https://www.dentalofficeoftampa.com/clear-mouth-braces-tampa/",
-          "https://www.dentalofficeoftampa.com/dental-bridges-tampa/",
-          "https://www.dentalofficeoftampa.com/dental-cap-crown-tampa/",
-          "https://www.dentalofficeoftampa.com/dental-cleanings-how-often/",
-          "https://www.dentalofficeoftampa.com/dental-clinics-in-tampa-fl-root-canal/",
-          "https://www.dentalofficeoftampa.com/dental-crowns-restoring-function-and-aesthetics/",
-          "https://www.dentalofficeoftampa.com/dental-implant-tampa/",
-          "https://www.dentalofficeoftampa.com/dental-implants-in-tampa-costs-benefits/",
-          "https://www.dentalofficeoftampa.com/dental-technology-in-tampa-families/",
-          "https://www.dentalofficeoftampa.com/dental-tooth-sealant-tampa/",
-          "https://www.dentalofficeoftampa.com/dentist-dental-implants-in-florida/",
-          "https://www.dentalofficeoftampa.com/dentist-filling-tampa/",
-          "https://www.dentalofficeoftampa.com/dentist-near-me-accept-insurance/",
-          "https://www.dentalofficeoftampa.com/dentist-near-me-tampa-patients/",
-          "https://www.dentalofficeoftampa.com/family-dentist-in-florida-new-patients/",
-          "https://www.dentalofficeoftampa.com/faqs/",
-          "https://www.dentalofficeoftampa.com/first-visit-dentist-in-tampa-fl/",
-          "https://www.dentalofficeoftampa.com/first-visit-to-a-dental-office-in-tampa-what-you-need-to-know/",
-          "https://www.dentalofficeoftampa.com/first-visit/",
-          "https://www.dentalofficeoftampa.com/how-dental-sealants-protect-your-teeth/",
-          "https://www.dentalofficeoftampa.com/how-find-family-dentist-in-tampa/",
-          "https://www.dentalofficeoftampa.com/insurance-information/",
-          "https://www.dentalofficeoftampa.com/invisalign-in-tampa-cost-time-expect/",
-          "https://www.dentalofficeoftampa.com/invisalign-vs-braces-faster-tampa-patients/",
-          "https://www.dentalofficeoftampa.com/news/",
-          "https://www.dentalofficeoftampa.com/our-office/",
-          "https://www.dentalofficeoftampa.com/patient-forms/",
-          "https://www.dentalofficeoftampa.com/privacy-policy/",
-          "https://www.dentalofficeoftampa.com/refer-a-friend/",
-          "https://www.dentalofficeoftampa.com/tampa-dentist-nervous-patients/",
-          "https://www.dentalofficeoftampa.com/tampa-dentists-accepting-new-patients/",
-          "https://www.dentalofficeoftampa.com/tampa-fl/",
-          "https://www.dentalofficeoftampa.com/tampa-invisalign-everything-you-need/",
-          "https://www.dentalofficeoftampa.com/the-benefits-of-invisalign-for-adults-and-teens/",
-          "https://www.dentalofficeoftampa.com/the-importance-of-regular-dental-check-ups-in-tampa/",
-          "https://www.dentalofficeoftampa.com/understanding-dental-fillings-materials-and-procedures/",
-          "https://www.dentalofficeoftampa.com/understanding-dental-insurance-maximizing-your-benefits-at-dental-office-of-tampa/",
-          "https://www.dentalofficeoftampa.com/what-dentist-in-tampa-dental-implants/",
-          "https://www.dentalofficeoftampa.com/what-happens-during-a-routine-dental-checkup/",
-          "https://www.dentalofficeoftampa.com/what-happens-during-routine-dental-check-up/",
-          "https://www.dentalofficeoftampa.com/where-professional-teeth-whitening-near-me/",
-          "https://www.dentalofficeoftampa.com/which-tampa-dentists-invisalign/"
-        ],
-        "new_pages_to_add": [
-          "Contact (Dedicated Page)",
-          "Services (Hub Page)"
-        ]
-      },
-      "technical_fixes": [
-        "Increase padding.",
-        "Increase to 16px.",
-        "Add JSON-LD."
-      ],
-      "conversion_strategy": []
-    }
-  },
-  {
-    "url": "https://www.opencare.com/dentists/tampa-fl/",
-    "title": "20 Best Dentists Near Me in Tampa, FL | Opencare.com",
     "priorityScore": 0,
     "findings": [
       {
-        "finding_id": "hash_10.4_1796859840002_2b4ol",
+        "finding_id": "hash_10.4_1796953338077_zp2xo",
         "check_id": "10.4",
         "status": "fail",
         "scope": "page",
@@ -8593,7 +8033,7 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_1.2_1796859902027_t2xtg",
+        "finding_id": "hash_1.2_1796953342594_pw7mb",
         "check_id": "1.2",
         "status": "fail",
         "scope": "page",
@@ -8611,61 +8051,25 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859902027_6g6us",
-        "check_id": "3.2",
+        "finding_id": "hash_2.1_1796953342594_qwsap",
+        "check_id": "2.1",
         "status": "fail",
         "scope": "page",
         "url": "",
         "page_role": "homepage",
-        "observation": "Small tap targets",
+        "observation": "No contact method",
         "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
+        "evidence_grade": "A",
         "fix_category": "maintenance",
         "effort_hours": 1,
-        "customer_impact": "Hard to tap.",
+        "customer_impact": "No way to contact you.",
         "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase padding.",
+        "recommended_fix": "Add phone and form.",
         "verification_method": "Re-run audit",
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_3.2_1796859902027_zlwn8",
-        "check_id": "3.2",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Small fonts",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Unreadable on phone.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Increase to 16px.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_4.1_1796859902027_fqp3i",
-        "check_id": "4.1",
-        "status": "fail",
-        "scope": "page",
-        "url": "",
-        "page_role": "homepage",
-        "observation": "Slow performance",
-        "test_method": "Playwright 390x844",
-        "evidence_grade": "B",
-        "fix_category": "maintenance",
-        "effort_hours": 1,
-        "customer_impact": "Users leave.",
-        "blocked_action": "User cannot convert",
-        "recommended_fix": "Optimize assets.",
-        "verification_method": "Re-run audit",
-        "financial_tier": "none"
-      },
-      {
-        "finding_id": "hash_5.2_1796859902027_w5avy",
+        "finding_id": "hash_5.2_1796953342594_um2qb",
         "check_id": "5.2",
         "status": "fail",
         "scope": "page",
@@ -8683,7 +8087,219 @@
         "financial_tier": "none"
       },
       {
-        "finding_id": "hash_10.3_1796859902027_wqh7a",
+        "finding_id": "hash_6.1_1796953342594_7fg3e",
+        "check_id": "6.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No analytics",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Flying blind.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Install GA4.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.3_1796953342594_bn19v",
+        "check_id": "10.3",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No click-to-call",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "A",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Cannot tap to call.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add tel: link.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      }
+    ],
+    "status": "scored",
+    "crawl_diagnostics": {
+      "http_status": 200,
+      "waf_blocked": false,
+      "ssl_error": false,
+      "dead_site": false
+    },
+    "brand_data": {
+      "primaryColor": "transparent",
+      "headingFont": "\"Times New Roman\"",
+      "bodyFont": "\"Times New Roman\"",
+      "logoUrl": null,
+      "phone": null,
+      "email": null
+    },
+    "site_management_status": "unknown",
+    "total_urls_found": 0,
+    "existing_pages": [],
+    "semantic_scores": {
+      "clarity_score": null,
+      "trust_signals": null
+    },
+    "technical_metrics": {
+      "lcp": 236,
+      "cls": 0,
+      "fcp": 236
+    },
+    "redesign_blueprint": {
+      "url": "https://www.dentalofficeoftampa.com/",
+      "title": "Dentist in Tampa, FL | Dental Office of Tampa",
+      "priority_score": 0,
+      "brand_assets": {
+        "logo": "Extract from site",
+        "fonts": [
+          "\"Times New Roman\"",
+          "\"Times New Roman\""
+        ],
+        "primary_color": "transparent",
+        "phone": "Add phone",
+        "email": "Add email"
+      },
+      "site_architecture": {
+        "pages_to_keep": [],
+        "new_pages_to_add": [
+          "Contact (Dedicated Page)",
+          "Services (Hub Page)"
+        ]
+      },
+      "technical_fixes": [
+        "Add a pricing page.",
+        "Add CTA.",
+        "Add phone and form.",
+        "Add JSON-LD.",
+        "Install GA4.",
+        "Add tel: link."
+      ],
+      "conversion_strategy": [
+        "Users leave to find pricing.",
+        "Cannot tap to call."
+      ]
+    }
+  },
+  {
+    "url": "https://www.opencare.com/dentists/tampa-fl/",
+    "title": "20 Best Dentists Near Me in Tampa, FL | Opencare.com",
+    "priorityScore": 0,
+    "findings": [
+      {
+        "finding_id": "hash_10.4_1796953347332_ihzgg",
+        "check_id": "10.4",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No cost page",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave to find pricing.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add a pricing page.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_1.2_1796953409849_ee29l",
+        "check_id": "1.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No primary CTA",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users do not know what to click.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add CTA.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796953409849_9pm0k",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small tap targets",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Hard to tap.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase padding.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_3.2_1796953409849_9y7wp",
+        "check_id": "3.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Small fonts",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Unreadable on phone.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Increase to 16px.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_4.1_1796953409849_13lbo",
+        "check_id": "4.1",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "Slow performance",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "B",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Users leave.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Optimize assets.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_5.2_1796953409849_14ozj",
+        "check_id": "5.2",
+        "status": "fail",
+        "scope": "page",
+        "url": "",
+        "page_role": "homepage",
+        "observation": "No schema",
+        "test_method": "Playwright 390x844",
+        "evidence_grade": "C",
+        "fix_category": "maintenance",
+        "effort_hours": 1,
+        "customer_impact": "Search engines struggle.",
+        "blocked_action": "User cannot convert",
+        "recommended_fix": "Add JSON-LD.",
+        "verification_method": "Re-run audit",
+        "financial_tier": "none"
+      },
+      {
+        "finding_id": "hash_10.3_1796953409849_cb793",
         "check_id": "10.3",
         "status": "fail",
         "scope": "page",
@@ -8724,9 +8340,9 @@
       "trust_signals": null
     },
     "technical_metrics": {
-      "lcp": 5620,
+      "lcp": 5628,
       "cls": 0.12022354666412827,
-      "fcp": 5552
+      "fcp": 5576
     },
     "redesign_blueprint": {
       "url": "https://www.opencare.com/dentists/tampa-fl/",
