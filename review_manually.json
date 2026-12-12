@@ -1,37 +1,13 @@
 [
   {
-    "url": "https://www.rescueroofingoftampa.com/",
-    "title": "Roofing Company in Tampa, FL | Trusted 24/7 | Rescue Roofing",
-    "reason": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
-    "action": "Manual check needed"
-  },
-  {
-    "url": "https://westroofingfl.com/",
-    "title": "Professional Roofing Services in Tampa, FL | West Florida",
-    "reason": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
-    "action": "Manual check needed"
-  },
-  {
-    "url": "https://steadfastroofingfl.com/blog/top-5-best-rated-roofers-in-tampa-fl/",
-    "title": "5 Best-Rated Roofers In Tampa, FL: 2026 Comparison",
+    "url": "https://www.airmasters.net/",
+    "title": "AC Services in Tampa | 24/7 HVAC Repairs | Air Masters of Tampa Bay",
     "reason": "Site Down (HTTP 403)",
     "action": "Investigate if business is active"
   },
   {
-    "url": "https://flsroof.com/residential-roofing/tampa-fl/",
-    "title": "The Best Tampa Roofing Company",
-    "reason": "Site Down (HTTP 403)",
-    "action": "Investigate if business is active"
-  },
-  {
-    "url": "https://steadfastroofingfl.com/roofing/tampa/",
-    "title": "Roofing Company In Tampa FL | Repair & Replacement",
-    "reason": "Site Down (HTTP 403)",
-    "action": "Investigate if business is active"
-  },
-  {
-    "url": "https://janneyroofing.com/tampa/roofing-company/",
-    "title": "Your Home Deserves Protection – Tampa, FL Roofing Company, Trusted Local Roofers, and Reliable Residential Roof Replacement Contractor for Roof Repair & Quality Roofing Contractor Solutions",
+    "url": "https://www.consumeraffairs.com/homeowners/hvac-companies-tampa.html",
+    "title": "14 Best HVAC Companies in Tampa, FL of 2026",
     "reason": "Site Down (HTTP 403)",
     "action": "Investigate if business is active"
   },
@@ -42,15 +18,15 @@
     "action": "Investigate if business is active"
   },
   {
-    "url": "https://3hac.com/",
-    "title": "Honest & Reliable HVAC Services in Tampa Bay | 3H AC",
-    "reason": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
-    "action": "Manual check needed"
+    "url": "https://www.delair.com/tampa/",
+    "title": "Tampa HVAC, Plumbing & Electrical | Del-Air",
+    "reason": "Site Down (HTTP 403)",
+    "action": "Investigate if business is active"
   },
   {
-    "url": "https://www.marlinjames.com/tampa-fl/",
-    "title": "Tampa, FL – Marlin James Air Conditioning & Heating",
-    "reason": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marlinjames.com/tampa-fl/\", waiting until \"domcontentloaded\"\n",
+    "url": "https://www.flhvacteam.com/",
+    "title": "Heating & AC Company in Tampa, FL | FL HVAC Team",
+    "reason": "Site Down (HTTP 403)",
     "action": "Investigate if business is active"
   },
   {
@@ -62,18 +38,6 @@
   {
     "url": "https://www.tampadental.com/",
     "title": "Dentist in Tampa, FL | Tampa Dental | Tampa General Dentistry",
-    "reason": "Site Down (HTTP 403)",
-    "action": "Investigate if business is active"
-  },
-  {
-    "url": "https://www.heightsdentaltampa.com/",
-    "title": "Tampa, FL Dentist",
-    "reason": "Site Down (HTTP 403)",
-    "action": "Investigate if business is active"
-  },
-  {
-    "url": "https://www.coastdental.com/dentist-office/dentist-tampa",
-    "title": "Total Dental Care in Tampa, FL – Coast Dental Services",
     "reason": "Site Down (HTTP 403)",
     "action": "Investigate if business is active"
   }
