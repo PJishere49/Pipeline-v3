@@ -1,58 +1,71 @@
-name: SMB Audit Pipeline
+name: SMB Audit Pipeline - v3.1 development
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 8 * * *'
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: smb-audit-development
+  cancel-in-progress: false
 
 jobs:
   audit:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
-      - name: Checkout Repo
+      - name: Checkout source and fixed cohort
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Verify archive password is configured
+        env:
+          AUDIT_ARCHIVE_PASSWORD: ${{ secrets.AUDIT_ARCHIVE_PASSWORD }}
+        run: |
+          if [ "${#AUDIT_ARCHIVE_PASSWORD}" -lt 16 ]; then
+            echo 'Set the AUDIT_ARCHIVE_PASSWORD Actions secret (at least 16 characters) before running.'
+            exit 1
+          fi
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
-      - name: Install Playwright
+      - name: Install pinned Playwright and Chromium
         run: |
-          npm init -y
-          npm install playwright
+          npm install --no-save --no-package-lock playwright@1.66.0
           npx playwright install chromium --with-deps
 
-      - name: Run Discovery Search
-        env:
-          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
-        run: node search.js
+      - name: Run offline regression tests
+        run: node --test audit.test.js
 
-      - name: Find Businesses with No Website
-        run: node maps.js
-
-      - name: Run Crawler and Send to Telegram
+      - name: Audit existing 50 prospects only
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          AUDIT_OUTPUT_DIR: audit-output
         run: node crawler.js
 
-      - name: Generate Redesign Blueprints
-        run: node redesign.js
-
-      - name: Generate Pitch Briefs
+      - name: Encrypt collected results (including partial results)
+        if: ${{ always() && hashFiles('audit-output/cohort.json') != '' }}
         env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: node llm.js
-
-      - name: Commit Results to Repo
+          AUDIT_ARCHIVE_PASSWORD: ${{ secrets.AUDIT_ARCHIVE_PASSWORD }}
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add prospects.json usage.json scored_results.json review_manually.json gold_mine.json
-          git commit -m "Auto-discovered, scored, and generated blueprints" || echo "No changes to commit"
-          git push
+          set -euo pipefail
+          test "${#AUDIT_ARCHIVE_PASSWORD}" -ge 16
+          tar -czf audit-results.tar.gz audit-output
+          printf '%s\n' "$AUDIT_ARCHIVE_PASSWORD" | gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --symmetric --cipher-algo AES256 --s2k-mode 3 --s2k-digest-algo SHA256 --output audit-results.tar.gz.gpg.tmp audit-results.tar.gz
+          test -s audit-results.tar.gz.gpg.tmp
+          mv audit-results.tar.gz.gpg.tmp audit-results.tar.gz.gpg
+          rm audit-results.tar.gz
+
+      - name: Upload encrypted archive only
+        if: ${{ always() && hashFiles('audit-results.tar.gz.gpg') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: smb-audit-${{ github.run_id }}
+          path: audit-results.tar.gz.gpg
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
